@@ -1,0 +1,208 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "theverge-ai",
+  "fetched_at": "2026-11-30T23:58:14.731Z",
+  "items": [
+    {
+      "headline": "A mystery cybersecurity paper is sowing panic in the AI world",
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "publisher": "The Verge",
+      "published_at": "2026-11-30T23:06:28.000Z",
+      "fetched_at": "2026-11-30T23:58:15.550Z",
+      "excerpt": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research,",
+      "source_ids": {
+        "atom_id": "https://www.theverge.com/?p=1047388",
+        "newsroom_feed": "theverge-ai"
+      },
+      "categories": [
+        "AI",
+        "Analysis",
+        "Anthropic",
+        "Report"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The College Board says SAT test taker data was breached with help from AI",
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "publisher": "The Verge",
+      "published_at": "2026-11-30T20:32:52.000Z",
+      "fetched_at": "2026-11-30T23:58:15.550Z",
+      "excerpt": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI",
+      "source_ids": {
+        "atom_id": "https://www.theverge.com/?p=1047164",
+        "newsroom_feed": "theverge-ai"
+      },
+      "categories": [
+        "AI",
+        "News",
+        "Security",
+        "Tech"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "publisher": "The Verge",
+      "published_at": "2026-11-30T19:14:07.000Z",
+      "fetched_at": "2026-11-30T23:58:15.550Z",
+      "excerpt": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering",
+      "source_ids": {
+        "atom_id": "https://www.theverge.com/?p=1046922",
+        "newsroom_feed": "theverge-ai"
+      },
+      "categories": [
+        "AI",
+        "Apple",
+        "Law",
+        "News",
+        "OpenAI",
+        "Policy",
+        "Tech"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "canonical_url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "publisher": "The Verge",
+      "published_at": "2026-11-30T15:15:41.000Z",
+      "fetched_at": "2026-11-30T23:58:15.550Z",
+      "excerpt": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can",
+      "source_ids": {
+        "atom_id": "https://www.theverge.com/?p=1046453",
+        "newsroom_feed": "theverge-ai"
+      },
+      "categories": [
+        "AI",
+        "Apple",
+        "News",
+        "Tech"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "publisher": "The Verge",
+      "published_at": "2026-11-30T15:10:04.000Z",
+      "fetched_at": "2026-11-30T23:58:15.550Z",
+      "excerpt": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI",
+      "source_ids": {
+        "atom_id": "https://www.theverge.com/?p=1046511",
+        "newsroom_feed": "theverge-ai"
+      },
+      "categories": [
+        "AI",
+        "Anthropic",
+        "News",
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "publisher": "The Verge",
+      "published_at": "2026-11-30T15:03:11.000Z",
+      "fetched_at": "2026-11-30T23:58:15.550Z",
+      "excerpt": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security",
+      "source_ids": {
+        "atom_id": "https://www.theverge.com/?p=1046451",
+        "newsroom_feed": "theverge-ai"
+      },
+      "categories": [
+        "AI",
+        "News",
+        "Nvidia",
+        "Policy",
+        "Tech"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "canonical_url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "publisher": "The Verge",
+      "published_at": "2026-11-30T13:14:30.000Z",
+      "fetched_at": "2026-11-30T23:58:15.550Z",
+      "excerpt": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to",
+      "source_ids": {
+        "atom_id": "https://www.theverge.com/?p=1046293",
+        "newsroom_feed": "theverge-ai"
+      },
+      "categories": [
+        "AI",
+        "Amazon",
+        "Google",
+        "Microsoft",
+        "News",
+        "Tech"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Jensen Huang scheduled to testify before Congress this week",
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "publisher": "The Verge",
+      "published_at": "2026-11-29T21:43:48.000Z",
+      "fetched_at": "2026-11-30T23:58:15.550Z",
+      "excerpt": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees,",
+      "source_ids": {
+        "atom_id": "https://www.theverge.com/?p=1046023",
+        "newsroom_feed": "theverge-ai"
+      },
+      "categories": [
+        "AI",
+        "News",
+        "Nvidia",
+        "Policy",
+        "Politics",
+        "Tech"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "canonical_url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "publisher": "The Verge",
+      "published_at": "2026-11-28T18:54:58.000Z",
+      "fetched_at": "2026-11-30T23:58:15.550Z",
+      "excerpt": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+      "source_ids": {
+        "atom_id": "https://www.theverge.com/?p=1045337",
+        "newsroom_feed": "theverge-ai"
+      },
+      "categories": [
+        "AI",
+        "Cameras",
+        "Gadgets",
+        "News",
+        "Samsung",
+        "Tech"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Android’s DIY widgets are a bit of vibe-coding fun",
+      "canonical_url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "publisher": "The Verge",
+      "published_at": "2026-11-27T14:00:00.000Z",
+      "fetched_at": "2026-11-30T23:58:15.550Z",
+      "excerpt": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
+      "source_ids": {
+        "atom_id": "https://www.theverge.com/?p=1041801",
+        "newsroom_feed": "theverge-ai"
+      },
+      "categories": [
+        "AI",
+        "Android",
+        "Google",
+        "Google Pixel",
+        "Tech"
+      ],
+      "adapter": "newsroom-rss"
+    }
+  ]
+}

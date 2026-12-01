@@ -1,0 +1,130 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "the-morning-build",
+  "fetched_at": "2026-11-30T23:58:14.731Z",
+  "items": [
+    {
+      "headline": "The Morning Build for November 30, 2026: VLM Weight-Space Backdoors, AI Shopping Agents, and Privacy-First LLMs",
+      "canonical_url": "https://themorningbuild.com/digest/2026-11-30/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "fetched_at": "2026-11-30T23:58:15.887Z",
+      "excerpt": "TrojanMaxxing shows weight-space VLM backdoors; Stripe logs $10k+ AI agent purchases; amateurs use OpenAI Codex for exoplanet candidates; Belfort demos homomorphic LLM.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-11-30/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "startups"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Morning Build for November 29, 2026: Anthropic's Claude Under Fire, Monitor Tests, and OpenAI's Countersuit vs Apple",
+      "canonical_url": "https://themorningbuild.com/digest/2026-11-29/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-11-29T00:00:00.000Z",
+      "fetched_at": "2026-11-30T23:58:15.887Z",
+      "excerpt": "Anthropic defends Claude against sabotage claims; UK Parliament demands METR's unredacted report by Dec 4; a UK study shows monitors miss optimized attacks; OpenAI sues Apple.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-11-29/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "big-tech",
+        "policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Morning Build for November 28, 2026: Linux in WebAssembly, DeepCrossAttention speedups, DeepMind reliability test, and OpenAI's Athena",
+      "canonical_url": "https://themorningbuild.com/digest/2026-11-28/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-11-28T00:00:00.000Z",
+      "fetched_at": "2026-11-30T23:58:15.887Z",
+      "excerpt": "Linux boots in WebAssembly at unkernel.dev; Google’s DeepCrossAttention claims up to 3x faster training; DeepMind finds reliability gaps; OpenAI builds Athena semantic layer.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-11-28/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "dev-tools"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Morning Build for November 27, 2026: Google Workspace MCP, Nvidia Shipments, and Photonic Chips",
+      "canonical_url": "https://themorningbuild.com/digest/2026-11-27/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-11-27T00:00:00.000Z",
+      "fetched_at": "2026-11-30T23:58:15.887Z",
+      "excerpt": "Google routes agents to MCP servers with 30-day caps; Nvidia pauses SE Asia shipments; OpenAI fixed GPT-6.2 billing; Q.ANT photonic pilot at IONOS; Nvidia faces Dec. 3 hearing.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-11-27/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "big-tech",
+        "chips",
+        "dev-tools",
+        "policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Morning Build for November 26, 2026: OpenAI merges Chat and Work, Anthropic publishes GRH proof, Microsoft flags ARTEX",
+      "canonical_url": "https://themorningbuild.com/digest/2026-11-26/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-11-26T00:00:00.000Z",
+      "fetched_at": "2026-11-30T23:58:15.887Z",
+      "excerpt": "OpenAI merges Chat and Work (December rollout), Anthropic publishes GRH Lean proof (Apache 2.0), Microsoft details ARTEX attacks, and DeepMind runs agents on Gemini compute.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-11-26/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "big-tech",
+        "dev-tools"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Morning Build for November 25, 2026: Meta's Muse in DMs, ShellBench Limits, and AI Math Proofs",
+      "canonical_url": "https://themorningbuild.com/digest/2026-11-25/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-11-25T00:00:00.000Z",
+      "fetched_at": "2026-11-30T23:58:15.887Z",
+      "excerpt": "Meta's Muse connects to Walmart shopping; ShellBench finds one-third failure rate for agents; GPT-6 Astra solves most physics benchmark problems; Claude-assisted Riemann proof under review.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-11-25/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Morning Build for November 24, 2026: Anthropic's Claude Ship, Google Personal Intelligence, and Z.ai's GLM-5.4 loop model",
+      "canonical_url": "https://themorningbuild.com/digest/2026-11-24/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-11-24T00:00:00.000Z",
+      "fetched_at": "2026-11-30T23:58:15.887Z",
+      "excerpt": "Anthropic launches Claude Ship for agentic PR reviews and approvals; Google links Wallet, Drive, and Gemini to Search AI Mode; Z.ai unveils looped GLM-5.4; Amazon reports agent-driven 0-day.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-11-24/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "big-tech",
+        "dev-tools"
+      ],
+      "adapter": "newsroom-rss"
+    }
+  ]
+}

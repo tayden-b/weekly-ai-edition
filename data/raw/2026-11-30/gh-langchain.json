@@ -1,0 +1,33 @@
+{
+  "adapter": "github-releases",
+  "source": "gh-langchain",
+  "fetched_at": "2026-11-30T23:58:14.731Z",
+  "items": [
+    {
+      "headline": "langchain-core==1.8.5",
+      "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.5",
+      "publisher": "GitHub: langchain-ai/langchain",
+      "published_at": "2026-11-25T21:52:39Z",
+      "fetched_at": "2026-11-30T23:58:14.770Z",
+      "excerpt": "Changes since langchain-core==1.8.4 release(core): 1.8.5 (#42103) fix(core): reuse provider message id on later stream chunks (#42050) docs(core): clarify v3 runtime warning behavior (#42040) docs(core): clarify supported streaming event APIs (#42038) release(standard-tests): 1.2.0 (#41996)",
+      "source_ids": {
+        "github_repo": "langchain-ai/langchain",
+        "github_release_tag": "langchain-core==1.8.5"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "langchain-anthropic==1.7.13",
+      "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.7.13",
+      "publisher": "GitHub: langchain-ai/langchain",
+      "published_at": "2026-11-25T21:41:59Z",
+      "fetched_at": "2026-11-30T23:58:14.770Z",
+      "excerpt": "Changes since langchain-anthropic==1.7.12 release(anthropic): 1.7.13 (#42102) feat(anthropic): accept custom HTTP and SDK clients (#42101) chore(model-profiles): refresh model profile data (#42085) chore(model-profiles): refresh model profile data (#42062) release(standard-tests): 1.2.0 (#41996)",
+      "source_ids": {
+        "github_repo": "langchain-ai/langchain",
+        "github_release_tag": "langchain-anthropic==1.7.13"
+      },
+      "adapter": "github-releases"
+    }
+  ]
+}
