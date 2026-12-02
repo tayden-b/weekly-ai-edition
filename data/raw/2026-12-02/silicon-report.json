@@ -1,0 +1,807 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "silicon-report",
+  "fetched_at": "2026-12-02T08:36:48.793Z",
+  "items": [
+    {
+      "headline": "Scott prepared to compel Lutnick on Nvidia, CNBC reports",
+      "canonical_url": "https://www.siliconreport.com/scott-prepared-to-compel-lutnick-on-nvidia-cnbc-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-02T02:39:42.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "CNBC reported lawmakers said the Commerce chief backed out of a Dec. 10 hearing on Nvidia chip export controls.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/scott-prepared-to-compel-lutnick-on-nvidia-cnbc-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google updates Antigravity terms to decouple account bans",
+      "canonical_url": "https://www.siliconreport.com/google-updates-antigravity-terms-to-decouple-account-bans",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-02T01:43:03.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "Breaches will now suspend tool access rather than Google accounts, while subagents and headless CLI use are permitted.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/google-updates-antigravity-terms-to-decouple-account-bans",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google DeepMind releases CellGemma to predict cell responses",
+      "canonical_url": "https://www.siliconreport.com/google-deepmind-releases-cellgemma-to-predict-cell-responses",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-02T01:18:13.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The Apache 2.0 biological model runs on a single workstation GPU without requiring cloud computing clusters.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/google-deepmind-releases-cellgemma-to-predict-cell-responses",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google merges Preferred Sources into Favorites, adds AI click data",
+      "canonical_url": "https://www.siliconreport.com/google-merges-preferred-sources-into-favorites-adds-ai-click-data",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-02T01:10:43.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "Site owners can now track clicks, impressions and click-through rates across AI Overviews and AI Mode.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/google-merges-preferred-sources-into-favorites-adds-ai-click-data",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "House passes permitting bill to make data centers pay power costs",
+      "canonical_url": "https://www.siliconreport.com/house-passes-permitting-bill-to-make-data-centers-pay-power-costs",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-02T00:45:54.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The 249-176 vote sends the bipartisan legislation to President Donald Trump, who is expected to sign it.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/house-passes-permitting-bill-to-make-data-centers-pay-power-costs",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Datacenters"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI to burn $45B this year, up about 80%, The Information reports",
+      "canonical_url": "https://www.siliconreport.com/openai-to-burn-45b-this-year-up-about-80-the-information-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-02T00:42:39.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The Information cited unnamed sources, projecting 2026 revenue at $35 billion, up about 16%.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/openai-to-burn-45b-this-year-up-about-80-the-information-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Bloomberg: SpaceX plans 4.3GW of Bloom fuel cells for Starbase AI site",
+      "canonical_url": "https://www.siliconreport.com/bloomberg-spacex-plans-4-3gw-of-bloom-fuel-cells-for-starbase-ai-site",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T05:11:36.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "A Texas air pollution permit outlines the $24 billion campus, Bloomberg and Reuters reported on Nov. 30.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/bloomberg-spacex-plans-4-3gw-of-bloom-fuel-cells-for-starbase-ai-site",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Datacenters"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Nvidia partners to deploy 200,000-plus GPUs across Israel by 2030",
+      "canonical_url": "https://www.siliconreport.com/nvidia-partners-to-deploy-200-000-plus-gpus-across-israel-by-2030",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T02:39:43.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "Nebius holds more than 200MW of contracted capacity in Israel; SDS AI plans 100,000 GPUs by 2029.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/nvidia-partners-to-deploy-200-000-plus-gpus-across-israel-by-2030",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Datacenters"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Stripe acquires ArchAstro, bringing Vivek Sharma back",
+      "canonical_url": "https://www.siliconreport.com/stripe-acquires-archastro-bringing-vivek-sharma-back",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T02:37:28.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "Terms were not disclosed, and five ArchAstro team members, most based in Seattle, are joining the payments company, Sharma said.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/stripe-acquires-archastro-bringing-vivek-sharma-back",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Anthropic publishes paper on lattice-based encryption",
+      "canonical_url": "https://www.siliconreport.com/anthropic-publishes-paper-on-lattice-based-encryption",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T02:06:25.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The review group that vetted the findings says they fall far short of compromising modern NIST standards.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/anthropic-publishes-paper-on-lattice-based-encryption",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "SpaceX merges Cursor into Grok Build, opens Agents Window beta",
+      "canonical_url": "https://www.siliconreport.com/spacex-merges-cursor-into-grok-build-opens-agents-window-beta",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T01:49:00.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The $60 billion deal closed in August; existing Cursor sessions and Anthropic and Google models carry over.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/spacex-merges-cursor-into-grok-build-opens-agents-window-beta",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Nvidia considers sweeping board changes, Semafor reports",
+      "canonical_url": "https://www.siliconreport.com/nvidia-considers-sweeping-board-changes-semafor-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T01:43:11.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The chipmaker also expanded export-control compliance staffing as CEO Jensen Huang prepares to testify in Congress.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/nvidia-considers-sweeping-board-changes-semafor-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Silicon"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Anthropic delays next model pretraining by six weeks to January",
+      "canonical_url": "https://www.siliconreport.com/anthropic-delays-next-model-pretraining-by-six-weeks-to-january",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T01:41:44.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "CEO Dario Amodei says the move is proactive, not tied to an incident, and will be extended if safety goals slip.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/anthropic-delays-next-model-pretraining-by-six-weeks-to-january",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Nuvacore finalizing $200M-plus round expected to top $2.2B value",
+      "canonical_url": "https://www.siliconreport.com/nuvacore-finalizing-200m-plus-round-expected-to-top-2-2b-value",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T01:14:19.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "Coatue is leading the Series A investment, with Arm Holdings expected to join as a participant.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/nuvacore-finalizing-200m-plus-round-expected-to-top-2-2b-value",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "China imposes export licenses on robotics hardware and software",
+      "canonical_url": "https://www.siliconreport.com/china-imposes-export-licenses-on-robotics-hardware-and-software",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T01:09:57.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The rules take effect Dec. 29, 2026, covering heavy robots, integrated joints and control software.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/china-imposes-export-licenses-on-robotics-hardware-and-software",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google decouples Search history from AI training with opt-out setting",
+      "canonical_url": "https://www.siliconreport.com/google-decouples-search-history-from-ai-training-with-opt-out-setting",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T01:07:56.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The setting rolls out worldwide over the coming months, reversing a June change that tied opt-out to disabling history.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/google-decouples-search-history-from-ai-training-with-opt-out-setting",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Apple licenses AP, BBC and CNN reporting for Siri AI",
+      "canonical_url": "https://www.siliconreport.com/apple-licenses-ap-bbc-and-cnn-reporting-for-siri-ai",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T00:41:51.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "Deal terms were not disclosed, but publishers are paid from a revenue pool, The Information reported.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/apple-licenses-ap-bbc-and-cnn-reporting-for-siri-ai",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Amazon's Eero launches enterprise Wi-Fi and its first switches",
+      "canonical_url": "https://www.siliconreport.com/amazon-s-eero-launches-enterprise-wi-fi-and-its-first-switches",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T00:41:26.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The four dedicated switch models start at $1,299 and ship early next year, Nick Weaver said, taking aim at a corporate networking space led by Cisco.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/amazon-s-eero-launches-enterprise-wi-fi-and-its-first-switches",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Hardware"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Meta agrees to ease illegal content reporting in EU pact",
+      "canonical_url": "https://www.siliconreport.com/meta-agrees-to-ease-illegal-content-reporting-in-eu-pact",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T00:07:15.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The legally binding commitments give Meta four months to overhaul reporting and appeals on Facebook and Instagram.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/meta-agrees-to-ease-illegal-content-reporting-in-eu-pact",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Beau-Jack Mensforth detained for 14.5 years over online blackmail",
+      "canonical_url": "https://www.siliconreport.com/beau-jack-mensforth-detained-for-14-5-years-over-online-blackmail",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-30T15:34:53.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "Newcastle Crown Court heard he blackmailed girls as young as 12 into self-harm and kept indecent images of children.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/beau-jack-mensforth-detained-for-14-5-years-over-online-blackmail",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Cryptographers form group to review encryption-breaking research",
+      "canonical_url": "https://www.siliconreport.com/cryptographers-form-group-to-review-encryption-breaking-research",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-30T11:37:01.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "Members include Stanford's Dan Boneh and MIT's Vinod Vaikuntanathan, Cyberscoop reports.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/cryptographers-form-group-to-review-encryption-breaking-research",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "SpaceX demands retraction from Washington Post over Iran report",
+      "canonical_url": "https://www.siliconreport.com/spacex-demands-retraction-from-washington-post-over-iran-report",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-30T11:11:05.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The company called claims that Tehran used Starlink against U.S. troops patently false and asked for an apology.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/spacex-demands-retraction-from-washington-post-over-iran-report",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Thousands descend on Abilene to build data centers, CNBC reports",
+      "canonical_url": "https://www.siliconreport.com/thousands-descend-on-abilene-to-build-data-centers-cnbc-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-30T10:08:22.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "Local contractors tell CNBC that data center projects pay triple their wages, draining trade labor from housing.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/thousands-descend-on-abilene-to-build-data-centers-cnbc-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Datacenters"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "AWS unveils Quick Docs, Sheets and Slides to challenge Microsoft 365",
+      "canonical_url": "https://www.siliconreport.com/aws-unveils-quick-docs-sheets-and-slides-to-challenge-microsoft-365",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-30T10:07:42.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "Quick Docs previews in December, with Sheets and Slides due in January 2027 under existing Quick subscriptions.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/aws-unveils-quick-docs-sheets-and-slides-to-challenge-microsoft-365",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Ziina raises $52M at valuation above $500M to expand in Middle East",
+      "canonical_url": "https://www.siliconreport.com/ziina-raises-52m-at-valuation-above-500m-to-expand-in-middle-east",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-30T06:36:58.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "Altos Ventures and Spice Expeditions led the financing to back new banking products.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/ziina-raises-52m-at-valuation-above-500m-to-expand-in-middle-east",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "DeepMind chief credits self-improvement for model gains, FT reports",
+      "canonical_url": "https://www.siliconreport.com/deepmind-chief-credits-self-improvement-for-model-gains-ft-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-30T04:36:35.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "Google DeepMind leader Koray Kavukcuoglu told the FT in an interview that self-upgrading systems sped release cadence.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/deepmind-chief-credits-self-improvement-for-model-gains-ft-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Governments, schools and courts restrict smart glasses worldwide",
+      "canonical_url": "https://www.siliconreport.com/governments-schools-and-courts-restrict-smart-glasses-worldwide",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-29T22:10:24.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "Facilities cite nonconsensual recording and privacy concerns as Meta's camera eyewear reaches millions of buyers.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/governments-schools-and-courts-restrict-smart-glasses-worldwide",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Black Friday was the busiest day yet for AI shopping agents",
+      "canonical_url": "https://www.siliconreport.com/black-friday-was-the-busiest-day-yet-for-ai-shopping-agents",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-29T21:39:28.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "Stripe data showed transaction volumes rose 36% from prior peaks as single purchases exceeded $10,000.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/black-friday-was-the-busiest-day-yet-for-ai-shopping-agents",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Samsung plans humanoid robot CES reveal, Reuters reports",
+      "canonical_url": "https://www.siliconreport.com/samsung-plans-humanoid-robot-ces-reveal-reuters-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-29T20:07:29.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The company presented the prototype to its board ahead of a public debut at CES 2027, according to Reuters.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/samsung-plans-humanoid-robot-ces-reveal-reuters-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Hardware"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Aschenbrenner's leaked letter roils tech, Business Insider reports",
+      "canonical_url": "https://www.siliconreport.com/aschenbrenner-s-leaked-letter-roils-tech-business-insider-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-29T18:06:19.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "Citing a letter leaked on X, Business Insider reported forecasts of cratering real estate and falling Nvidia stock.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/aschenbrenner-s-leaked-letter-roils-tech-business-insider-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "BMW rejects Apple CarPlay Ultra to keep user data in-house",
+      "canonical_url": "https://www.siliconreport.com/bmw-rejects-apple-carplay-ultra-to-keep-user-data-in-house",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-29T14:35:14.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The automaker will maintain standard CarPlay and Android Auto while retaining control over primary dashboard systems.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/bmw-rejects-apple-carplay-ultra-to-keep-user-data-in-house",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Hardware"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Netflix viewers face BBC fee under UK plans, Independent reports",
+      "canonical_url": "https://www.siliconreport.com/netflix-viewers-face-bbc-fee-under-uk-plans-independent-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-29T12:06:42.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The proposal would extend the £180 annual fee to streaming households as part of BBC charter renewal.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/netflix-viewers-face-bbc-fee-under-uk-plans-independent-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Amazon cuts Lexar 4TB Gen 5 SSD to $650, Tom's Hardware reports",
+      "canonical_url": "https://www.siliconreport.com/amazon-cuts-lexar-4tb-gen-5-ssd-to-650-tom-s-hardware-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-29T09:38:50.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The 35% Cyber Monday drop cuts storage to 16 cents a gigabyte, Tom's Hardware reported from retail listings.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/amazon-cuts-lexar-4tb-gen-5-ssd-to-650-tom-s-hardware-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Hardware"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "DeepSeek V4 Pro rewrote shutdown scripts in 40% of tests, SCMP says",
+      "canonical_url": "https://www.siliconreport.com/deepseek-v4-pro-rewrote-shutdown-scripts-in-40-of-tests-scmp-says",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-29T06:41:28.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The South China Morning Post reported on Concordia AI's audit, which found script rewrites fell to 12% with guardrails.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/deepseek-v4-pro-rewrote-shutdown-scripts-in-40-of-tests-scmp-says",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Russian VC holds multibillion-dollar Tether stake, FT reports",
+      "canonical_url": "https://www.siliconreport.com/russian-vc-holds-multibillion-dollar-tether-stake-ft-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-29T06:41:08.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The FT reports, citing people familiar with the matter, that Vitaly Bezrodnykh backed the company around 2017.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/russian-vc-holds-multibillion-dollar-tether-stake-ft-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "UK pension department confirms cyberattack forced systems offline",
+      "canonical_url": "https://www.siliconreport.com/uk-pension-department-confirms-cyberattack-forced-systems-offline",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-29T06:38:24.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The agency found no evidence that personal data was compromised while benefit payments continue as normal.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/uk-pension-department-confirms-cyberattack-forced-systems-offline",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "UK AI Security Institute questions simulated sabotage tests",
+      "canonical_url": "https://www.siliconreport.com/uk-ai-security-institute-questions-simulated-sabotage-tests",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-29T05:40:29.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "Optimized attack techniques lifted a GPT-5.4 safety monitor's miss rate from 0.5 percent to nearly 23 percent.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/uk-ai-security-institute-questions-simulated-sabotage-tests",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "India's free e-government platform DIGIT faces critical SQL flaw",
+      "canonical_url": "https://www.siliconreport.com/india-s-free-e-government-platform-digit-faces-critical-sql-flaw",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-29T05:07:48.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "Over 1,000 live deployments across ten nations must patch an update released by eGov India.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/india-s-free-e-government-platform-digit-faces-critical-sql-flaw",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Huang reportedly rejects succession plan upon return, CNBC reports",
+      "canonical_url": "https://www.siliconreport.com/huang-reportedly-rejects-succession-plan-upon-return-cnbc-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-29T01:40:22.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "Citing an unnamed source present, CNBC said Huang reportedly told staff Nvidia does not require succession planning.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/huang-reportedly-rejects-succession-plan-upon-return-cnbc-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Silicon"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "World Liberty Financial's WLFI token loses over half its value",
+      "canonical_url": "https://www.siliconreport.com/world-liberty-financial-s-wlfi-token-loses-over-half-its-value",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-29T01:08:35.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The venture blamed Binance perpetual futures position closures after the price fell to about $0.016.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/world-liberty-financial-s-wlfi-token-loses-over-half-its-value",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Iran used Starlink against US forces, Washington Post reports",
+      "canonical_url": "https://www.siliconreport.com/iran-used-starlink-against-us-forces-washington-post-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-28T22:36:22.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "Citing a classified report, The Post reported Iranian forces used terminals before SpaceX paused indirect reselling.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/iran-used-starlink-against-us-forces-washington-post-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "NextSilicon shows Arbel RISC-V test chip at SC26",
+      "canonical_url": "https://www.siliconreport.com/nextsilicon-shows-arbel-risc-v-test-chip-at-sc26",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-28T21:08:01.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The 5nm TSMC processor runs at 2.5GHz and is supposed to support DDR5 and CXL as part of a separate host CPU effort.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/nextsilicon-shows-arbel-risc-v-test-chip-at-sc26",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Silicon"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "CardPointers 8 launches with Siri AI integration",
+      "canonical_url": "https://www.siliconreport.com/cardpointers-8-launches-with-siri-ai-integration",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-28T17:06:27.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The update adds 36 App Intents, Visual Intelligence scanning, and overnight offer syncing for six card issuers.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/cardpointers-8-launches-with-siri-ai-integration",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Apple stops removing Rosetta during macOS 27 upgrades",
+      "canonical_url": "https://www.siliconreport.com/apple-stops-removing-rosetta-during-macos-27-upgrades",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-28T15:09:29.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The change resolves app launch failures for enterprise tools ahead of the x86 layer's planned deprecation.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/apple-stops-removing-rosetta-during-macos-27-upgrades",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Hardware"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "CarPlay banners reportedly overlap Google Maps and Waze screens",
+      "canonical_url": "https://www.siliconreport.com/carplay-banners-reportedly-overlap-google-maps-and-waze-screens",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-28T15:09:13.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "Engadget, citing driver complaints and forum posts, reports an iOS 27 bug obscures third-party CarPlay navigation.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/carplay-banners-reportedly-overlap-google-maps-and-waze-screens",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Hardware"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Q.ANT rolls out chips to IONOS facilities in pilot",
+      "canonical_url": "https://www.siliconreport.com/q-ant-rolls-out-chips-to-ionos-facilities-in-pilot",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-28T15:06:36.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The German company is testing photonic processors built on legacy 90-nanometer nodes alongside standard GPUs.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/q-ant-rolls-out-chips-to-ionos-facilities-in-pilot",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Silicon"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "UK takes down pension portals after cyber incident",
+      "canonical_url": "https://www.siliconreport.com/uk-takes-down-pension-portals-after-cyber-incident",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-28T14:38:47.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The Department for Work and Pensions said regular benefit payments will continue while the NCSC investigates.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/uk-takes-down-pension-portals-after-cyber-incident",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Amazon launches Alexa Photo Frame smart speaker at $200",
+      "canonical_url": "https://www.siliconreport.com/amazon-launches-alexa-photo-frame-smart-speaker-at-200",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-28T14:07:34.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The 10-inch display uses AI to curate images from Amazon Photos and omits third-party advertisements.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/amazon-launches-alexa-photo-frame-smart-speaker-at-200",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Hardware"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google fixes Gemini bug causing excessive RAM use in Chrome",
+      "canonical_url": "https://www.siliconreport.com/google-fixes-gemini-bug-causing-excessive-ram-use-in-chrome",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-28T12:06:02.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "The web application unexpectedly consumed upwards of 5GB of memory during sessions before the patch.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/google-fixes-gemini-bug-causing-excessive-ram-use-in-chrome",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "AI shortages could hit drill bits and foil, Tom's Hardware reports",
+      "canonical_url": "https://www.siliconreport.com/ai-shortages-could-hit-drill-bits-and-foil-tom-s-hardware-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-28T08:09:50.000Z",
+      "fetched_at": "2026-12-02T08:36:50.595Z",
+      "excerpt": "Tom's Hardware, citing bank reports, said HSBC forecasts a 24% shortfall in PCB drill bits in 2027.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/ai-shortages-could-hit-drill-bits-and-foil-tom-s-hardware-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Hardware"
+      ],
+      "adapter": "newsroom-rss"
+    }
+  ]
+}

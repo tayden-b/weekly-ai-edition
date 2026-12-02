@@ -1,0 +1,85 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "ai-atlas",
+  "fetched_at": "2026-12-02T08:36:48.793Z",
+  "items": [
+    {
+      "headline": "Amazon released Ergo, a 1.1 trillion parameter open-weight model for coding agents",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-01",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-01T21:00:00.000Z",
+      "fetched_at": "2026-12-02T08:36:50.732Z",
+      "excerpt": "Amazon released Ergo on 1 December, a 1.1 trillion parameter open-weight model that Amazon says scores 74.2% on DeepSWE, priced at $1 per million input tokens and $3 per million output tokens.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-01",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "StepFun released Step 5, a 600B-parameter agentic model scoring 40 on Artificial Analysis",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-11-30",
+      "publisher": "AI Atlas",
+      "published_at": "2026-11-30T21:00:00.000Z",
+      "fetched_at": "2026-12-02T08:36:50.732Z",
+      "excerpt": "StepFun released Step 5 on 30 November, a mixture-of-experts model with 600B total and 27B active parameters that Artificial Analysis scores 40 on its Intelligence Index v5.0.2.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-11-30",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter OCR model that runs on a CPU",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-11-29",
+      "publisher": "AI Atlas",
+      "published_at": "2026-11-29T21:00:00.000Z",
+      "fetched_at": "2026-12-02T08:36:50.732Z",
+      "excerpt": "LlamaIndex released open weights for OCRia-nano-1 on 28 November, an 8.1 million parameter optical character recognition (OCR) model that reads text, rebuilds tables and recovers page layout without a GPU.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-11-29",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "China Telecom open-sourced Xing4.1-Preview, a 285B model trained on Ascend chips",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-11-28",
+      "publisher": "AI Atlas",
+      "published_at": "2026-11-28T21:00:00.000Z",
+      "fetched_at": "2026-12-02T08:36:50.732Z",
+      "excerpt": "China Telecom's XingChen lab released open weights for Xing4.1-Preview on 28 November, a 285B mixture-of-experts model trained on 8,192 Huawei Ascend 910C accelerators.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-11-28",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Sakana AI announced Namazu Small, a 3B-active model scoring 73.5 on BrowseComp",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-11-27",
+      "publisher": "AI Atlas",
+      "published_at": "2026-11-27T21:00:00.000Z",
+      "fetched_at": "2026-12-02T08:36:50.732Z",
+      "excerpt": "Sakana AI announced Namazu Small on 25 November, a reasoning model with 3 billion active parameters that it says averages 60.1 across 25 benchmarks against 56.2 for NVIDIA's 120B Nemotron 3 Super.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-11-27",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "NVIDIA released Nemotron-Labs-Image-30B-A3B, an open-weights image model with 3B active parameters",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-11-26",
+      "publisher": "AI Atlas",
+      "published_at": "2026-11-26T21:00:00.000Z",
+      "fetched_at": "2026-12-02T08:36:50.732Z",
+      "excerpt": "NVIDIA released open weights for Nemotron-Labs-Image-30B-A3B on Hugging Face on 26 November, an image model with 30 billion total and 3 billion active parameters.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-11-26",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    }
+  ]
+}

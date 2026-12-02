@@ -1,0 +1,33 @@
+{
+  "adapter": "press-wire-rss",
+  "source": "crunchbase-news",
+  "fetched_at": "2026-12-02T08:36:48.793Z",
+  "items": [
+    {
+      "headline": "Crunchbase Predicts: From OpenAI To Oura, 15 Companies To Watch For A 2027 IPO",
+      "canonical_url": "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/",
+      "publisher": "Crunchbase News",
+      "published_at": "2026-12-01T12:00:43.000Z",
+      "fetched_at": "2026-12-02T08:36:48.868Z",
+      "excerpt": "Anthropic beat OpenAI to the public markets in 2026. Could 2027 be the ChatGPT maker’s turn on Wall Street? OpenAI has already submitted a confidential draft registration statement for an initial public offering, and its president, Greg Brockman, said in November that he expects the company to be",
+      "source_ids": {
+        "feed": "crunchbase-news",
+        "guid": "https://news.crunchbase.com/?p=94449"
+      },
+      "adapter": "press-wire-rss"
+    },
+    {
+      "headline": "A Venture Investor On What It Takes For AI To Earn More Enterprise Spending",
+      "canonical_url": "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/",
+      "publisher": "Crunchbase News",
+      "published_at": "2026-11-30T12:00:05.000Z",
+      "fetched_at": "2026-12-02T08:36:48.868Z",
+      "excerpt": "When venture firm Madrona asked 150 senior executives about their companies’ AI budgets, 74% said they expected to spend more over the next year. Yet 83% said their companies had put fewer than half of their AI pilots into everyday use over the previous year. Those findings, from Madrona’s report",
+      "source_ids": {
+        "feed": "crunchbase-news",
+        "guid": "https://news.crunchbase.com/?p=94445"
+      },
+      "adapter": "press-wire-rss"
+    }
+  ]
+}
