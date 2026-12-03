@@ -1,0 +1,31 @@
+{
+  "adapter": "lab-blogs",
+  "source": "google-deepmind-blog",
+  "fetched_at": "2026-12-03T13:11:59.266Z",
+  "items": [
+    {
+      "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "canonical_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "publisher": "Google DeepMind",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "fetched_at": "2026-12-03T13:11:59.291Z",
+      "excerpt": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "source_ids": {
+        "guid": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "canonical_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "publisher": "Google DeepMind",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "fetched_at": "2026-12-03T13:11:59.291Z",
+      "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "source_ids": {
+        "guid": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      },
+      "adapter": "lab-blogs"
+    }
+  ]
+}

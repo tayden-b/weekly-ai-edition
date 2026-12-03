@@ -1,0 +1,114 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "the-morning-build",
+  "fetched_at": "2026-12-03T13:11:59.266Z",
+  "items": [
+    {
+      "headline": "The Morning Build for December 3, 2026: OpenAI Dots, Gemini 4 Live, CellGemma, and Nvidia’s Orbital Racks",
+      "canonical_url": "https://themorningbuild.com/digest/2026-12-03/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-12-03T00:00:00.000Z",
+      "fetched_at": "2026-12-03T13:12:00.321Z",
+      "excerpt": "OpenAI adds Dots agents to ChatGPT Plus; Google ships Gemini 4 Live and Translate; DeepMind open-sources CellGemma; Nvidia’s Kyber Galaxy targets a 2027 SpaceX launch.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-12-03/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "chips",
+        "dev-tools"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Morning Build for December 1, 2026: Cloudflare Clairic Goes Open-Weight, Nvidia Nemotron 4, and Agents Control Browsers",
+      "canonical_url": "https://themorningbuild.com/digest/2026-12-01/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "fetched_at": "2026-12-03T13:12:00.321Z",
+      "excerpt": "Cloudflare open-weights Clairic; Nvidia teases Nemotron 4 and mid-December Decision model; Codex gains browser/VM control; Gray Swan publishes reward-hacking tracker.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-12-01/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "chips",
+        "dev-tools"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Morning Build for November 30, 2026: VLM Weight-Space Backdoors, AI Shopping Agents, and Privacy-First LLMs",
+      "canonical_url": "https://themorningbuild.com/digest/2026-11-30/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "fetched_at": "2026-12-03T13:12:00.321Z",
+      "excerpt": "TrojanMaxxing shows weight-space VLM backdoors; Stripe logs $10k+ AI agent purchases; amateurs use OpenAI Codex for exoplanet candidates; Belfort demos homomorphic LLM.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-11-30/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "startups"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Morning Build for November 29, 2026: Anthropic's Claude Under Fire, Monitor Tests, and OpenAI's Countersuit vs Apple",
+      "canonical_url": "https://themorningbuild.com/digest/2026-11-29/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-11-29T00:00:00.000Z",
+      "fetched_at": "2026-12-03T13:12:00.321Z",
+      "excerpt": "Anthropic defends Claude against sabotage claims; UK Parliament demands METR's unredacted report by Dec 4; a UK study shows monitors miss optimized attacks; OpenAI sues Apple.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-11-29/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "big-tech",
+        "policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Morning Build for November 28, 2026: Linux in WebAssembly, DeepCrossAttention speedups, DeepMind reliability test, and OpenAI's Athena",
+      "canonical_url": "https://themorningbuild.com/digest/2026-11-28/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-11-28T00:00:00.000Z",
+      "fetched_at": "2026-12-03T13:12:00.321Z",
+      "excerpt": "Linux boots in WebAssembly at unkernel.dev; Google’s DeepCrossAttention claims up to 3x faster training; DeepMind finds reliability gaps; OpenAI builds Athena semantic layer.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-11-28/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "dev-tools"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Morning Build for November 27, 2026: Google Workspace MCP, Nvidia Shipments, and Photonic Chips",
+      "canonical_url": "https://themorningbuild.com/digest/2026-11-27/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-11-27T00:00:00.000Z",
+      "fetched_at": "2026-12-03T13:12:00.321Z",
+      "excerpt": "Google routes agents to MCP servers with 30-day caps; Nvidia pauses SE Asia shipments; OpenAI fixed GPT-6.2 billing; Q.ANT photonic pilot at IONOS; Nvidia faces Dec. 3 hearing.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-11-27/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "big-tech",
+        "chips",
+        "dev-tools",
+        "policy"
+      ],
+      "adapter": "newsroom-rss"
+    }
+  ]
+}
