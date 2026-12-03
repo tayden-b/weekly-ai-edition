@@ -1,0 +1,20 @@
+{
+  "adapter": "github-releases",
+  "source": "gh-ollama",
+  "fetched_at": "2026-12-03T13:11:59.266Z",
+  "items": [
+    {
+      "headline": "v0.40.20",
+      "canonical_url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1",
+      "publisher": "GitHub: ollama/ollama",
+      "published_at": "2026-11-28T23:06:39Z",
+      "fetched_at": "2026-12-03T13:11:59.302Z",
+      "excerpt": "## What's Changed * bump llama-server by @pdevine in https://github.com/ollama/ollama/pull/19953 **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.19...v0.40.20-rc0",
+      "source_ids": {
+        "github_repo": "ollama/ollama",
+        "github_release_tag": "v0.40.20-rc1"
+      },
+      "adapter": "github-releases"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "adapter": "sec-edgar",
+  "source": "sec-edgar-current-feed",
+  "fetched_at": "2026-12-03T13:11:59.266Z",
+  "items": [
+    {
+      "headline": "D/A — Tribe Capital AI Fund X, L.P.",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2154011/000215401126000003/0002154011-26-000003-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-03T00:38:57.000Z",
+      "fetched_at": "2026-12-03T13:12:00.363Z",
+      "excerpt": "Filed: 2026-12-03 AccNo: 0002154011-26-000003 Size: 6 KB Item 3C: Investment Company Act Section 3(c) Item 3C.7: Section 3(c)(7)",
+      "source_ids": {
+        "edgar_accession": "0002154011-26-000003",
+        "edgar_cik": "0002154011",
+        "edgar_form": "D/A",
+        "edgar_items": "3C,3C.7"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "D — Consio AI, Inc.",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2055974/000205597426000003/0002055974-26-000003-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-02T23:32:17.000Z",
+      "fetched_at": "2026-12-03T13:12:00.363Z",
+      "excerpt": "Filed: 2026-12-03 AccNo: 0002055974-26-000003 Size: 6 KB",
+      "source_ids": {
+        "edgar_accession": "0002055974-26-000003",
+        "edgar_cik": "0002055974",
+        "edgar_form": "D"
+      },
+      "adapter": "sec-edgar"
+    }
+  ]
+}
