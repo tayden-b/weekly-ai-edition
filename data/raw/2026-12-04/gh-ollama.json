@@ -1,0 +1,33 @@
+{
+  "adapter": "github-releases",
+  "source": "gh-ollama",
+  "fetched_at": "2026-12-04T19:39:29.308Z",
+  "items": [
+    {
+      "headline": "v0.40.21",
+      "canonical_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+      "publisher": "GitHub: ollama/ollama",
+      "published_at": "2026-12-04T03:20:31Z",
+      "fetched_at": "2026-12-04T19:39:29.348Z",
+      "excerpt": "## Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. <img width=\"5400\" height=\"3600\" alt=\"image\" src=\"https://github.com/user-attachments/assets/fe42b0b2-1f65-43e9-ab1e-0030bd3a13d6\" /> ## What's Changed * build: add sm120 to cuda woa preset by @sarahwu185 in",
+      "source_ids": {
+        "github_repo": "ollama/ollama",
+        "github_release_tag": "v0.40.21"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "v0.40.20",
+      "canonical_url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
+      "publisher": "GitHub: ollama/ollama",
+      "published_at": "2026-11-28T23:06:39Z",
+      "fetched_at": "2026-12-04T19:39:29.348Z",
+      "excerpt": "## Medgemma 2 Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows. ```sh ollama run medgemma2 ``` ## Molmo 3 Molmo 3 is Ai2's open vision-language model family, available in 4B and 8B sizes. It adds stronger multi-image, 3D and spatial",
+      "source_ids": {
+        "github_repo": "ollama/ollama",
+        "github_release_tag": "v0.40.20"
+      },
+      "adapter": "github-releases"
+    }
+  ]
+}
