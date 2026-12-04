@@ -1,0 +1,139 @@
+{
+  "adapter": "hf-hub",
+  "source": "hf-hub-models",
+  "fetched_at": "2026-12-04T19:39:29.308Z",
+  "items": [
+    {
+      "headline": "google/medgemma-2-26B-A4B-it",
+      "canonical_url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+      "publisher": "google",
+      "published_at": "2026-12-01T10:30:53.000Z",
+      "fetched_at": "2026-12-04T19:39:29.346Z",
+      "excerpt": "google/medgemma-2-26B-A4B-it — image-text-to-text",
+      "source_ids": {
+        "hf_model_id": "google/medgemma-2-26B-A4B-it"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "google/medgemma-2-E4B-it",
+      "canonical_url": "https://huggingface.co/google/medgemma-2-E4B-it",
+      "publisher": "google",
+      "published_at": "2026-12-01T10:29:45.000Z",
+      "fetched_at": "2026-12-04T19:39:29.346Z",
+      "excerpt": "google/medgemma-2-E4B-it — any-to-any",
+      "source_ids": {
+        "hf_model_id": "google/medgemma-2-E4B-it"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "microsoft/Sico-GUI-9B",
+      "canonical_url": "https://huggingface.co/microsoft/Sico-GUI-9B",
+      "publisher": "microsoft",
+      "published_at": "2026-12-04T07:06:55.000Z",
+      "fetched_at": "2026-12-04T19:39:29.346Z",
+      "excerpt": "microsoft/Sico-GUI-9B — image-text-to-text",
+      "source_ids": {
+        "hf_model_id": "microsoft/Sico-GUI-9B"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "microsoft/Sico-GUI-4B",
+      "canonical_url": "https://huggingface.co/microsoft/Sico-GUI-4B",
+      "publisher": "microsoft",
+      "published_at": "2026-12-04T07:06:52.000Z",
+      "fetched_at": "2026-12-04T19:39:29.346Z",
+      "excerpt": "microsoft/Sico-GUI-4B — image-text-to-text",
+      "source_ids": {
+        "hf_model_id": "microsoft/Sico-GUI-4B"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "microsoft/Sico-GUI-2B",
+      "canonical_url": "https://huggingface.co/microsoft/Sico-GUI-2B",
+      "publisher": "microsoft",
+      "published_at": "2026-12-04T07:06:50.000Z",
+      "fetched_at": "2026-12-04T19:39:29.346Z",
+      "excerpt": "microsoft/Sico-GUI-2B — image-text-to-text",
+      "source_ids": {
+        "hf_model_id": "microsoft/Sico-GUI-2B"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "microsoft/Sico-GUI-0.8B",
+      "canonical_url": "https://huggingface.co/microsoft/Sico-GUI-0.8B",
+      "publisher": "microsoft",
+      "published_at": "2026-12-04T07:06:48.000Z",
+      "fetched_at": "2026-12-04T19:39:29.346Z",
+      "excerpt": "microsoft/Sico-GUI-0.8B — image-text-to-text",
+      "source_ids": {
+        "hf_model_id": "microsoft/Sico-GUI-0.8B"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "microsoft/vermeer-L-esm6B-multiscale",
+      "canonical_url": "https://huggingface.co/microsoft/vermeer-L-esm6B-multiscale",
+      "publisher": "microsoft",
+      "published_at": "2026-11-30T20:10:35.000Z",
+      "fetched_at": "2026-12-04T19:39:29.346Z",
+      "excerpt": "microsoft/vermeer-L-esm6B-multiscale",
+      "source_ids": {
+        "hf_model_id": "microsoft/vermeer-L-esm6B-multiscale"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "microsoft/vermeer-L-CA",
+      "canonical_url": "https://huggingface.co/microsoft/vermeer-L-CA",
+      "publisher": "microsoft",
+      "published_at": "2026-11-30T20:09:33.000Z",
+      "fetched_at": "2026-12-04T19:39:29.346Z",
+      "excerpt": "microsoft/vermeer-L-CA",
+      "source_ids": {
+        "hf_model_id": "microsoft/vermeer-L-CA"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "Qwen/Qwen4-35B-A3B-FP8",
+      "canonical_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+      "publisher": "Qwen",
+      "published_at": "2026-12-03T02:46:44.000Z",
+      "fetched_at": "2026-12-04T19:39:29.346Z",
+      "excerpt": "Qwen/Qwen4-35B-A3B-FP8 — image-text-to-text",
+      "source_ids": {
+        "hf_model_id": "Qwen/Qwen4-35B-A3B-FP8"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "Qwen/Qwen4-35B-A3B",
+      "canonical_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "publisher": "Qwen",
+      "published_at": "2026-12-03T02:45:46.000Z",
+      "fetched_at": "2026-12-04T19:39:29.346Z",
+      "excerpt": "Qwen/Qwen4-35B-A3B — image-text-to-text",
+      "source_ids": {
+        "hf_model_id": "Qwen/Qwen4-35B-A3B"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "amazon/ivus_ddpm_generation",
+      "canonical_url": "https://huggingface.co/amazon/ivus_ddpm_generation",
+      "publisher": "amazon",
+      "published_at": "2026-12-03T01:29:18.000Z",
+      "fetched_at": "2026-12-04T19:39:29.346Z",
+      "excerpt": "amazon/ivus_ddpm_generation — unconditional-image-generation",
+      "source_ids": {
+        "hf_model_id": "amazon/ivus_ddpm_generation"
+      },
+      "adapter": "hf-hub"
+    }
+  ]
+}

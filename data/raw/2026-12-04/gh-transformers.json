@@ -1,0 +1,46 @@
+{
+  "adapter": "github-releases",
+  "source": "gh-transformers",
+  "fetched_at": "2026-12-04T19:39:29.308Z",
+  "items": [
+    {
+      "headline": "Release v5.26.0",
+      "canonical_url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+      "publisher": "GitHub: huggingface/transformers",
+      "published_at": "2026-12-04T02:09:29Z",
+      "fetched_at": "2026-12-04T19:39:29.349Z",
+      "excerpt": "## New Model additions ### Qwen4 <img width=\"4096\" height=\"2731\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a8d39373-304f-42be-aa6e-bf883798e5e3\" /> Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU",
+      "source_ids": {
+        "github_repo": "huggingface/transformers",
+        "github_release_tag": "v5.26.0"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "Patch release v5.25.1",
+      "canonical_url": "https://github.com/huggingface/transformers/releases/tag/v5.25.1",
+      "publisher": "GitHub: huggingface/transformers",
+      "published_at": "2026-12-02T17:30:34Z",
+      "fetched_at": "2026-12-04T19:39:29.349Z",
+      "excerpt": "# Patch release v5.25.1 A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below: - Honor tokenizer-configured control-token sanitization in chat templates (#51599) by @younggyoseo - Fix Gemma 4 per-layer inputs under tensor parallelism (#51566) by @dacorvo -",
+      "source_ids": {
+        "github_repo": "huggingface/transformers",
+        "github_release_tag": "v5.25.1"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "Release v5.25.0",
+      "canonical_url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+      "publisher": "GitHub: huggingface/transformers",
+      "published_at": "2026-12-01T18:05:19Z",
+      "fetched_at": "2026-12-04T19:39:29.349Z",
+      "excerpt": "# Release v5.25.0 ## New Model additions ### Ergo <img width=\"1436\" height=\"772\" alt=\"image\" src=\"https://github.com/user-attachments/assets/54729412-44ef-48f6-8ea1-4b8d3d5c88bc\" /> Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to",
+      "source_ids": {
+        "github_repo": "huggingface/transformers",
+        "github_release_tag": "v5.25.0"
+      },
+      "adapter": "github-releases"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "adapter": "github-releases",
+  "source": "gh-langchain",
+  "fetched_at": "2026-12-04T19:39:29.308Z",
+  "items": [
+    {
+      "headline": "langchain-openai==1.8.6",
+      "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6",
+      "publisher": "GitHub: langchain-ai/langchain",
+      "published_at": "2026-12-03T16:59:39Z",
+      "fetched_at": "2026-12-04T19:39:29.348Z",
+      "excerpt": "Changes since langchain-openai==1.8.5 release(openai): 1.8.6 (#42244) fix(openai): keep structured output refusal check in the parser step (#42224) chore(model-profiles): refresh model profile data (#42230) chore(model-profiles): refresh model profile data (#42214) feat(core): expose prompt-cache",
+      "source_ids": {
+        "github_repo": "langchain-ai/langchain",
+        "github_release_tag": "langchain-openai==1.8.6"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "langchain-core==1.9.0",
+      "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0",
+      "publisher": "GitHub: langchain-ai/langchain",
+      "published_at": "2026-12-03T16:25:38Z",
+      "fetched_at": "2026-12-04T19:39:29.348Z",
+      "excerpt": "Changes since langchain-core==1.8.5 release(core): 1.9.0 (#42242) feat(core): give every `BaseMessage` an id by default (#42073) feat(core): prepare message ids for an auto-generated default (#42069) fix(core): standardize more content block shapes in content_blocks (#42205) fix(core): resolve",
+      "source_ids": {
+        "github_repo": "langchain-ai/langchain",
+        "github_release_tag": "langchain-core==1.9.0"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "langchain-anthropic==1.8.0",
+      "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0",
+      "publisher": "GitHub: langchain-ai/langchain",
+      "published_at": "2026-12-03T17:02:17Z",
+      "fetched_at": "2026-12-04T19:39:29.348Z",
+      "excerpt": "Changes since langchain-anthropic==1.7.13 chore(anthropic): update test cassettes following removal of sonnet 4.5 from model profiles (#42245) release(anthropic): 1.8.0 (#42243) feat(anthropic): add `AnthropicPauseTurnMiddleware` to finish paused turns (#41639) chore(model-profiles): refresh model",
+      "source_ids": {
+        "github_repo": "langchain-ai/langchain",
+        "github_release_tag": "langchain-anthropic==1.8.0"
+      },
+      "adapter": "github-releases"
+    }
+  ]
+}

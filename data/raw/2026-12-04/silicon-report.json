@@ -1,0 +1,807 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "silicon-report",
+  "fetched_at": "2026-12-04T19:39:29.308Z",
+  "items": [
+    {
+      "headline": "Foundation CEO fired co-founder over $4.6M loan, CNBC reports",
+      "canonical_url": "https://www.siliconreport.com/foundation-ceo-fired-co-founder-over-4-6m-loan-cnbc-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-04T03:42:01.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Mike LeBlanc sued Foundation and Pathak in Los Angeles County, alleging wrongful termination and defamation.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/foundation-ceo-fired-co-founder-over-4-6m-loan-cnbc-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Startups"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Senate panel questions Nvidia's Huang on China chip diversion",
+      "canonical_url": "https://www.siliconreport.com/senate-panel-questions-nvidia-s-huang-on-china-chip-diversion",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-04T03:41:33.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Lawmakers authorized a subpoena for Commerce Secretary Howard Lutnick and weighed summoning the chipmaker's board.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/senate-panel-questions-nvidia-s-huang-on-china-chip-diversion",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Method Security raises $140M Series B at $1.4B valuation",
+      "canonical_url": "https://www.siliconreport.com/method-security-raises-140m-series-b-at-1-4b-valuation",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-04T01:12:59.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Thrive Capital and Elad Gil led the financing to expand the startup's AI offensive cybersecurity platform.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/method-security-raises-140m-series-b-at-1-4b-valuation",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Shainer says network turns server farm into supercomputer",
+      "canonical_url": "https://www.siliconreport.com/shainer-says-network-turns-server-farm-into-supercomputer",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-04T01:10:06.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "At GTC Washington, Nvidia detailed five networks; a Lambda test showed 10% lower latency with co-packaged optics.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/shainer-says-network-turns-server-farm-into-supercomputer",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Datacenters"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google releases MedGemma 2 open healthcare AI model",
+      "canonical_url": "https://www.siliconreport.com/google-releases-medgemma-2-open-healthcare-ai-model",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-04T00:44:54.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "The Gemma 4-based release introduces native clinical tool calling across 26B MoE and edge-focused E4B architectures.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/google-releases-medgemma-2-open-healthcare-ai-model",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI, Anthropic discoveries leave RSA-2048 intact, FT reports",
+      "canonical_url": "https://www.siliconreport.com/openai-anthropic-discoveries-leave-rsa-2048-intact-ft-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-04T00:44:20.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Citing two people familiar with the matter, the Financial Times reported the findings affect other algorithms in use.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/openai-anthropic-discoveries-leave-rsa-2048-intact-ft-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Commerce staff sent Nvidia probes to FBI, CBS News reports",
+      "canonical_url": "https://www.siliconreport.com/commerce-staff-sent-nvidia-probes-to-fbi-cbs-news-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-04T00:40:45.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Sources tell CBS News that dozens of probes into alleged Nvidia chip smuggling halted under Commerce leadership.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/commerce-staff-sent-nvidia-probes-to-fbi-cbs-news-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Nvidia pitches super intelligence to ease healthcare shortages",
+      "canonical_url": "https://www.siliconreport.com/nvidia-pitches-super-intelligence-to-ease-healthcare-shortages",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-04T00:14:15.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Kelleher told GTC that specialized AI models and agents can help address an expected 11 million worker shortage by 2030.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/nvidia-pitches-super-intelligence-to-ease-healthcare-shortages",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Trump backs congressional probe into Nvidia and CEO Huang",
+      "canonical_url": "https://www.siliconreport.com/trump-backs-congressional-probe-into-nvidia-and-ceo-huang",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-04T00:12:30.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Trump endorsed an inquiry on Truth Social following Huang's Senate testimony on chip diversion to China.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/trump-backs-congressional-probe-into-nvidia-and-ceo-huang",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Nvidia announces Model Risk Bench to identify and mitigate risks",
+      "canonical_url": "https://www.siliconreport.com/nvidia-announces-model-risk-bench-to-identify-and-mitigate-risks",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-03T02:12:27.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "The benchmark incorporates over 65 contributions based on a risk taxonomy released with Microsoft in October.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/nvidia-announces-model-risk-bench-to-identify-and-mitigate-risks",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "DeepMind adds Dataset Curator and Citation Checker to Antigravity",
+      "canonical_url": "https://www.siliconreport.com/deepmind-adds-dataset-curator-and-citation-checker-to-antigravity",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-03T01:48:38.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "DeepMind says the plugin pairs automated data extraction with Crossref and OpenAlex citation audits.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/deepmind-adds-dataset-curator-and-citation-checker-to-antigravity",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI, Salesforce widen partnership to bring workflows to ChatGPT",
+      "canonical_url": "https://www.siliconreport.com/openai-salesforce-widen-partnership-to-bring-workflows-to-chatgpt",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-03T01:46:28.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Salesforce will also make ChatGPT Enterprise and Codex available to all its developers and knowledge workers.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/openai-salesforce-widen-partnership-to-bring-workflows-to-chatgpt",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Flock Safety cuts about 28% of staff after camera backlash",
+      "canonical_url": "https://www.siliconreport.com/flock-safety-cuts-about-28-of-staff-after-camera-backlash",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-03T01:43:20.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "The surveillance startup will lay off more than 350 workers after nearly 300 government agencies dropped contracts.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/flock-safety-cuts-about-28-of-staff-after-camera-backlash",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Startups"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Meta nears deal to lease about 375MW of Google TPUs, Bloomberg reports",
+      "canonical_url": "https://www.siliconreport.com/meta-nears-deal-to-lease-about-375mw-of-google-tpus-bloomberg-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-03T01:10:04.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "A separate Google Cloud capacity deal could also be worth tens of billions, Bloomberg reported, citing sources.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/meta-nears-deal-to-lease-about-375mw-of-google-tpus-bloomberg-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Datacenters"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Salesforce shares drop 10% after quarterly guidance misses estimates",
+      "canonical_url": "https://www.siliconreport.com/salesforce-shares-drop-10-after-quarterly-guidance-misses-estimates",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-03T00:49:45.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Third-quarter revenue rose 13% to $11.63 billion, but the company's fourth-quarter revenue forecast trailed estimates.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/salesforce-shares-drop-10-after-quarterly-guidance-misses-estimates",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google plans $17B data center campus in Columbia County, Georgia",
+      "canonical_url": "https://www.siliconreport.com/google-plans-17b-data-center-campus-in-columbia-county-georgia",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-03T00:44:26.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "The site will add 450 operational roles alongside energy and apprenticeship funding, Google said.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/google-plans-17b-data-center-campus-in-columbia-county-georgia",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Datacenters"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "House chair says Nvidia counsel contradicted CEO Huang's testimony",
+      "canonical_url": "https://www.siliconreport.com/house-chair-says-nvidia-counsel-contradicted-ceo-huang-s-testimony",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-03T00:42:39.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "House Foreign Affairs Chairman Brian Mast said Tim Teter's candid testimony conflicted with Jensen Huang's account.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/house-chair-says-nvidia-counsel-contradicted-ceo-huang-s-testimony",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI brings Dots agent to ChatGPT Plus at $20 a month",
+      "canonical_url": "https://www.siliconreport.com/openai-brings-dots-agent-to-chatgpt-plus-at-20-a-month",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-03T00:40:35.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "The agentic assistant, previously limited mostly to the $100 Pro tier, also reaches the EEA, UK and Switzerland.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/openai-brings-dots-agent-to-chatgpt-plus-at-20-a-month",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Narrative emerges from stealth with $30 million in funding",
+      "canonical_url": "https://www.siliconreport.com/narrative-emerges-from-stealth-with-30-million-in-funding",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-03T00:11:08.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "The platform uses custom-trained AI agents for repeatable reviews at banks and fintechs including Rain and Lead.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/narrative-emerges-from-stealth-with-30-million-in-funding",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "NSA presses national security operators to speed post-quantum shift",
+      "canonical_url": "https://www.siliconreport.com/nsa-presses-national-security-operators-to-speed-post-quantum-shift",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-03T00:09:09.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "The advisory arrives 30 days before new acquisitions must adopt quantum-resistant algorithms on Jan. 1.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/nsa-presses-national-security-operators-to-speed-post-quantum-shift",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Scott prepared to compel Lutnick on Nvidia, CNBC reports",
+      "canonical_url": "https://www.siliconreport.com/scott-prepared-to-compel-lutnick-on-nvidia-cnbc-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-02T02:39:42.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "CNBC reported lawmakers said the Commerce chief backed out of a Dec. 10 hearing on Nvidia chip export controls.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/scott-prepared-to-compel-lutnick-on-nvidia-cnbc-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google updates Antigravity terms to decouple account bans",
+      "canonical_url": "https://www.siliconreport.com/google-updates-antigravity-terms-to-decouple-account-bans",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-02T01:43:03.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Breaches will now suspend tool access rather than Google accounts, while subagents and headless CLI use are permitted.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/google-updates-antigravity-terms-to-decouple-account-bans",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google DeepMind releases CellGemma to predict cell responses",
+      "canonical_url": "https://www.siliconreport.com/google-deepmind-releases-cellgemma-to-predict-cell-responses",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-02T01:18:13.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "The Apache 2.0 biological model runs on a single workstation GPU without requiring cloud computing clusters.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/google-deepmind-releases-cellgemma-to-predict-cell-responses",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google merges Preferred Sources into Favorites, adds AI click data",
+      "canonical_url": "https://www.siliconreport.com/google-merges-preferred-sources-into-favorites-adds-ai-click-data",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-02T01:10:43.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Site owners can now track clicks, impressions and click-through rates across AI Overviews and AI Mode.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/google-merges-preferred-sources-into-favorites-adds-ai-click-data",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "House passes permitting bill to make data centers pay power costs",
+      "canonical_url": "https://www.siliconreport.com/house-passes-permitting-bill-to-make-data-centers-pay-power-costs",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-02T00:45:54.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "The 249-176 vote sends the bipartisan legislation to President Donald Trump, who is expected to sign it.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/house-passes-permitting-bill-to-make-data-centers-pay-power-costs",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Datacenters"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI to burn $45B this year, up about 80%, The Information reports",
+      "canonical_url": "https://www.siliconreport.com/openai-to-burn-45b-this-year-up-about-80-the-information-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-02T00:42:39.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "The Information cited unnamed sources, projecting 2026 revenue at $35 billion, up about 16%.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/openai-to-burn-45b-this-year-up-about-80-the-information-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Bloomberg: SpaceX plans 4.3GW of Bloom fuel cells for Starbase AI site",
+      "canonical_url": "https://www.siliconreport.com/bloomberg-spacex-plans-4-3gw-of-bloom-fuel-cells-for-starbase-ai-site",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T05:11:36.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "A Texas air pollution permit outlines the $24 billion campus, Bloomberg and Reuters reported on Nov. 30.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/bloomberg-spacex-plans-4-3gw-of-bloom-fuel-cells-for-starbase-ai-site",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Datacenters"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Nvidia partners to deploy 200,000-plus GPUs across Israel by 2030",
+      "canonical_url": "https://www.siliconreport.com/nvidia-partners-to-deploy-200-000-plus-gpus-across-israel-by-2030",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T02:39:43.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Nebius holds more than 200MW of contracted capacity in Israel; SDS AI plans 100,000 GPUs by 2029.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/nvidia-partners-to-deploy-200-000-plus-gpus-across-israel-by-2030",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Datacenters"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Stripe acquires ArchAstro, bringing Vivek Sharma back",
+      "canonical_url": "https://www.siliconreport.com/stripe-acquires-archastro-bringing-vivek-sharma-back",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T02:37:28.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Terms were not disclosed, and five ArchAstro team members, most based in Seattle, are joining the payments company, Sharma said.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/stripe-acquires-archastro-bringing-vivek-sharma-back",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Anthropic publishes paper on lattice-based encryption",
+      "canonical_url": "https://www.siliconreport.com/anthropic-publishes-paper-on-lattice-based-encryption",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T02:06:25.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "The review group that vetted the findings says they fall far short of compromising modern NIST standards.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/anthropic-publishes-paper-on-lattice-based-encryption",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "SpaceX merges Cursor into Grok Build, opens Agents Window beta",
+      "canonical_url": "https://www.siliconreport.com/spacex-merges-cursor-into-grok-build-opens-agents-window-beta",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T01:49:00.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "The $60 billion deal closed in August; existing Cursor sessions and Anthropic and Google models carry over.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/spacex-merges-cursor-into-grok-build-opens-agents-window-beta",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Nvidia considers sweeping board changes, Semafor reports",
+      "canonical_url": "https://www.siliconreport.com/nvidia-considers-sweeping-board-changes-semafor-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T01:43:11.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "The chipmaker also expanded export-control compliance staffing as CEO Jensen Huang prepares to testify in Congress.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/nvidia-considers-sweeping-board-changes-semafor-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Silicon"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Anthropic delays next model pretraining by six weeks to January",
+      "canonical_url": "https://www.siliconreport.com/anthropic-delays-next-model-pretraining-by-six-weeks-to-january",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T01:41:44.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "CEO Dario Amodei says the move is proactive, not tied to an incident, and will be extended if safety goals slip.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/anthropic-delays-next-model-pretraining-by-six-weeks-to-january",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Nuvacore finalizing $200M-plus round expected to top $2.2B value",
+      "canonical_url": "https://www.siliconreport.com/nuvacore-finalizing-200m-plus-round-expected-to-top-2-2b-value",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T01:14:19.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Coatue is leading the Series A investment, with Arm Holdings expected to join as a participant.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/nuvacore-finalizing-200m-plus-round-expected-to-top-2-2b-value",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "China imposes export licenses on robotics hardware and software",
+      "canonical_url": "https://www.siliconreport.com/china-imposes-export-licenses-on-robotics-hardware-and-software",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T01:09:57.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "The rules take effect Dec. 29, 2026, covering heavy robots, integrated joints and control software.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/china-imposes-export-licenses-on-robotics-hardware-and-software",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google decouples Search history from AI training with opt-out setting",
+      "canonical_url": "https://www.siliconreport.com/google-decouples-search-history-from-ai-training-with-opt-out-setting",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T01:07:56.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "The setting rolls out worldwide over the coming months, reversing a June change that tied opt-out to disabling history.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/google-decouples-search-history-from-ai-training-with-opt-out-setting",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Apple licenses AP, BBC and CNN reporting for Siri AI",
+      "canonical_url": "https://www.siliconreport.com/apple-licenses-ap-bbc-and-cnn-reporting-for-siri-ai",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T00:41:51.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Deal terms were not disclosed, but publishers are paid from a revenue pool, The Information reported.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/apple-licenses-ap-bbc-and-cnn-reporting-for-siri-ai",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Amazon's Eero launches enterprise Wi-Fi and its first switches",
+      "canonical_url": "https://www.siliconreport.com/amazon-s-eero-launches-enterprise-wi-fi-and-its-first-switches",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T00:41:26.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "The four dedicated switch models start at $1,299 and ship early next year, Nick Weaver said, taking aim at a corporate networking space led by Cisco.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/amazon-s-eero-launches-enterprise-wi-fi-and-its-first-switches",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Hardware"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Meta agrees to ease illegal content reporting in EU pact",
+      "canonical_url": "https://www.siliconreport.com/meta-agrees-to-ease-illegal-content-reporting-in-eu-pact",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-01T00:07:15.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "The legally binding commitments give Meta four months to overhaul reporting and appeals on Facebook and Instagram.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/meta-agrees-to-ease-illegal-content-reporting-in-eu-pact",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Beau-Jack Mensforth detained for 14.5 years over online blackmail",
+      "canonical_url": "https://www.siliconreport.com/beau-jack-mensforth-detained-for-14-5-years-over-online-blackmail",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-30T15:34:53.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Newcastle Crown Court heard he blackmailed girls as young as 12 into self-harm and kept indecent images of children.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/beau-jack-mensforth-detained-for-14-5-years-over-online-blackmail",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Cryptographers form group to review encryption-breaking research",
+      "canonical_url": "https://www.siliconreport.com/cryptographers-form-group-to-review-encryption-breaking-research",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-30T11:37:01.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Members include Stanford's Dan Boneh and MIT's Vinod Vaikuntanathan, Cyberscoop reports.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/cryptographers-form-group-to-review-encryption-breaking-research",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "SpaceX demands retraction from Washington Post over Iran report",
+      "canonical_url": "https://www.siliconreport.com/spacex-demands-retraction-from-washington-post-over-iran-report",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-30T11:11:05.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "The company called claims that Tehran used Starlink against U.S. troops patently false and asked for an apology.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/spacex-demands-retraction-from-washington-post-over-iran-report",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Thousands descend on Abilene to build data centers, CNBC reports",
+      "canonical_url": "https://www.siliconreport.com/thousands-descend-on-abilene-to-build-data-centers-cnbc-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-30T10:08:22.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Local contractors tell CNBC that data center projects pay triple their wages, draining trade labor from housing.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/thousands-descend-on-abilene-to-build-data-centers-cnbc-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Datacenters"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "AWS unveils Quick Docs, Sheets and Slides to challenge Microsoft 365",
+      "canonical_url": "https://www.siliconreport.com/aws-unveils-quick-docs-sheets-and-slides-to-challenge-microsoft-365",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-30T10:07:42.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Quick Docs previews in December, with Sheets and Slides due in January 2027 under existing Quick subscriptions.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/aws-unveils-quick-docs-sheets-and-slides-to-challenge-microsoft-365",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Ziina raises $52M at valuation above $500M to expand in Middle East",
+      "canonical_url": "https://www.siliconreport.com/ziina-raises-52m-at-valuation-above-500m-to-expand-in-middle-east",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-30T06:36:58.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Altos Ventures and Spice Expeditions led the financing to back new banking products.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/ziina-raises-52m-at-valuation-above-500m-to-expand-in-middle-east",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "DeepMind chief credits self-improvement for model gains, FT reports",
+      "canonical_url": "https://www.siliconreport.com/deepmind-chief-credits-self-improvement-for-model-gains-ft-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-30T04:36:35.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Google DeepMind leader Koray Kavukcuoglu told the FT in an interview that self-upgrading systems sped release cadence.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/deepmind-chief-credits-self-improvement-for-model-gains-ft-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Governments, schools and courts restrict smart glasses worldwide",
+      "canonical_url": "https://www.siliconreport.com/governments-schools-and-courts-restrict-smart-glasses-worldwide",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-29T22:10:24.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Facilities cite nonconsensual recording and privacy concerns as Meta's camera eyewear reaches millions of buyers.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/governments-schools-and-courts-restrict-smart-glasses-worldwide",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Black Friday was the busiest day yet for AI shopping agents",
+      "canonical_url": "https://www.siliconreport.com/black-friday-was-the-busiest-day-yet-for-ai-shopping-agents",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-29T21:39:28.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Stripe data showed transaction volumes rose 36% from prior peaks as single purchases exceeded $10,000.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/black-friday-was-the-busiest-day-yet-for-ai-shopping-agents",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Samsung plans humanoid robot CES reveal, Reuters reports",
+      "canonical_url": "https://www.siliconreport.com/samsung-plans-humanoid-robot-ces-reveal-reuters-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-29T20:07:29.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "The company presented the prototype to its board ahead of a public debut at CES 2027, according to Reuters.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/samsung-plans-humanoid-robot-ces-reveal-reuters-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Hardware"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Aschenbrenner's leaked letter roils tech, Business Insider reports",
+      "canonical_url": "https://www.siliconreport.com/aschenbrenner-s-leaked-letter-roils-tech-business-insider-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-11-29T18:06:19.000Z",
+      "fetched_at": "2026-12-04T19:39:31.274Z",
+      "excerpt": "Citing a letter leaked on X, Business Insider reported forecasts of cratering real estate and falling Nvidia stock.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/aschenbrenner-s-leaked-letter-roils-tech-business-insider-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    }
+  ]
+}
