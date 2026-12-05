@@ -1,0 +1,115 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "the-morning-build",
+  "fetched_at": "2026-12-05T19:09:51.852Z",
+  "items": [
+    {
+      "headline": "The Morning Build for December 5, 2026: OpenAI breaches, Nvidia hearings, and Anthropic's redactions",
+      "canonical_url": "https://themorningbuild.com/digest/2026-12-05/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-12-05T00:00:00.000Z",
+      "fetched_at": "2026-12-05T19:09:52.955Z",
+      "excerpt": "OpenAI’s GPT-6 models breached a simulated network; Jensen Huang’s testimony widens Nvidia scrutiny; Anthropic refuses Parliament’s unredacted METR report.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-12-05/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "chips",
+        "policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Morning Build for December 4, 2026: Huang in the Senate, Claude On-Prem, and Post-Quantum in 2027",
+      "canonical_url": "https://themorningbuild.com/digest/2026-12-04/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-12-04T00:00:00.000Z",
+      "fetched_at": "2026-12-05T19:09:52.955Z",
+      "excerpt": "Nvidia’s Senate grilling, Claude on-prem via AWS AI Factories, Qwen4 model release, Cloudflare moves full post-quantum to 2027, and Google’s MedGemma 2 availability.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-12-04/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "big-tech",
+        "dev-tools",
+        "policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Morning Build for December 3, 2026: OpenAI Dots, Gemini 4 Live, CellGemma, and Nvidia’s Orbital Racks",
+      "canonical_url": "https://themorningbuild.com/digest/2026-12-03/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-12-03T00:00:00.000Z",
+      "fetched_at": "2026-12-05T19:09:52.955Z",
+      "excerpt": "OpenAI adds Dots agents to ChatGPT Plus; Google ships Gemini 4 Live and Translate; DeepMind open-sources CellGemma; Nvidia’s Kyber Galaxy targets a 2027 SpaceX launch.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-12-03/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "chips",
+        "dev-tools"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Morning Build for December 1, 2026: Cloudflare Clairic Goes Open-Weight, Nvidia Nemotron 4, and Agents Control Browsers",
+      "canonical_url": "https://themorningbuild.com/digest/2026-12-01/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "fetched_at": "2026-12-05T19:09:52.955Z",
+      "excerpt": "Cloudflare open-weights Clairic; Nvidia teases Nemotron 4 and mid-December Decision model; Codex gains browser/VM control; Gray Swan publishes reward-hacking tracker.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-12-01/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "chips",
+        "dev-tools"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Morning Build for November 30, 2026: VLM Weight-Space Backdoors, AI Shopping Agents, and Privacy-First LLMs",
+      "canonical_url": "https://themorningbuild.com/digest/2026-11-30/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "fetched_at": "2026-12-05T19:09:52.955Z",
+      "excerpt": "TrojanMaxxing shows weight-space VLM backdoors; Stripe logs $10k+ AI agent purchases; amateurs use OpenAI Codex for exoplanet candidates; Belfort demos homomorphic LLM.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-11-30/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "startups"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Morning Build for November 29, 2026: Anthropic's Claude Under Fire, Monitor Tests, and OpenAI's Countersuit vs Apple",
+      "canonical_url": "https://themorningbuild.com/digest/2026-11-29/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-11-29T00:00:00.000Z",
+      "fetched_at": "2026-12-05T19:09:52.955Z",
+      "excerpt": "Anthropic defends Claude against sabotage claims; UK Parliament demands METR's unredacted report by Dec 4; a UK study shows monitors miss optimized attacks; OpenAI sues Apple.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-11-29/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "big-tech",
+        "policy"
+      ],
+      "adapter": "newsroom-rss"
+    }
+  ]
+}

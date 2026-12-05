@@ -1,0 +1,631 @@
+{
+  "adapter": "lab-blogs",
+  "source": "anthropic-news",
+  "fetched_at": "2026-12-05T19:09:51.852Z",
+  "items": [
+    {
+      "headline": "Advancing Claude For Financial Services",
+      "canonical_url": "https://www.anthropic.com/news/advancing-claude-for-financial-services",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T03:00:59.128Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Advancing Claude For Financial Services",
+      "source_ids": {
+        "slug": "advancing-claude-for-financial-services"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Ai For Science Expands Foundations Research Institutions",
+      "canonical_url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-01T19:43:34.236Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Ai For Science Expands Foundations Research Institutions",
+      "source_ids": {
+        "slug": "ai-for-science-expands-foundations-research-institutions"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Anthropic Cyber Mission",
+      "canonical_url": "https://www.anthropic.com/news/anthropic-cyber-mission",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T03:00:59.134Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Anthropic Cyber Mission",
+      "source_ids": {
+        "slug": "anthropic-cyber-mission"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Canadian Ai Research",
+      "canonical_url": "https://www.anthropic.com/news/canadian-ai-research",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-01T19:44:04.863Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Canadian Ai Research",
+      "source_ids": {
+        "slug": "canadian-ai-research"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Claude Corps",
+      "canonical_url": "https://www.anthropic.com/news/claude-corps",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T03:00:59.135Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Claude Corps",
+      "source_ids": {
+        "slug": "claude-corps"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Claude Design Anthropic Labs",
+      "canonical_url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T02:29:52.899Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Claude Design Anthropic Labs",
+      "source_ids": {
+        "slug": "claude-design-anthropic-labs"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Claude Fable 5 Mythos 5",
+      "canonical_url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T02:29:52.889Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Claude Fable 5 Mythos 5",
+      "source_ids": {
+        "slug": "claude-fable-5-mythos-5"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Claude For Life Sciences",
+      "canonical_url": "https://www.anthropic.com/news/claude-for-life-sciences",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T03:00:59.135Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Claude For Life Sciences",
+      "source_ids": {
+        "slug": "claude-for-life-sciences"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Claude For Nonprofits",
+      "canonical_url": "https://www.anthropic.com/news/claude-for-nonprofits",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T02:29:52.888Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Claude For Nonprofits",
+      "source_ids": {
+        "slug": "claude-for-nonprofits"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Claude For Small Business",
+      "canonical_url": "https://www.anthropic.com/news/claude-for-small-business",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T02:29:52.887Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Claude For Small Business",
+      "source_ids": {
+        "slug": "claude-for-small-business"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Claude Haiku 4 5",
+      "canonical_url": "https://www.anthropic.com/news/claude-haiku-4-5",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T03:00:59.138Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Claude Haiku 4 5",
+      "source_ids": {
+        "slug": "claude-haiku-4-5"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Claude Opus 4 5",
+      "canonical_url": "https://www.anthropic.com/news/claude-opus-4-5",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T03:00:59.133Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Claude Opus 4 5",
+      "source_ids": {
+        "slug": "claude-opus-4-5"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Claude Opus 4 6",
+      "canonical_url": "https://www.anthropic.com/news/claude-opus-4-6",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T03:00:59.137Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Claude Opus 4 6",
+      "source_ids": {
+        "slug": "claude-opus-4-6"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Claude Opus 4 7",
+      "canonical_url": "https://www.anthropic.com/news/claude-opus-4-7",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T02:29:52.894Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Claude Opus 4 7",
+      "source_ids": {
+        "slug": "claude-opus-4-7"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Claude Opus 4 8",
+      "canonical_url": "https://www.anthropic.com/news/claude-opus-4-8",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T02:29:52.895Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Claude Opus 4 8",
+      "source_ids": {
+        "slug": "claude-opus-4-8"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Claude Opus 5",
+      "canonical_url": "https://www.anthropic.com/news/claude-opus-5",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T03:00:59.136Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Claude Opus 5",
+      "source_ids": {
+        "slug": "claude-opus-5"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Claude Science Ai Workbench",
+      "canonical_url": "https://www.anthropic.com/news/claude-science-ai-workbench",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-04T19:59:32.280Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Claude Science Ai Workbench",
+      "source_ids": {
+        "slug": "claude-science-ai-workbench"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Claude Sonnet 4 5",
+      "canonical_url": "https://www.anthropic.com/news/claude-sonnet-4-5",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T03:00:59.132Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Claude Sonnet 4 5",
+      "source_ids": {
+        "slug": "claude-sonnet-4-5"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Claude Sonnet 4 6",
+      "canonical_url": "https://www.anthropic.com/news/claude-sonnet-4-6",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T03:00:59.128Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Claude Sonnet 4 6",
+      "source_ids": {
+        "slug": "claude-sonnet-4-6"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Claude Sonnet 5",
+      "canonical_url": "https://www.anthropic.com/news/claude-sonnet-5",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T03:00:59.129Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Claude Sonnet 5",
+      "source_ids": {
+        "slug": "claude-sonnet-5"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Cyber Verification Program",
+      "canonical_url": "https://www.anthropic.com/news/cyber-verification-program",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-01T19:43:29.119Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Cyber Verification Program",
+      "source_ids": {
+        "slug": "cyber-verification-program"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Enterprise Frontier Safeguards",
+      "canonical_url": "https://www.anthropic.com/news/enterprise-frontier-safeguards",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T02:29:52.893Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Enterprise Frontier Safeguards",
+      "source_ids": {
+        "slug": "enterprise-frontier-safeguards"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Fable Safeguards Jailbreak Framework",
+      "canonical_url": "https://www.anthropic.com/news/fable-safeguards-jailbreak-framework",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T13:54:20.757Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Fable Safeguards Jailbreak Framework",
+      "source_ids": {
+        "slug": "fable-safeguards-jailbreak-framework"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Finance Agents",
+      "canonical_url": "https://www.anthropic.com/news/finance-agents",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T03:00:59.130Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Finance Agents",
+      "source_ids": {
+        "slug": "finance-agents"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Healthcare Life Sciences",
+      "canonical_url": "https://www.anthropic.com/news/healthcare-life-sciences",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T03:00:59.131Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Healthcare Life Sciences",
+      "source_ids": {
+        "slug": "healthcare-life-sciences"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Joint Statement Cryptography",
+      "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-05T17:20:17.324Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Joint Statement Cryptography",
+      "source_ids": {
+        "slug": "joint-statement-cryptography"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Joint Statement Post Quantum Cryptography",
+      "canonical_url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-03T23:14:46.823Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Joint Statement Post Quantum Cryptography",
+      "source_ids": {
+        "slug": "joint-statement-post-quantum-cryptography"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Open Call Guest Investigators Life Sciences",
+      "canonical_url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-01T19:43:31.818Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Open Call Guest Investigators Life Sciences",
+      "source_ids": {
+        "slug": "open-call-guest-investigators-life-sciences"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Redeploying Fable 5",
+      "canonical_url": "https://www.anthropic.com/news/redeploying-fable-5",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T13:54:59.950Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Redeploying Fable 5",
+      "source_ids": {
+        "slug": "redeploying-fable-5"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Roadshow Launch",
+      "canonical_url": "https://www.anthropic.com/news/roadshow-launch",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-01T19:43:36.866Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Roadshow Launch",
+      "source_ids": {
+        "slug": "roadshow-launch"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Wellbeing Research Grants",
+      "canonical_url": "https://www.anthropic.com/news/wellbeing-research-grants",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-01T19:44:02.557Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Wellbeing Research Grants",
+      "source_ids": {
+        "slug": "wellbeing-research-grants"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "2026 Midterms",
+      "canonical_url": "https://www.anthropic.com/research/2026-midterms",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-03T19:05:01.815Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "2026 Midterms",
+      "source_ids": {
+        "slug": "2026-midterms"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Accelerating Scientific Research",
+      "canonical_url": "https://www.anthropic.com/research/accelerating-scientific-research",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T07:43:29.295Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Accelerating Scientific Research",
+      "source_ids": {
+        "slug": "accelerating-scientific-research"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Anthropic Economic Index Insights From Claude Sonnet 3 7",
+      "canonical_url": "https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-01T13:28:23.563Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Anthropic Economic Index Insights From Claude Sonnet 3 7",
+      "source_ids": {
+        "slug": "anthropic-economic-index-insights-from-claude-sonnet-3-7"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Anthropic Education Report How Educators Use Claude",
+      "canonical_url": "https://www.anthropic.com/research/anthropic-education-report-how-educators-use-claude",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-01T13:29:32.658Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Anthropic Education Report How Educators Use Claude",
+      "source_ids": {
+        "slug": "anthropic-education-report-how-educators-use-claude"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Anthropic Education Report How University Students Use Claude",
+      "canonical_url": "https://www.anthropic.com/research/anthropic-education-report-how-university-students-use-claude",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-01T13:27:44.421Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Anthropic Education Report How University Students Use Claude",
+      "source_ids": {
+        "slug": "anthropic-education-report-how-university-students-use-claude"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Anthropic Public Record",
+      "canonical_url": "https://www.anthropic.com/research/anthropic-public-record",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-01T13:25:00.777Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Anthropic Public Record",
+      "source_ids": {
+        "slug": "anthropic-public-record"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Finding Logic Bugs",
+      "canonical_url": "https://www.anthropic.com/research/finding-logic-bugs",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T17:04:45.768Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Finding Logic Bugs",
+      "source_ids": {
+        "slug": "finding-logic-bugs"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Honeytokens",
+      "canonical_url": "https://www.anthropic.com/research/honeytokens",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-03T16:05:18.153Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Honeytokens",
+      "source_ids": {
+        "slug": "honeytokens"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Impact Software Development",
+      "canonical_url": "https://www.anthropic.com/research/impact-software-development",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-01T13:29:02.900Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Impact Software Development",
+      "source_ids": {
+        "slug": "impact-software-development"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Measuring Capabilities Pacing Frontier",
+      "canonical_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-04T19:19:20.399Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Measuring Capabilities Pacing Frontier",
+      "source_ids": {
+        "slug": "measuring-capabilities-pacing-frontier"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Multiagent Systems",
+      "canonical_url": "https://www.anthropic.com/research/multiagent-systems",
+      "publisher": "Anthropic",
+      "published_at": "2026-11-30T19:21:01.801Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Multiagent Systems",
+      "source_ids": {
+        "slug": "multiagent-systems"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Server Firmware Vulnerability",
+      "canonical_url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+      "publisher": "Anthropic",
+      "published_at": "2026-11-30T16:23:25.152Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Server Firmware Vulnerability",
+      "source_ids": {
+        "slug": "server-firmware-vulnerability"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Alignment",
+      "canonical_url": "https://www.anthropic.com/research/team/alignment",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-01T20:02:36.584Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Alignment",
+      "source_ids": {
+        "slug": "alignment"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Economics",
+      "canonical_url": "https://www.anthropic.com/research/team/economics",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-04T21:26:47.998Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Economics",
+      "source_ids": {
+        "slug": "economics"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Frontier Red Team",
+      "canonical_url": "https://www.anthropic.com/research/team/frontier-red-team",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-01T20:03:16.607Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Frontier Red Team",
+      "source_ids": {
+        "slug": "frontier-red-team"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Interpretability",
+      "canonical_url": "https://www.anthropic.com/research/team/interpretability",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-01T20:02:11.248Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Interpretability",
+      "source_ids": {
+        "slug": "interpretability"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Societal Impacts",
+      "canonical_url": "https://www.anthropic.com/research/team/societal-impacts",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-01T19:57:48.423Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Societal Impacts",
+      "source_ids": {
+        "slug": "societal-impacts"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "The Anthropic Economic Index",
+      "canonical_url": "https://www.anthropic.com/research/the-anthropic-economic-index",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-01T13:28:07.892Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "The Anthropic Economic Index",
+      "source_ids": {
+        "slug": "the-anthropic-economic-index"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Wellbeing Ai Use",
+      "canonical_url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "publisher": "Anthropic",
+      "published_at": "2026-12-02T19:23:51.443Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Wellbeing Ai Use",
+      "source_ids": {
+        "slug": "wellbeing-ai-use"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Working With Ai",
+      "canonical_url": "https://www.anthropic.com/research/working-with-ai",
+      "publisher": "Anthropic",
+      "published_at": "2026-11-30T10:08:01.993Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Working With Ai",
+      "source_ids": {
+        "slug": "working-with-ai"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Writing Tools For Agents",
+      "canonical_url": "https://www.anthropic.com/research/writing-tools-for-agents",
+      "publisher": "Anthropic",
+      "published_at": "2026-11-29T20:26:12.428Z",
+      "fetched_at": "2026-12-05T19:09:51.877Z",
+      "excerpt": "Writing Tools For Agents",
+      "source_ids": {
+        "slug": "writing-tools-for-agents"
+      },
+      "adapter": "lab-blogs"
+    }
+  ]
+}
