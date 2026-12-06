@@ -1,0 +1,85 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "ai-atlas",
+  "fetched_at": "2026-12-06T19:07:48.352Z",
+  "items": [
+    {
+      "headline": "OpenAI preprint claims to disprove the smooth four-dimensional Poincaré conjecture",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-05",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-05T21:00:00.000Z",
+      "fetched_at": "2026-12-06T19:07:50.257Z",
+      "excerpt": "OpenAI posted a preprint on 4 December claiming to disprove the smooth four-dimensional Poincaré conjecture by finding exotic four-spheres detected by Khovanov homology.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-05",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Tesla began rolling out FSD-based assisted driving in China for RMB 64,000",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-04",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-04T21:00:00.000Z",
+      "fetched_at": "2026-12-06T19:07:50.257Z",
+      "excerpt": "Tesla began rolling out an FSD-based assisted driving update to eligible AI4 vehicles in mainland China on 4 December, sold as a RMB 64,000 package, about $9,500.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-04",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google released MedGemma 2, open health models on Gemma 4 that call clinical tools",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-03",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-03T21:00:00.000Z",
+      "fetched_at": "2026-12-06T19:07:50.257Z",
+      "excerpt": "Google Research released MedGemma 2 on 3 December, open health models built on Gemma 4 that call clinical tools, in a 26B mixture of experts (MoE) size and a small E4B size.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-03",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Anthropic's Claude can now run in customers' own data centers through AWS AI Factories",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-02",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-02T21:00:00.000Z",
+      "fetched_at": "2026-12-06T19:07:50.257Z",
+      "excerpt": "AWS and Anthropic announced at re:Invent on 2 December that enterprises can run Claude inside their own data centers through AWS AI Factories.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-02",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Amazon released Ergo, a 1.1 trillion parameter open-weight model for coding agents",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-01",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-01T21:00:00.000Z",
+      "fetched_at": "2026-12-06T19:07:50.257Z",
+      "excerpt": "Amazon released Ergo on 1 December, a 1.1 trillion parameter open-weight model that Amazon says scores 74.2% on DeepSWE, priced at $1 per million input tokens and $3 per million output tokens.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-01",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "StepFun released Step 5, a 600B-parameter agentic model scoring 40 on Artificial Analysis",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-11-30",
+      "publisher": "AI Atlas",
+      "published_at": "2026-11-30T21:00:00.000Z",
+      "fetched_at": "2026-12-06T19:07:50.257Z",
+      "excerpt": "StepFun released Step 5 on 30 November, a mixture-of-experts model with 600B total and 27B active parameters that Artificial Analysis scores 40 on its Intelligence Index v5.0.2.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-11-30",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    }
+  ]
+}
