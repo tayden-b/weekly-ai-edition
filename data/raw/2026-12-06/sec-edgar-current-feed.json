@@ -1,0 +1,37 @@
+{
+  "adapter": "sec-edgar",
+  "source": "sec-edgar-current-feed",
+  "fetched_at": "2026-12-06T19:07:48.352Z",
+  "items": [
+    {
+      "headline": "D — Zeta AI Opportunities, LP",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2168415/000216841526000001/0002168415-26-000001-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-04T22:15:38.000Z",
+      "fetched_at": "2026-12-06T19:07:50.056Z",
+      "excerpt": "Filed: 2026-12-04 AccNo: 0002168415-26-000001 Size: 7 KB Item 3C: Investment Company Act Section 3(c) Item 3C.1: Section 3(c)(1)",
+      "source_ids": {
+        "edgar_accession": "0002168415-26-000001",
+        "edgar_cik": "0002168415",
+        "edgar_form": "D",
+        "edgar_items": "3C,3C.1"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "D — Glilot AI LP",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2167543/000147083126001045/0001470831-26-001045-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-04T21:32:25.000Z",
+      "fetched_at": "2026-12-06T19:07:50.056Z",
+      "excerpt": "Filed: 2026-12-04 AccNo: 0001470831-26-001045 Size: 9 KB Item 3C: Investment Company Act Section 3(c) Item 3C.1: Section 3(c)(1) Item 3C.7: Section 3(c)(7)",
+      "source_ids": {
+        "edgar_accession": "0001470831-26-001045",
+        "edgar_cik": "0002167543",
+        "edgar_form": "D",
+        "edgar_items": "3C,3C.1,3C.7"
+      },
+      "adapter": "sec-edgar"
+    }
+  ]
+}
