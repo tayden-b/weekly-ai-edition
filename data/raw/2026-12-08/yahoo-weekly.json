@@ -1,14 +1,14 @@
 {
   "adapter": "markets",
   "source": "yahoo-weekly",
-  "fetched_at": "2026-12-08T00:24:33.157Z",
+  "fetched_at": "2026-12-08T22:16:45.301Z",
   "items": [
     {
       "headline": "NVDA weekly close 138.81 (-7.8% WoW)",
       "canonical_url": "https://finance.yahoo.com/quote/NVDA",
       "publisher": "Yahoo Finance",
       "published_at": "2026-12-04T00:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:33.201Z",
+      "fetched_at": "2026-12-08T22:16:45.367Z",
       "excerpt": "NVIDIA (NVDA) week ending 2026-12-04: close 138.81, -7.8% vs prior weekly close 150.49 (Yahoo Finance daily closes, last trading day per week).",
       "source_ids": {
         "provider": "yahoo-weekly",
@@ -22,20 +22,20 @@
       "adapter": "markets"
     },
     {
-      "headline": "NVDA weekly close 130.87 (-5.7% WoW)",
+      "headline": "NVDA weekly close 129.86 (-6.4% WoW)",
       "canonical_url": "https://finance.yahoo.com/quote/NVDA",
       "publisher": "Yahoo Finance",
-      "published_at": "2026-12-07T00:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:33.201Z",
-      "excerpt": "NVIDIA (NVDA) week ending 2026-12-07: close 130.87, -5.7% vs prior weekly close 138.81 (Yahoo Finance daily closes, last trading day per week).",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "fetched_at": "2026-12-08T22:16:45.367Z",
+      "excerpt": "NVIDIA (NVDA) week ending 2026-12-08: close 129.86, -6.4% vs prior weekly close 138.81 (Yahoo Finance daily closes, last trading day per week).",
       "source_ids": {
         "provider": "yahoo-weekly",
         "ticker": "NVDA",
         "yahoo_symbol": "NVDA",
-        "week_ending": "2026-12-07",
-        "weekly_close": "130.87",
+        "week_ending": "2026-12-08",
+        "weekly_close": "129.86",
         "prior_weekly_close": "138.81",
-        "wow_delta_pct": "-5.7"
+        "wow_delta_pct": "-6.4"
       },
       "adapter": "markets"
     },
@@ -44,7 +44,7 @@
       "canonical_url": "https://finance.yahoo.com/quote/MSFT",
       "publisher": "Yahoo Finance",
       "published_at": "2026-12-04T00:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:33.201Z",
+      "fetched_at": "2026-12-08T22:16:45.367Z",
       "excerpt": "Microsoft (MSFT) week ending 2026-12-04: close 450.00, -8.7% vs prior weekly close 492.85 (Yahoo Finance daily closes, last trading day per week).",
       "source_ids": {
         "provider": "yahoo-weekly",
@@ -58,20 +58,20 @@
       "adapter": "markets"
     },
     {
-      "headline": "MSFT weekly close 458.57 (+1.9% WoW)",
+      "headline": "MSFT weekly close 476.88 (+6.0% WoW)",
       "canonical_url": "https://finance.yahoo.com/quote/MSFT",
       "publisher": "Yahoo Finance",
-      "published_at": "2026-12-07T00:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:33.201Z",
-      "excerpt": "Microsoft (MSFT) week ending 2026-12-07: close 458.57, +1.9% vs prior weekly close 450.00 (Yahoo Finance daily closes, last trading day per week).",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "fetched_at": "2026-12-08T22:16:45.367Z",
+      "excerpt": "Microsoft (MSFT) week ending 2026-12-08: close 476.88, +6.0% vs prior weekly close 450.00 (Yahoo Finance daily closes, last trading day per week).",
       "source_ids": {
         "provider": "yahoo-weekly",
         "ticker": "MSFT",
         "yahoo_symbol": "MSFT",
-        "week_ending": "2026-12-07",
-        "weekly_close": "458.57",
+        "week_ending": "2026-12-08",
+        "weekly_close": "476.88",
         "prior_weekly_close": "450.00",
-        "wow_delta_pct": "1.9"
+        "wow_delta_pct": "6.0"
       },
       "adapter": "markets"
     },
@@ -80,7 +80,7 @@
       "canonical_url": "https://finance.yahoo.com/quote/GOOGL",
       "publisher": "Yahoo Finance",
       "published_at": "2026-12-04T00:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:33.201Z",
+      "fetched_at": "2026-12-08T22:16:45.367Z",
       "excerpt": "Alphabet (GOOGL) week ending 2026-12-04: close 285.39, +3.8% vs prior weekly close 274.96 (Yahoo Finance daily closes, last trading day per week).",
       "source_ids": {
         "provider": "yahoo-weekly",
@@ -94,20 +94,20 @@
       "adapter": "markets"
     },
     {
-      "headline": "GOOGL weekly close 287.75 (+0.8% WoW)",
+      "headline": "GOOGL weekly close 284.55 (-0.3% WoW)",
       "canonical_url": "https://finance.yahoo.com/quote/GOOGL",
       "publisher": "Yahoo Finance",
-      "published_at": "2026-12-07T00:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:33.201Z",
-      "excerpt": "Alphabet (GOOGL) week ending 2026-12-07: close 287.75, +0.8% vs prior weekly close 285.39 (Yahoo Finance daily closes, last trading day per week).",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "fetched_at": "2026-12-08T22:16:45.367Z",
+      "excerpt": "Alphabet (GOOGL) week ending 2026-12-08: close 284.55, -0.3% vs prior weekly close 285.39 (Yahoo Finance daily closes, last trading day per week).",
       "source_ids": {
         "provider": "yahoo-weekly",
         "ticker": "GOOGL",
         "yahoo_symbol": "GOOGL",
-        "week_ending": "2026-12-07",
-        "weekly_close": "287.75",
+        "week_ending": "2026-12-08",
+        "weekly_close": "284.55",
         "prior_weekly_close": "285.39",
-        "wow_delta_pct": "0.8"
+        "wow_delta_pct": "-0.3"
       },
       "adapter": "markets"
     },
@@ -116,7 +116,7 @@
       "canonical_url": "https://finance.yahoo.com/quote/META",
       "publisher": "Yahoo Finance",
       "published_at": "2026-12-04T00:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:33.201Z",
+      "fetched_at": "2026-12-08T22:16:45.367Z",
       "excerpt": "Meta (META) week ending 2026-12-04: close 625.70, -0.5% vs prior weekly close 628.96 (Yahoo Finance daily closes, last trading day per week).",
       "source_ids": {
         "provider": "yahoo-weekly",
@@ -130,20 +130,20 @@
       "adapter": "markets"
     },
     {
-      "headline": "META weekly close 650.60 (+4.0% WoW)",
+      "headline": "META weekly close 660.62 (+5.6% WoW)",
       "canonical_url": "https://finance.yahoo.com/quote/META",
       "publisher": "Yahoo Finance",
-      "published_at": "2026-12-07T00:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:33.201Z",
-      "excerpt": "Meta (META) week ending 2026-12-07: close 650.60, +4.0% vs prior weekly close 625.70 (Yahoo Finance daily closes, last trading day per week).",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "fetched_at": "2026-12-08T22:16:45.367Z",
+      "excerpt": "Meta (META) week ending 2026-12-08: close 660.62, +5.6% vs prior weekly close 625.70 (Yahoo Finance daily closes, last trading day per week).",
       "source_ids": {
         "provider": "yahoo-weekly",
         "ticker": "META",
         "yahoo_symbol": "META",
-        "week_ending": "2026-12-07",
-        "weekly_close": "650.60",
+        "week_ending": "2026-12-08",
+        "weekly_close": "660.62",
         "prior_weekly_close": "625.70",
-        "wow_delta_pct": "4.0"
+        "wow_delta_pct": "5.6"
       },
       "adapter": "markets"
     },
@@ -152,7 +152,7 @@
       "canonical_url": "https://finance.yahoo.com/quote/AMZN",
       "publisher": "Yahoo Finance",
       "published_at": "2026-12-04T00:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:33.201Z",
+      "fetched_at": "2026-12-08T22:16:45.367Z",
       "excerpt": "Amazon (AMZN) week ending 2026-12-04: close 254.52, +0.2% vs prior weekly close 254.12 (Yahoo Finance daily closes, last trading day per week).",
       "source_ids": {
         "provider": "yahoo-weekly",
@@ -166,20 +166,20 @@
       "adapter": "markets"
     },
     {
-      "headline": "AMZN weekly close 255.26 (+0.3% WoW)",
+      "headline": "AMZN weekly close 259.43 (+1.9% WoW)",
       "canonical_url": "https://finance.yahoo.com/quote/AMZN",
       "publisher": "Yahoo Finance",
-      "published_at": "2026-12-07T00:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:33.201Z",
-      "excerpt": "Amazon (AMZN) week ending 2026-12-07: close 255.26, +0.3% vs prior weekly close 254.52 (Yahoo Finance daily closes, last trading day per week).",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "fetched_at": "2026-12-08T22:16:45.367Z",
+      "excerpt": "Amazon (AMZN) week ending 2026-12-08: close 259.43, +1.9% vs prior weekly close 254.52 (Yahoo Finance daily closes, last trading day per week).",
       "source_ids": {
         "provider": "yahoo-weekly",
         "ticker": "AMZN",
         "yahoo_symbol": "AMZN",
-        "week_ending": "2026-12-07",
-        "weekly_close": "255.26",
+        "week_ending": "2026-12-08",
+        "weekly_close": "259.43",
         "prior_weekly_close": "254.52",
-        "wow_delta_pct": "0.3"
+        "wow_delta_pct": "1.9"
       },
       "adapter": "markets"
     },
@@ -188,7 +188,7 @@
       "canonical_url": "https://finance.yahoo.com/quote/AMD",
       "publisher": "Yahoo Finance",
       "published_at": "2026-12-04T00:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:33.201Z",
+      "fetched_at": "2026-12-08T22:16:45.367Z",
       "excerpt": "AMD (AMD) week ending 2026-12-04: close 451.14, +6.3% vs prior weekly close 424.54 (Yahoo Finance daily closes, last trading day per week).",
       "source_ids": {
         "provider": "yahoo-weekly",
@@ -202,20 +202,20 @@
       "adapter": "markets"
     },
     {
-      "headline": "AMD weekly close 428.69 (-5.0% WoW)",
+      "headline": "AMD weekly close 418.96 (-7.1% WoW)",
       "canonical_url": "https://finance.yahoo.com/quote/AMD",
       "publisher": "Yahoo Finance",
-      "published_at": "2026-12-07T00:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:33.201Z",
-      "excerpt": "AMD (AMD) week ending 2026-12-07: close 428.69, -5.0% vs prior weekly close 451.14 (Yahoo Finance daily closes, last trading day per week).",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "fetched_at": "2026-12-08T22:16:45.367Z",
+      "excerpt": "AMD (AMD) week ending 2026-12-08: close 418.96, -7.1% vs prior weekly close 451.14 (Yahoo Finance daily closes, last trading day per week).",
       "source_ids": {
         "provider": "yahoo-weekly",
         "ticker": "AMD",
         "yahoo_symbol": "AMD",
-        "week_ending": "2026-12-07",
-        "weekly_close": "428.69",
+        "week_ending": "2026-12-08",
+        "weekly_close": "418.96",
         "prior_weekly_close": "451.14",
-        "wow_delta_pct": "-5.0"
+        "wow_delta_pct": "-7.1"
       },
       "adapter": "markets"
     },
@@ -224,7 +224,7 @@
       "canonical_url": "https://finance.yahoo.com/quote/TSM",
       "publisher": "Yahoo Finance",
       "published_at": "2026-12-04T00:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:33.201Z",
+      "fetched_at": "2026-12-08T22:16:45.367Z",
       "excerpt": "TSMC (TSM) week ending 2026-12-04: close 358.41, +1.4% vs prior weekly close 353.34 (Yahoo Finance daily closes, last trading day per week).",
       "source_ids": {
         "provider": "yahoo-weekly",
@@ -238,20 +238,20 @@
       "adapter": "markets"
     },
     {
-      "headline": "TSM weekly close 340.80 (-4.9% WoW)",
+      "headline": "TSM weekly close 337.64 (-5.8% WoW)",
       "canonical_url": "https://finance.yahoo.com/quote/TSM",
       "publisher": "Yahoo Finance",
-      "published_at": "2026-12-07T00:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:33.201Z",
-      "excerpt": "TSMC (TSM) week ending 2026-12-07: close 340.80, -4.9% vs prior weekly close 358.41 (Yahoo Finance daily closes, last trading day per week).",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "fetched_at": "2026-12-08T22:16:45.367Z",
+      "excerpt": "TSMC (TSM) week ending 2026-12-08: close 337.64, -5.8% vs prior weekly close 358.41 (Yahoo Finance daily closes, last trading day per week).",
       "source_ids": {
         "provider": "yahoo-weekly",
         "ticker": "TSM",
         "yahoo_symbol": "TSM",
-        "week_ending": "2026-12-07",
-        "weekly_close": "340.80",
+        "week_ending": "2026-12-08",
+        "weekly_close": "337.64",
         "prior_weekly_close": "358.41",
-        "wow_delta_pct": "-4.9"
+        "wow_delta_pct": "-5.8"
       },
       "adapter": "markets"
     },
@@ -260,7 +260,7 @@
       "canonical_url": "https://finance.yahoo.com/quote/AVGO",
       "publisher": "Yahoo Finance",
       "published_at": "2026-12-04T00:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:33.201Z",
+      "fetched_at": "2026-12-08T22:16:45.367Z",
       "excerpt": "Broadcom (AVGO) week ending 2026-12-04: close 317.18, +1.5% vs prior weekly close 312.34 (Yahoo Finance daily closes, last trading day per week).",
       "source_ids": {
         "provider": "yahoo-weekly",
@@ -274,20 +274,20 @@
       "adapter": "markets"
     },
     {
-      "headline": "AVGO weekly close 310.22 (-2.2% WoW)",
+      "headline": "AVGO weekly close 312.04 (-1.6% WoW)",
       "canonical_url": "https://finance.yahoo.com/quote/AVGO",
       "publisher": "Yahoo Finance",
-      "published_at": "2026-12-07T00:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:33.201Z",
-      "excerpt": "Broadcom (AVGO) week ending 2026-12-07: close 310.22, -2.2% vs prior weekly close 317.18 (Yahoo Finance daily closes, last trading day per week).",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "fetched_at": "2026-12-08T22:16:45.367Z",
+      "excerpt": "Broadcom (AVGO) week ending 2026-12-08: close 312.04, -1.6% vs prior weekly close 317.18 (Yahoo Finance daily closes, last trading day per week).",
       "source_ids": {
         "provider": "yahoo-weekly",
         "ticker": "AVGO",
         "yahoo_symbol": "AVGO",
-        "week_ending": "2026-12-07",
-        "weekly_close": "310.22",
+        "week_ending": "2026-12-08",
+        "weekly_close": "312.04",
         "prior_weekly_close": "317.18",
-        "wow_delta_pct": "-2.2"
+        "wow_delta_pct": "-1.6"
       },
       "adapter": "markets"
     },
@@ -296,7 +296,7 @@
       "canonical_url": "https://finance.yahoo.com/quote/PLTR",
       "publisher": "Yahoo Finance",
       "published_at": "2026-12-04T00:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:33.201Z",
+      "fetched_at": "2026-12-08T22:16:45.367Z",
       "excerpt": "Palantir (PLTR) week ending 2026-12-04: close 177.92, +3.3% vs prior weekly close 172.17 (Yahoo Finance daily closes, last trading day per week).",
       "source_ids": {
         "provider": "yahoo-weekly",
@@ -310,20 +310,20 @@
       "adapter": "markets"
     },
     {
-      "headline": "PLTR weekly close 177.56 (-0.2% WoW)",
+      "headline": "PLTR weekly close 184.42 (+3.7% WoW)",
       "canonical_url": "https://finance.yahoo.com/quote/PLTR",
       "publisher": "Yahoo Finance",
-      "published_at": "2026-12-07T00:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:33.201Z",
-      "excerpt": "Palantir (PLTR) week ending 2026-12-07: close 177.56, -0.2% vs prior weekly close 177.92 (Yahoo Finance daily closes, last trading day per week).",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "fetched_at": "2026-12-08T22:16:45.367Z",
+      "excerpt": "Palantir (PLTR) week ending 2026-12-08: close 184.42, +3.7% vs prior weekly close 177.92 (Yahoo Finance daily closes, last trading day per week).",
       "source_ids": {
         "provider": "yahoo-weekly",
         "ticker": "PLTR",
         "yahoo_symbol": "PLTR",
-        "week_ending": "2026-12-07",
-        "weekly_close": "177.56",
+        "week_ending": "2026-12-08",
+        "weekly_close": "184.42",
         "prior_weekly_close": "177.92",
-        "wow_delta_pct": "-0.2"
+        "wow_delta_pct": "3.7"
       },
       "adapter": "markets"
     },
@@ -332,7 +332,7 @@
       "canonical_url": "https://finance.yahoo.com/quote/ARM",
       "publisher": "Yahoo Finance",
       "published_at": "2026-12-04T00:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:33.201Z",
+      "fetched_at": "2026-12-08T22:16:45.367Z",
       "excerpt": "Arm (ARM) week ending 2026-12-04: close 161.39, -5.9% vs prior weekly close 171.55 (Yahoo Finance daily closes, last trading day per week).",
       "source_ids": {
         "provider": "yahoo-weekly",
@@ -346,20 +346,20 @@
       "adapter": "markets"
     },
     {
-      "headline": "ARM weekly close 153.85 (-4.7% WoW)",
+      "headline": "ARM weekly close 153.43 (-4.9% WoW)",
       "canonical_url": "https://finance.yahoo.com/quote/ARM",
       "publisher": "Yahoo Finance",
-      "published_at": "2026-12-07T00:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:33.201Z",
-      "excerpt": "Arm (ARM) week ending 2026-12-07: close 153.85, -4.7% vs prior weekly close 161.39 (Yahoo Finance daily closes, last trading day per week).",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "fetched_at": "2026-12-08T22:16:45.367Z",
+      "excerpt": "Arm (ARM) week ending 2026-12-08: close 153.43, -4.9% vs prior weekly close 161.39 (Yahoo Finance daily closes, last trading day per week).",
       "source_ids": {
         "provider": "yahoo-weekly",
         "ticker": "ARM",
         "yahoo_symbol": "ARM",
-        "week_ending": "2026-12-07",
-        "weekly_close": "153.85",
+        "week_ending": "2026-12-08",
+        "weekly_close": "153.43",
         "prior_weekly_close": "161.39",
-        "wow_delta_pct": "-4.7"
+        "wow_delta_pct": "-4.9"
       },
       "adapter": "markets"
     }

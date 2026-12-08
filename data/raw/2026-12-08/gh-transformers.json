@@ -1,14 +1,14 @@
 {
   "adapter": "github-releases",
   "source": "gh-transformers",
-  "fetched_at": "2026-12-08T00:24:33.157Z",
+  "fetched_at": "2026-12-08T22:16:45.301Z",
   "items": [
     {
       "headline": "Release v5.27.0",
       "canonical_url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
       "publisher": "GitHub: huggingface/transformers",
       "published_at": "2026-12-07T17:05:26Z",
-      "fetched_at": "2026-12-08T00:24:33.188Z",
+      "fetched_at": "2026-12-08T22:16:45.347Z",
       "excerpt": "# Release v5.27.0 ## New Model additions ### Cohere ASR v2 <img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/4002be53-6291-49cf-b76a-702ee4769ee4\" /> Cohere ASR v2 is a Conformer encoder-decoder speech recognition model from Cohere and the successor to",
       "source_ids": {
         "github_repo": "huggingface/transformers",
@@ -21,7 +21,7 @@
       "canonical_url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
       "publisher": "GitHub: huggingface/transformers",
       "published_at": "2026-12-04T02:09:29Z",
-      "fetched_at": "2026-12-08T00:24:33.188Z",
+      "fetched_at": "2026-12-08T22:16:45.347Z",
       "excerpt": "## New Model additions ### Qwen4 <img width=\"4096\" height=\"2731\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a8d39373-304f-42be-aa6e-bf883798e5e3\" /> Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU",
       "source_ids": {
         "github_repo": "huggingface/transformers",
@@ -34,7 +34,7 @@
       "canonical_url": "https://github.com/huggingface/transformers/releases/tag/v5.25.1",
       "publisher": "GitHub: huggingface/transformers",
       "published_at": "2026-12-02T17:30:34Z",
-      "fetched_at": "2026-12-08T00:24:33.188Z",
+      "fetched_at": "2026-12-08T22:16:45.347Z",
       "excerpt": "# Patch release v5.25.1 A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below: - Honor tokenizer-configured control-token sanitization in chat templates (#51599) by @younggyoseo - Fix Gemma 4 per-layer inputs under tensor parallelism (#51566) by @dacorvo -",
       "source_ids": {
         "github_repo": "huggingface/transformers",

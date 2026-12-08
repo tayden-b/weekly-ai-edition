@@ -1,14 +1,110 @@
 {
   "adapter": "newsroom-rss",
   "source": "funding-index",
-  "fetched_at": "2026-12-08T00:24:33.157Z",
+  "fetched_at": "2026-12-08T22:16:45.301Z",
   "items": [
+    {
+      "headline": "Donna raised $12M (Series A) [unverified]",
+      "canonical_url": "https://funding.fru.dev/rounds/donna-series-a-2026-12",
+      "publisher": "Funding Index",
+      "published_at": "2026-12-08T12:00:00.000Z",
+      "fetched_at": "2026-12-08T22:16:46.054Z",
+      "excerpt": "Belgian AIstartup Donna has raised $12 million in a Series A funding round led byAmsterdam-based venture capital firm Newion, with participation from existinginvestors.",
+      "source_ids": {
+        "rss_guid": "https://funding.fru.dev/rounds/donna-series-a-2026-12",
+        "newsroom_feed": "funding-index"
+      },
+      "categories": [
+        "AI apps"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "DatologyAI raised $100M (Series B) [unverified]",
+      "canonical_url": "https://funding.fru.dev/rounds/datologyai-series-b-2026-12",
+      "publisher": "Funding Index",
+      "published_at": "2026-12-07T12:00:00.000Z",
+      "fetched_at": "2026-12-08T22:16:46.054Z",
+      "excerpt": "A frontier data research lab pioneering the data refinery and making specialized models up to 100 times more compute-efficient SAN FRANCISCO, Dec.",
+      "source_ids": {
+        "rss_guid": "https://funding.fru.dev/rounds/datologyai-series-b-2026-12",
+        "newsroom_feed": "funding-index"
+      },
+      "categories": [
+        "AI infrastructure"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Viktor raised $100M (Series B) [unverified]",
+      "canonical_url": "https://funding.fru.dev/rounds/viktor-series-b-2026-12",
+      "publisher": "Funding Index",
+      "published_at": "2026-12-07T12:00:00.000Z",
+      "fetched_at": "2026-12-08T22:16:46.054Z",
+      "excerpt": "Polish AI startup Viktor has raised $100m in new funding at a $2bn valuation, it said todayThe Series B funding round was led by DST Global, with Accel, Balderton, and the Nik Stroronsky-founded Quant... Led by DST Global.",
+      "source_ids": {
+        "rss_guid": "https://funding.fru.dev/rounds/viktor-series-b-2026-12",
+        "newsroom_feed": "funding-index"
+      },
+      "categories": [
+        "AI apps"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Arondite raised $30M (Undisclosed) [unverified]",
+      "canonical_url": "https://funding.fru.dev/rounds/arondite-undisclosed-2026-12",
+      "publisher": "Funding Index",
+      "published_at": "2026-12-07T12:00:00.000Z",
+      "fetched_at": "2026-12-08T22:16:46.054Z",
+      "excerpt": "UK AI defence startup Arondite, founded by a former British Army officer who also worked at Palantir, has raised $30m in new funding, it said today.London-based Arondite builds software to help milita...",
+      "source_ids": {
+        "rss_guid": "https://funding.fru.dev/rounds/arondite-undisclosed-2026-12",
+        "newsroom_feed": "funding-index"
+      },
+      "categories": [
+        "AI apps"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "QIZ Security raised $19M (Series A) [unverified]",
+      "canonical_url": "https://funding.fru.dev/rounds/qiz-security-series-a-2026-12",
+      "publisher": "Funding Index",
+      "published_at": "2026-12-07T12:00:00.000Z",
+      "fetched_at": "2026-12-08T22:16:46.054Z",
+      "excerpt": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "source_ids": {
+        "rss_guid": "https://funding.fru.dev/rounds/qiz-security-series-a-2026-12",
+        "newsroom_feed": "funding-index"
+      },
+      "categories": [
+        "Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Hoid raised $7.8M (Seed) [unverified]",
+      "canonical_url": "https://funding.fru.dev/rounds/hoid-seed-2026-12",
+      "publisher": "Funding Index",
+      "published_at": "2026-12-07T12:00:00.000Z",
+      "fetched_at": "2026-12-08T22:16:46.054Z",
+      "excerpt": "Artificial intelligence model optimization startup Hoid Inc. Led by Inovo.vc.",
+      "source_ids": {
+        "rss_guid": "https://funding.fru.dev/rounds/hoid-seed-2026-12",
+        "newsroom_feed": "funding-index"
+      },
+      "categories": [
+        "Developer tools"
+      ],
+      "adapter": "newsroom-rss"
+    },
     {
       "headline": "Baseten raised $3B (Series G) [unverified]",
       "canonical_url": "https://funding.fru.dev/rounds/baseten-series-g-2026-12",
       "publisher": "Funding Index",
       "published_at": "2026-12-04T12:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.593Z",
+      "fetched_at": "2026-12-08T22:16:46.054Z",
       "excerpt": "Six months after closing its last funding round, Baseten Inc.",
       "source_ids": {
         "rss_guid": "https://funding.fru.dev/rounds/baseten-series-g-2026-12",
@@ -24,7 +120,7 @@
       "canonical_url": "https://funding.fru.dev/rounds/cognition-undisclosed-2026-12",
       "publisher": "Funding Index",
       "published_at": "2026-12-03T12:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.593Z",
+      "fetched_at": "2026-12-08T22:16:46.054Z",
       "excerpt": "Cognition raises $3B+ in funding for its Devin vibe coding platform",
       "source_ids": {
         "rss_guid": "https://funding.fru.dev/rounds/cognition-undisclosed-2026-12",
@@ -40,7 +136,7 @@
       "canonical_url": "https://funding.fru.dev/rounds/jeff-dean-s-discovery-loop-seed-2026-12",
       "publisher": "Funding Index",
       "published_at": "2026-12-03T12:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.593Z",
+      "fetched_at": "2026-12-08T22:16:46.054Z",
       "excerpt": "Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research",
       "source_ids": {
         "rss_guid": "https://funding.fru.dev/rounds/jeff-dean-s-discovery-loop-seed-2026-12",
@@ -56,7 +152,7 @@
       "canonical_url": "https://funding.fru.dev/rounds/aikido-security-series-c-2026-12",
       "publisher": "Funding Index",
       "published_at": "2026-12-03T12:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.593Z",
+      "fetched_at": "2026-12-08T22:16:46.054Z",
       "excerpt": "Aikido Security, a Belgian cybersecurity startup, has raised €342 million ($370 million) in Series C funding at a €3.6 billion ($4 billion) valuation - allegedly making it Europe's most valuable private cybersecurity company.",
       "source_ids": {
         "rss_guid": "https://funding.fru.dev/rounds/aikido-security-series-c-2026-12",
@@ -72,7 +168,7 @@
       "canonical_url": "https://funding.fru.dev/rounds/roger-healthcare-undisclosed-2026-12",
       "publisher": "Funding Index",
       "published_at": "2026-12-03T12:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.593Z",
+      "fetched_at": "2026-12-08T22:16:46.054Z",
       "excerpt": "Roger Labs Inc., the company behind Roger Healthcare, an artificial intelligence platform for home health, today announced it has raised $30 million, led by M13, to reduce the burden on healthcare workers’ time. Led by M13.",
       "source_ids": {
         "rss_guid": "https://funding.fru.dev/rounds/roger-healthcare-undisclosed-2026-12",
@@ -88,7 +184,7 @@
       "canonical_url": "https://funding.fru.dev/rounds/suprema-seed-2026-12",
       "publisher": "Funding Index",
       "published_at": "2026-12-03T12:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.593Z",
+      "fetched_at": "2026-12-08T22:16:46.054Z",
       "excerpt": "Suprema, a Rome-based startup producing high-temperature superconducting (HTS) tape, has raised €25 million in an oversubscribed Seed round.",
       "source_ids": {
         "rss_guid": "https://funding.fru.dev/rounds/suprema-seed-2026-12",
@@ -104,7 +200,7 @@
       "canonical_url": "https://funding.fru.dev/rounds/cyrebro-ai-undisclosed-2026-12",
       "publisher": "Funding Index",
       "published_at": "2026-12-03T12:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.593Z",
+      "fetched_at": "2026-12-08T22:16:46.054Z",
       "excerpt": "Agentic security operations startup Cyrebro AI announced today that it has raised $25 million in a strategic investment to fund its shift from managed security provider to a platform that managed service providers and managed security servi",
       "source_ids": {
         "rss_guid": "https://funding.fru.dev/rounds/cyrebro-ai-undisclosed-2026-12",
@@ -120,7 +216,7 @@
       "canonical_url": "https://funding.fru.dev/rounds/fly-media-undisclosed-2026-12",
       "publisher": "Funding Index",
       "published_at": "2026-12-03T12:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.593Z",
+      "fetched_at": "2026-12-08T22:16:46.054Z",
       "excerpt": "Brazilian AI studio behind Zuka, Gorilacast and Neymar Jr.'s AI character Ney Ney moves from São Paulo to Miami; LiveMode, owner of CazéTV, leads the round MIAMI, Dec.",
       "source_ids": {
         "rss_guid": "https://funding.fru.dev/rounds/fly-media-undisclosed-2026-12",
@@ -136,7 +232,7 @@
       "canonical_url": "https://funding.fru.dev/rounds/assuric-seed-2026-12",
       "publisher": "Funding Index",
       "published_at": "2026-12-03T12:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.593Z",
+      "fetched_at": "2026-12-08T22:16:46.054Z",
       "excerpt": "Assuric, a London-based agentic compliance platform for HealthTech and healthcare, today announced a €2.39 million (£2 million) Seed round to help healthcare adopt AI at speed, without compromising safety and security. Led by Eka Ventures.",
       "source_ids": {
         "rss_guid": "https://funding.fru.dev/rounds/assuric-seed-2026-12",
@@ -152,7 +248,7 @@
       "canonical_url": "https://funding.fru.dev/rounds/outset-series-c-2026-12",
       "publisher": "Funding Index",
       "published_at": "2026-12-02T12:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.593Z",
+      "fetched_at": "2026-12-08T22:16:46.054Z",
       "excerpt": "Led by Scale Venture Partners with strategic investments from customers Dropbox, Figma and HubSpot, the AI-native customer understanding platform has now raised $131 million in total funding SAN FRANCISCO, Dec.",
       "source_ids": {
         "rss_guid": "https://funding.fru.dev/rounds/outset-series-c-2026-12",
@@ -168,7 +264,7 @@
       "canonical_url": "https://funding.fru.dev/rounds/ora-seed-2026-12",
       "publisher": "Funding Index",
       "published_at": "2026-12-02T12:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.593Z",
+      "fetched_at": "2026-12-08T22:16:46.054Z",
       "excerpt": "Just months old, Israeli AI startup Ora raises $75 million in two funding rounds Led by Sequoia.",
       "source_ids": {
         "rss_guid": "https://funding.fru.dev/rounds/ora-seed-2026-12",
@@ -184,7 +280,7 @@
       "canonical_url": "https://funding.fru.dev/rounds/govai-series-a-2026-12",
       "publisher": "Funding Index",
       "published_at": "2026-12-02T12:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.593Z",
+      "fetched_at": "2026-12-08T22:16:46.054Z",
       "excerpt": "Series A led by Inovia Capital backs the AI work platform already used by more than 200 local governments across Canada and the United States WATERLOO, ON, Dec.",
       "source_ids": {
         "rss_guid": "https://funding.fru.dev/rounds/govai-series-a-2026-12",
@@ -200,7 +296,7 @@
       "canonical_url": "https://funding.fru.dev/rounds/legion-health-series-a-2026-12",
       "publisher": "Funding Index",
       "published_at": "2026-12-02T12:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.593Z",
+      "fetched_at": "2026-12-08T22:16:46.054Z",
       "excerpt": "Launching by year end, the Utah pilot will let eligible patients request online renewals for select psychiatric medications SAN FRANCISCO, Dec.",
       "source_ids": {
         "rss_guid": "https://funding.fru.dev/rounds/legion-health-series-a-2026-12",
@@ -216,7 +312,7 @@
       "canonical_url": "https://funding.fru.dev/rounds/re-twin-energy-undisclosed-2026-12",
       "publisher": "Funding Index",
       "published_at": "2026-12-02T12:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.593Z",
+      "fetched_at": "2026-12-08T22:16:46.054Z",
       "excerpt": "Re-Twin Energy, a startup developing AI-powered digital twins for battery energystorage projects, has raised €4.5 million in a funding round led by EnBW New Ventures. Led by EnBW New Ventures.",
       "source_ids": {
         "rss_guid": "https://funding.fru.dev/rounds/re-twin-energy-undisclosed-2026-12",
@@ -232,7 +328,7 @@
       "canonical_url": "https://funding.fru.dev/rounds/raison-pre-seed-2026-12",
       "publisher": "Funding Index",
       "published_at": "2026-12-02T12:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.593Z",
+      "fetched_at": "2026-12-08T22:16:46.054Z",
       "excerpt": "Raison, an AI adoption platform thathelps companies develop AI skills and improve productivity, has raised €2million in a pre-seed funding round led by 360 Capital.",
       "source_ids": {
         "rss_guid": "https://funding.fru.dev/rounds/raison-pre-seed-2026-12",
@@ -248,7 +344,7 @@
       "canonical_url": "https://funding.fru.dev/rounds/blunom-pre-seed-2026-12",
       "publisher": "Funding Index",
       "published_at": "2026-12-02T12:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.593Z",
+      "fetched_at": "2026-12-08T22:16:46.054Z",
       "excerpt": "Backed by Seattle's AI House, Breakers, alongside founders and leaders from AWS, Microsoft, Google, and NVIDIA, Blunom joins the AWS Global Startup and ISV Accelerate Programs to bring enterprises its full-stack Sovereign AI Operating Syste",
       "source_ids": {
         "rss_guid": "https://funding.fru.dev/rounds/blunom-pre-seed-2026-12",

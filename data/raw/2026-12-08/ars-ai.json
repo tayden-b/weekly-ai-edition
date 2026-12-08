@@ -1,14 +1,36 @@
 {
   "adapter": "newsroom-rss",
   "source": "ars-ai",
-  "fetched_at": "2026-12-08T00:24:33.157Z",
+  "fetched_at": "2026-12-08T22:16:45.301Z",
   "items": [
+    {
+      "headline": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "canonical_url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "publisher": "Ars Technica",
+      "published_at": "2026-12-08T17:14:00.000Z",
+      "fetched_at": "2026-12-08T22:16:46.033Z",
+      "excerpt": "The new model rolls out across Google's Gemini ecosystem today.",
+      "source_ids": {
+        "rss_guid": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+        "newsroom_feed": "ars-ai"
+      },
+      "categories": [
+        "AI",
+        "Google",
+        "AI image generation",
+        "Artificial Intelligence",
+        "generative ai",
+        "google",
+        "nano banana"
+      ],
+      "adapter": "newsroom-rss"
+    },
     {
       "headline": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
       "canonical_url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
       "publisher": "Ars Technica",
       "published_at": "2026-12-02T19:21:36.000Z",
-      "fetched_at": "2026-12-08T00:24:34.297Z",
+      "fetched_at": "2026-12-08T22:16:46.033Z",
       "excerpt": "Google's voice models are finally getting the Gemini 4 treatment.",
       "source_ids": {
         "rss_guid": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",

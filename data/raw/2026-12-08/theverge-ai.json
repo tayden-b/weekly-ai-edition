@@ -1,14 +1,152 @@
 {
   "adapter": "newsroom-rss",
   "source": "theverge-ai",
-  "fetched_at": "2026-12-08T00:24:33.157Z",
+  "fetched_at": "2026-12-08T22:16:45.301Z",
   "items": [
+    {
+      "headline": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "canonical_url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "publisher": "The Verge",
+      "published_at": "2026-12-08T19:40:46.000Z",
+      "fetched_at": "2026-12-08T22:16:45.691Z",
+      "excerpt": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals,",
+      "source_ids": {
+        "atom_id": "https://www.theverge.com/?p=1052234",
+        "newsroom_feed": "theverge-ai"
+      },
+      "categories": [
+        "AI",
+        "News",
+        "Nvidia",
+        "Policy",
+        "Politics",
+        "Tech"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "canonical_url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "publisher": "The Verge",
+      "published_at": "2026-12-08T18:21:20.000Z",
+      "fetched_at": "2026-12-08T22:16:45.691Z",
+      "excerpt": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT",
+      "source_ids": {
+        "atom_id": "https://www.theverge.com/?p=1052098",
+        "newsroom_feed": "theverge-ai"
+      },
+      "categories": [
+        "AI",
+        "Microsoft",
+        "Policy",
+        "Politics",
+        "Report",
+        "Tech"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Canva’s new AI agent can design across its entire platform",
+      "canonical_url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "publisher": "The Verge",
+      "published_at": "2026-12-08T18:00:00.000Z",
+      "fetched_at": "2026-12-08T22:16:45.691Z",
+      "excerpt": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts,",
+      "source_ids": {
+        "atom_id": "https://www.theverge.com/?p=1052003",
+        "newsroom_feed": "theverge-ai"
+      },
+      "categories": [
+        "AI",
+        "Apps",
+        "Creators",
+        "News",
+        "Tech"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "canonical_url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "publisher": "The Verge",
+      "published_at": "2026-12-08T17:00:00.000Z",
+      "fetched_at": "2026-12-08T22:16:45.691Z",
+      "excerpt": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop",
+      "source_ids": {
+        "atom_id": "https://www.theverge.com/?p=1051620",
+        "newsroom_feed": "theverge-ai"
+      },
+      "categories": [
+        "AI",
+        "Google",
+        "News",
+        "Tech"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+      "canonical_url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+      "publisher": "The Verge",
+      "published_at": "2026-12-08T16:00:00.000Z",
+      "fetched_at": "2026-12-08T22:16:45.691Z",
+      "excerpt": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest […]",
+      "source_ids": {
+        "atom_id": "https://www.theverge.com/?p=1051816",
+        "newsroom_feed": "theverge-ai"
+      },
+      "categories": [
+        "AI",
+        "Gadgets",
+        "Tech"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Verge’s 2026 in review",
+      "canonical_url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "publisher": "The Verge",
+      "published_at": "2026-12-08T13:35:49.000Z",
+      "fetched_at": "2026-12-08T22:16:45.691Z",
+      "excerpt": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters,",
+      "source_ids": {
+        "atom_id": "https://www.theverge.com/?post_type=vm_package&#038;p=1051634",
+        "newsroom_feed": "theverge-ai"
+      },
+      "categories": [
+        "AI",
+        "Entertainment",
+        "Policy",
+        "Tech"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "New York Times sues SpaceX over Grok copyright infringement",
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "publisher": "The Verge",
+      "published_at": "2026-12-08T11:35:34.000Z",
+      "fetched_at": "2026-12-08T22:16:45.691Z",
+      "excerpt": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot",
+      "source_ids": {
+        "atom_id": "https://www.theverge.com/?p=1051811",
+        "newsroom_feed": "theverge-ai"
+      },
+      "categories": [
+        "AI",
+        "Law",
+        "Policy",
+        "Tech",
+        "xAI"
+      ],
+      "adapter": "newsroom-rss"
+    },
     {
       "headline": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
       "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
       "publisher": "The Verge",
       "published_at": "2026-12-07T18:26:12.000Z",
-      "fetched_at": "2026-12-08T00:24:34.137Z",
+      "fetched_at": "2026-12-08T22:16:45.691Z",
       "excerpt": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share",
       "source_ids": {
         "atom_id": "https://www.theverge.com/?p=1051371",
@@ -29,7 +167,7 @@
       "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
       "publisher": "The Verge",
       "published_at": "2026-12-07T12:30:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.137Z",
+      "fetched_at": "2026-12-08T22:16:45.691Z",
       "excerpt": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of",
       "source_ids": {
         "atom_id": "https://www.theverge.com/?p=1049105",
@@ -48,7 +186,7 @@
       "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
       "publisher": "The Verge",
       "published_at": "2026-12-06T19:11:59.000Z",
-      "fetched_at": "2026-12-08T00:24:34.137Z",
+      "fetched_at": "2026-12-08T22:16:45.691Z",
       "excerpt": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company",
       "source_ids": {
         "atom_id": "https://www.theverge.com/?p=1051081",
@@ -59,146 +197,6 @@
         "Apple",
         "Apple Rumors",
         "News",
-        "Tech"
-      ],
-      "adapter": "newsroom-rss"
-    },
-    {
-      "headline": "YouTube is demonetizing AI music",
-      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "publisher": "The Verge",
-      "published_at": "2026-12-06T16:21:15.000Z",
-      "fetched_at": "2026-12-08T00:24:34.137Z",
-      "excerpt": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators",
-      "source_ids": {
-        "atom_id": "https://www.theverge.com/?p=1051064",
-        "newsroom_feed": "theverge-ai"
-      },
-      "categories": [
-        "AI",
-        "Entertainment",
-        "Music",
-        "News",
-        "Streaming",
-        "YouTube"
-      ],
-      "adapter": "newsroom-rss"
-    },
-    {
-      "headline": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "publisher": "The Verge",
-      "published_at": "2026-12-05T22:46:47.000Z",
-      "fetched_at": "2026-12-08T00:24:34.137Z",
-      "excerpt": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play",
-      "source_ids": {
-        "atom_id": "https://www.theverge.com/?p=1050956",
-        "newsroom_feed": "theverge-ai"
-      },
-      "categories": [
-        "AI",
-        "News",
-        "Policy",
-        "Politics",
-        "Tech"
-      ],
-      "adapter": "newsroom-rss"
-    },
-    {
-      "headline": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "publisher": "The Verge",
-      "published_at": "2026-12-05T19:49:32.000Z",
-      "fetched_at": "2026-12-08T00:24:34.137Z",
-      "excerpt": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to",
-      "source_ids": {
-        "atom_id": "https://www.theverge.com/?p=1050928",
-        "newsroom_feed": "theverge-ai"
-      },
-      "categories": [
-        "AI",
-        "Anthropic",
-        "News",
-        "OpenAI",
-        "Security",
-        "Tech"
-      ],
-      "adapter": "newsroom-rss"
-    },
-    {
-      "headline": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "canonical_url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "publisher": "The Verge",
-      "published_at": "2026-12-05T15:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.137Z",
-      "excerpt": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on",
-      "source_ids": {
-        "atom_id": "https://www.theverge.com/?p=1049436",
-        "newsroom_feed": "theverge-ai"
-      },
-      "categories": [
-        "AI",
-        "Business",
-        "Decoder",
-        "Podcasts",
-        "Robot",
-        "Tech"
-      ],
-      "adapter": "newsroom-rss"
-    },
-    {
-      "headline": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "canonical_url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "publisher": "The Verge",
-      "published_at": "2026-12-04T18:45:03.000Z",
-      "fetched_at": "2026-12-08T00:24:34.137Z",
-      "excerpt": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day",
-      "source_ids": {
-        "atom_id": "https://www.theverge.com/?p=1050553",
-        "newsroom_feed": "theverge-ai"
-      },
-      "categories": [
-        "AI",
-        "Nvidia",
-        "Policy",
-        "Politics",
-        "Tech"
-      ],
-      "adapter": "newsroom-rss"
-    },
-    {
-      "headline": "DoorDash systems were hacked using ‘automated AI tools’",
-      "canonical_url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "publisher": "The Verge",
-      "published_at": "2026-12-04T13:57:34.000Z",
-      "fetched_at": "2026-12-08T00:24:34.137Z",
-      "excerpt": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed",
-      "source_ids": {
-        "atom_id": "https://www.theverge.com/?p=1050304",
-        "newsroom_feed": "theverge-ai"
-      },
-      "categories": [
-        "AI",
-        "News",
-        "Security",
-        "Tech"
-      ],
-      "adapter": "newsroom-rss"
-    },
-    {
-      "headline": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "canonical_url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "publisher": "The Verge",
-      "published_at": "2026-12-04T12:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.137Z",
-      "excerpt": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the",
-      "source_ids": {
-        "atom_id": "https://www.theverge.com/?p=1050110",
-        "newsroom_feed": "theverge-ai"
-      },
-      "categories": [
-        "AI",
-        "Report",
         "Tech"
       ],
       "adapter": "newsroom-rss"

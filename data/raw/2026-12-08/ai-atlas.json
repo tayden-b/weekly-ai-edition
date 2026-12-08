@@ -1,14 +1,27 @@
 {
   "adapter": "newsroom-rss",
   "source": "ai-atlas",
-  "fetched_at": "2026-12-08T00:24:33.157Z",
+  "fetched_at": "2026-12-08T22:16:45.301Z",
   "items": [
+    {
+      "headline": "Google released Nano Banana 3, which edits single objects and splits images into layers",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-08",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-08T21:00:00.000Z",
+      "fetched_at": "2026-12-08T22:16:46.860Z",
+      "excerpt": "Google released Nano Banana 3 on 8 December, an image model that isolates single objects for editing, priced from $0.034 per image at 1K resolution.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-08",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
     {
       "headline": "MiniMax open-sourced MFlashKV, an SSD cache engine it says matches HBM latency",
       "canonical_url": "https://atlas.prashish.com/daily/2026-12-07",
       "publisher": "AI Atlas",
       "published_at": "2026-12-07T21:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.898Z",
+      "fetched_at": "2026-12-08T22:16:46.860Z",
       "excerpt": "MiniMax open-sourced MFlashKV on 7 December, an engine that stores a model's KV cache on SSDs, and reports it matched all-HBM latency at 768 concurrent sessions.",
       "source_ids": {
         "rss_guid": "https://atlas.prashish.com/daily/2026-12-07",
@@ -21,7 +34,7 @@
       "canonical_url": "https://atlas.prashish.com/daily/2026-12-06",
       "publisher": "AI Atlas",
       "published_at": "2026-12-06T21:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.898Z",
+      "fetched_at": "2026-12-08T22:16:46.860Z",
       "excerpt": "Google launched Gemini 4 Live on 2 December, a voice model it says gives a first reply in 0.39 seconds, more than three times faster than Gemini 3.8 Live.",
       "source_ids": {
         "rss_guid": "https://atlas.prashish.com/daily/2026-12-06",
@@ -34,7 +47,7 @@
       "canonical_url": "https://atlas.prashish.com/daily/2026-12-05",
       "publisher": "AI Atlas",
       "published_at": "2026-12-05T21:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.898Z",
+      "fetched_at": "2026-12-08T22:16:46.860Z",
       "excerpt": "OpenAI posted a preprint on 4 December claiming to disprove the smooth four-dimensional Poincaré conjecture by finding exotic four-spheres detected by Khovanov homology.",
       "source_ids": {
         "rss_guid": "https://atlas.prashish.com/daily/2026-12-05",
@@ -47,7 +60,7 @@
       "canonical_url": "https://atlas.prashish.com/daily/2026-12-04",
       "publisher": "AI Atlas",
       "published_at": "2026-12-04T21:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.898Z",
+      "fetched_at": "2026-12-08T22:16:46.860Z",
       "excerpt": "Tesla began rolling out an FSD-based assisted driving update to eligible AI4 vehicles in mainland China on 4 December, sold as a RMB 64,000 package, about $9,500.",
       "source_ids": {
         "rss_guid": "https://atlas.prashish.com/daily/2026-12-04",
@@ -60,7 +73,7 @@
       "canonical_url": "https://atlas.prashish.com/daily/2026-12-03",
       "publisher": "AI Atlas",
       "published_at": "2026-12-03T21:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.898Z",
+      "fetched_at": "2026-12-08T22:16:46.860Z",
       "excerpt": "Google Research released MedGemma 2 on 3 December, open health models built on Gemma 4 that call clinical tools, in a 26B mixture of experts (MoE) size and a small E4B size.",
       "source_ids": {
         "rss_guid": "https://atlas.prashish.com/daily/2026-12-03",
@@ -73,7 +86,7 @@
       "canonical_url": "https://atlas.prashish.com/daily/2026-12-02",
       "publisher": "AI Atlas",
       "published_at": "2026-12-02T21:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.898Z",
+      "fetched_at": "2026-12-08T22:16:46.860Z",
       "excerpt": "AWS and Anthropic announced at re:Invent on 2 December that enterprises can run Claude inside their own data centers through AWS AI Factories.",
       "source_ids": {
         "rss_guid": "https://atlas.prashish.com/daily/2026-12-02",
