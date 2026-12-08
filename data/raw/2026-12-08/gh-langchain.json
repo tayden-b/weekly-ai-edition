@@ -1,0 +1,124 @@
+{
+  "adapter": "github-releases",
+  "source": "gh-langchain",
+  "fetched_at": "2026-12-08T00:24:33.157Z",
+  "items": [
+    {
+      "headline": "langchain-openai==1.8.8",
+      "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.8",
+      "publisher": "GitHub: langchain-ai/langchain",
+      "published_at": "2026-12-07T18:27:36Z",
+      "fetched_at": "2026-12-08T00:24:33.188Z",
+      "excerpt": "Changes since langchain-openai==1.8.7 release(openai): 1.8.8 (#42313) fix(openai): send `strict: false` on Responses tools when `strict` is unset (#42311)",
+      "source_ids": {
+        "github_repo": "langchain-ai/langchain",
+        "github_release_tag": "langchain-openai==1.8.8"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "langchain-core==1.9.2",
+      "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2",
+      "publisher": "GitHub: langchain-ai/langchain",
+      "published_at": "2026-12-07T02:05:32Z",
+      "fetched_at": "2026-12-08T00:24:33.188Z",
+      "excerpt": "Changes since langchain-core==1.9.1 release(core): 1.9.2 (#42297) test(core): wait for every batch run to end in the abatch cancellation test (#42298) fix(core): end chat model runs when `ainvoke` is cancelled (#42294)",
+      "source_ids": {
+        "github_repo": "langchain-ai/langchain",
+        "github_release_tag": "langchain-core==1.9.2"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "langchain==1.5.3.dev1",
+      "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1",
+      "publisher": "GitHub: langchain-ai/langchain",
+      "published_at": "2026-12-04T21:43:09Z",
+      "fetched_at": "2026-12-08T00:24:33.188Z",
+      "excerpt": "Changes since langchain==1.5.2 release(langchain): 1.5.3.dev1 release(langchain): 1.6.0a1 refactor(langchain): drop loading=\"auto\" from tool search Merge byhow/langchain/tool-search-5-per-user-tools into ccurme/langchain/tool-search-8-native Merge byhow/langchain/tool-search-4-search-only into",
+      "source_ids": {
+        "github_repo": "langchain-ai/langchain",
+        "github_release_tag": "langchain==1.5.3.dev1"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "langchain-openai==1.8.7",
+      "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7",
+      "publisher": "GitHub: langchain-ai/langchain",
+      "published_at": "2026-12-04T21:18:43Z",
+      "fetched_at": "2026-12-08T00:24:33.188Z",
+      "excerpt": "Changes since langchain-openai==1.8.6 release(openai): 1.8.7 (#42275) fix(openai): bound stream open wait with `stream_chunk_timeout` (#42252) refactor: cleanups after Python 3.10 removal (#41860)",
+      "source_ids": {
+        "github_repo": "langchain-ai/langchain",
+        "github_release_tag": "langchain-openai==1.8.7"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "langchain-core==1.9.1",
+      "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1",
+      "publisher": "GitHub: langchain-ai/langchain",
+      "published_at": "2026-12-04T21:00:20Z",
+      "fetched_at": "2026-12-08T00:24:33.188Z",
+      "excerpt": "Changes since langchain-core==1.9.0 release(core): 1.9.1 (#42274) fix(core): compare `RemoveMessage` target ids (#42273) refactor: cleanups after Python 3.10 removal (#41860) feat(core): send explicit cancelled/interrupted run status from tracer (#41785)",
+      "source_ids": {
+        "github_repo": "langchain-ai/langchain",
+        "github_release_tag": "langchain-core==1.9.1"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "langchain-anthropic==1.9.0",
+      "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.0",
+      "publisher": "GitHub: langchain-ai/langchain",
+      "published_at": "2026-12-04T21:15:17Z",
+      "fetched_at": "2026-12-08T00:24:33.188Z",
+      "excerpt": "Changes since langchain-anthropic==1.8.0 release(anthropic): 1.9.0 (#42276) feat(anthropic): add `stream_chunk_timeout` to `ChatAnthropic` (#42254) fix(anthropic): respect custom http client timeout and accept `anthropic.Timeout` (#42253) feat(anthropic): forward credentials and auth_token to the",
+      "source_ids": {
+        "github_repo": "langchain-ai/langchain",
+        "github_release_tag": "langchain-anthropic==1.9.0"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "langchain-openai==1.8.6",
+      "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6",
+      "publisher": "GitHub: langchain-ai/langchain",
+      "published_at": "2026-12-03T16:59:39Z",
+      "fetched_at": "2026-12-08T00:24:33.188Z",
+      "excerpt": "Changes since langchain-openai==1.8.5 release(openai): 1.8.6 (#42244) fix(openai): keep structured output refusal check in the parser step (#42224) chore(model-profiles): refresh model profile data (#42230) chore(model-profiles): refresh model profile data (#42214) feat(core): expose prompt-cache",
+      "source_ids": {
+        "github_repo": "langchain-ai/langchain",
+        "github_release_tag": "langchain-openai==1.8.6"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "langchain-core==1.9.0",
+      "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0",
+      "publisher": "GitHub: langchain-ai/langchain",
+      "published_at": "2026-12-03T16:25:38Z",
+      "fetched_at": "2026-12-08T00:24:33.188Z",
+      "excerpt": "## ⚠️ Behavior change: messages get an id by default Every `BaseMessage` now gets an `lc_<uuid4>` id when it's created, instead of `id=None` (#42073). The type of `id` is unchanged (`str | None`); only the default value changed. This keeps message ids stable when a LangGraph run is replayed, so",
+      "source_ids": {
+        "github_repo": "langchain-ai/langchain",
+        "github_release_tag": "langchain-core==1.9.0"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "langchain-anthropic==1.8.0",
+      "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0",
+      "publisher": "GitHub: langchain-ai/langchain",
+      "published_at": "2026-12-03T17:02:17Z",
+      "fetched_at": "2026-12-08T00:24:33.188Z",
+      "excerpt": "Changes since langchain-anthropic==1.7.13 chore(anthropic): update test cassettes following removal of sonnet 4.5 from model profiles (#42245) release(anthropic): 1.8.0 (#42243) feat(anthropic): add `AnthropicPauseTurnMiddleware` to finish paused turns (#41639) chore(model-profiles): refresh model",
+      "source_ids": {
+        "github_repo": "langchain-ai/langchain",
+        "github_release_tag": "langchain-anthropic==1.8.0"
+      },
+      "adapter": "github-releases"
+    }
+  ]
+}
