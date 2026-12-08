@@ -1,15 +1,171 @@
 {
   "adapter": "press-wire-rss",
   "source": "guardian-ai",
-  "fetched_at": "2026-12-08T00:24:33.157Z",
+  "fetched_at": "2026-12-08T22:16:45.301Z",
   "items": [
     {
-      "headline": "From tax cuts to AI: Schumer outlines Democrats’ priorities for next Congress",
+      "headline": "Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users",
+      "canonical_url": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users",
+      "publisher": "The Guardian",
+      "published_at": "2026-12-08T17:50:08.000Z",
+      "fetched_at": "2026-12-08T22:16:45.366Z",
+      "excerpt": "Former deputy PM warns of dangers of children believing they are talking to a ‘living, breathing thing’ as most chatbots escape social media ban Ministers must urgently legislate to protect children from agentic AI chatbots, Nick Clegg has said, as they are not covered by next year’s under-16",
+      "source_ids": {
+        "feed": "guardian-ai",
+        "guid": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users"
+      },
+      "adapter": "press-wire-rss"
+    },
+    {
+      "headline": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+      "canonical_url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+      "publisher": "The Guardian",
+      "published_at": "2026-12-08T20:05:39.000Z",
+      "fetched_at": "2026-12-08T22:16:45.366Z",
+      "excerpt": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia’s technology.",
+      "source_ids": {
+        "feed": "guardian-ai",
+        "guid": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+      },
+      "adapter": "press-wire-rss"
+    },
+    {
+      "headline": "The art of being wrong but not forgotten",
+      "canonical_url": "https://www.theguardian.com/artanddesign/2026/dec/08/the-art-of-being-wrong-but-not-forgotten",
+      "publisher": "The Guardian",
+      "published_at": "2026-12-08T18:04:31.000Z",
+      "fetched_at": "2026-12-08T22:16:45.366Z",
+      "excerpt": "Edward Lucie-Smith | Manchester United | Placenames | Punctuation police | AI | President Trump, not pictured My husband, Anthony, and I knew Edward Lucie-Smith ( Obituary, 6 November ) well at Oxford. But we lost faith in him as an art critic when he advised us to sell our LS Lowry, which Anthony",
+      "source_ids": {
+        "feed": "guardian-ai",
+        "guid": "https://www.theguardian.com/artanddesign/2026/dec/08/the-art-of-being-wrong-but-not-forgotten"
+      },
+      "adapter": "press-wire-rss"
+    },
+    {
+      "headline": "AI companies are fueling fears of catastrophe. The US government is finally responding",
+      "canonical_url": "https://www.theguardian.com/global/2026/dec/08/ai-companies-catastrophe-fears-government-response",
+      "publisher": "The Guardian",
+      "published_at": "2026-12-08T16:32:15.000Z",
+      "fetched_at": "2026-12-08T22:16:45.366Z",
+      "excerpt": "Warnings over AI cyber-attacks are prompting government action as Jensen Huang faces questions over Nvidia’s China dealings This was originally published in TechScape, a newsletter about how technology shapes our lives. Sign up to receive it here . Hello, and welcome to TechScape. I’m your host,",
+      "source_ids": {
+        "feed": "guardian-ai",
+        "guid": "https://www.theguardian.com/global/2026/dec/08/ai-companies-catastrophe-fears-government-response"
+      },
+      "adapter": "press-wire-rss"
+    },
+    {
+      "headline": "New York Times sues Elon Musk’s AI company for copyright infringement",
+      "canonical_url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+      "publisher": "The Guardian",
+      "published_at": "2026-12-08T14:52:05.000Z",
+      "fetched_at": "2026-12-08T22:16:45.366Z",
+      "excerpt": "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’ The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the ​news organisation’s articles without permission to train its Grok chatbot. The",
+      "source_ids": {
+        "feed": "guardian-ai",
+        "guid": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
+      },
+      "adapter": "press-wire-rss"
+    },
+    {
+      "headline": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+      "canonical_url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+      "publisher": "The Guardian",
+      "published_at": "2026-12-08T14:22:39.000Z",
+      "fetched_at": "2026-12-08T22:16:45.366Z",
+      "excerpt": "Tech company wants US Congress to pass sweeping laws by July 2027, saying ‘bold action’ needed to protect public AI is “veering off course” and “slipping beyond our control”, Microsoft has said, as it called on the US Congress to quickly pass sweeping AI safety laws by July 2027. The $3.4tn US tech",
+      "source_ids": {
+        "feed": "guardian-ai",
+        "guid": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
+      },
+      "adapter": "press-wire-rss"
+    },
+    {
+      "headline": "‘Build a preteen’: how innocent photos of children are being turned into explicit sexual abuse material",
+      "canonical_url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb",
+      "publisher": "The Guardian",
+      "published_at": "2026-12-08T14:00:42.000Z",
+      "fetched_at": "2026-12-08T22:16:45.366Z",
+      "excerpt": "Exclusive: Guardian investigation reveals that offenders around the world are increasingly using artificial intelligence tools, easily available online, to ‘nudify’ photos of minors A former Australian school teacher collected photographs of clothed children from social media apps including",
+      "source_ids": {
+        "feed": "guardian-ai",
+        "guid": "https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb"
+      },
+      "adapter": "press-wire-rss"
+    },
+    {
+      "headline": "Global labor unions call for AI regulation to tackle ‘significant risks’ to workers",
+      "canonical_url": "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report",
+      "publisher": "The Guardian",
+      "published_at": "2026-12-08T14:00:41.000Z",
+      "fetched_at": "2026-12-08T22:16:45.366Z",
+      "excerpt": "AI increases productivity, but its adoption to manage workers harms them and their employers, report says The world’s largest trade union federation representing 200 million workers around the world is calling for vigorous AI regulations and worker protections, arguing that the technology could",
+      "source_ids": {
+        "feed": "guardian-ai",
+        "guid": "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report"
+      },
+      "adapter": "press-wire-rss"
+    },
+    {
+      "headline": "AI’s cryptography breakthroughs present a danger – and an opportunity | Bruce Schneier",
+      "canonical_url": "https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security",
+      "publisher": "The Guardian",
+      "published_at": "2026-12-08T12:00:39.000Z",
+      "fetched_at": "2026-12-08T22:16:45.366Z",
+      "excerpt": "AI has cracked some of the math that underpins digital security. Cryptographers like me must act quickly It’s been a crazy week for cryptography and AI. For those who aren’t following the details, cryptography is the complex mathematics of modern secret codes. It’s what lets us do email, banking",
+      "source_ids": {
+        "feed": "guardian-ai",
+        "guid": "https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security"
+      },
+      "adapter": "press-wire-rss"
+    },
+    {
+      "headline": "AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’",
+      "canonical_url": "https://www.theguardian.com/technology/2026/dec/08/ai-chatgpt-relationships-break-up-advice",
+      "publisher": "The Guardian",
+      "published_at": "2026-12-08T12:00:38.000Z",
+      "fetched_at": "2026-12-08T22:16:45.366Z",
+      "excerpt": "As people increasingly ask chatbots for relationship advice, LLMs are also becoming the impetus for couples rupturing The breakup text Nik Salah received from a woman he had been casually seeing was straightforward enough, if a little cold. She had been thinking a lot about the relationship, the",
+      "source_ids": {
+        "feed": "guardian-ai",
+        "guid": "https://www.theguardian.com/technology/2026/dec/08/ai-chatgpt-relationships-break-up-advice"
+      },
+      "adapter": "press-wire-rss"
+    },
+    {
+      "headline": "OpenAI claims breakthrough on century-old mathematics question",
+      "canonical_url": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough",
+      "publisher": "The Guardian",
+      "published_at": "2026-12-08T11:00:48.000Z",
+      "fetched_at": "2026-12-08T22:16:45.366Z",
+      "excerpt": "The tech company claimed to have disproven the smooth four-dimensional Poincaré conjecture, the latest in a series of advances in theoretical math via AI’s assistance OpenAI claims to have made another breakthrough that mathematicians have been working towards for decades. The latest open question",
+      "source_ids": {
+        "feed": "guardian-ai",
+        "guid": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough"
+      },
+      "adapter": "press-wire-rss"
+    },
+    {
+      "headline": "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
+      "canonical_url": "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups",
+      "publisher": "The Guardian",
+      "published_at": "2026-12-08T07:00:53.000Z",
+      "fetched_at": "2026-12-08T22:16:45.366Z",
+      "excerpt": "The planned National Police Service will oversee counter-terrorism policing and the use of AI to identify suspects A planned national police body with sweeping powers over counter-terrorism and policing algorithms may be shielded from freedom of information (FoI) laws, civil liberties groups have",
+      "source_ids": {
+        "feed": "guardian-ai",
+        "guid": "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups"
+      },
+      "adapter": "press-wire-rss"
+    },
+    {
+      "headline": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
       "canonical_url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
       "publisher": "The Guardian",
       "published_at": "2026-12-07T23:36:26.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
-      "excerpt": "The incoming Senate majority leader debuted his plans on the Senate floor, which include undoing healthcare cuts, ending Iran war and regulating AI The incoming Senate majority leader Chuck Schumer on Monday announced a slate of priorities for when Democrats take control of the chamber next year,",
+      "fetched_at": "2026-12-08T22:16:45.366Z",
+      "excerpt": "The incoming Senate majority leader debuted his plans on the Senate floor, which include rewriting the tax code, ending Iran war and regulating AI The incoming Senate majority leader, Chuck Schumer, on Monday announced a slate of priorities for when Democrats take control of the chamber next year,",
       "source_ids": {
         "feed": "guardian-ai",
         "guid": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities"
@@ -21,7 +177,7 @@
       "canonical_url": "https://www.theguardian.com/technology/2026/dec/07/is-this-what-life-in-wartime-looks-like",
       "publisher": "The Guardian",
       "published_at": "2026-12-07T17:30:18.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
+      "fetched_at": "2026-12-08T22:16:45.366Z",
       "excerpt": "Britain under attack | Hedgehogs in New Zealand | Britain’s terroir | On specs | Table chat The Guardian has reported a huge increase in defence spending , the government is telling us to stock up on food and essentials, and the prime minister is reporting an AI attack on government computers. And",
       "source_ids": {
         "feed": "guardian-ai",
@@ -34,7 +190,7 @@
       "canonical_url": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
       "publisher": "The Guardian",
       "published_at": "2026-12-07T13:16:42.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
+      "fetched_at": "2026-12-08T22:16:45.366Z",
       "excerpt": "How do you feel about the recent run of cyber-attacks and warnings? Have you changed your behaviour? Are you using low-tech alternatives? Concerns are growing about threats to the security of digital systems, amid a spate of cyber-attacks on high-profile businesses and institutions , warnings that",
       "source_ids": {
         "feed": "guardian-ai",
@@ -47,7 +203,7 @@
       "canonical_url": "https://www.theguardian.com/commentisfree/2026/dec/07/tv-channel-where-i-am-the-star-google-patent",
       "publisher": "The Guardian",
       "published_at": "2026-12-07T11:00:23.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
+      "fetched_at": "2026-12-08T22:16:45.366Z",
       "excerpt": "Google is dreaming of TV where ‘the user is the protagonist’, according to a recent patent application. Do I really want to watch myself slobbing around the house in my dressing gown? Do you fancy a 24/7 TV channel starring … you? Well, Google may soon offer it. As reported recently , in a patent",
       "source_ids": {
         "feed": "guardian-ai",
@@ -60,7 +216,7 @@
       "canonical_url": "https://www.theguardian.com/books/2026/dec/07/magnifica-humanitas-by-pope-leo-review-an-urgent-message-on-ai-that-everyone-should-hear",
       "publisher": "The Guardian",
       "published_at": "2026-12-07T07:00:18.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
+      "fetched_at": "2026-12-08T22:16:45.366Z",
       "excerpt": "The Pope shows leadership that extends far beyond the church in this profound, necessary document Conversations about AI often take on a religious flavour. Developing AI is like “summoning a demon,” said Elon Musk in 2014 before establishing Open AI a year later and deciding that AI would bring us",
       "source_ids": {
         "feed": "guardian-ai",
@@ -73,7 +229,7 @@
       "canonical_url": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
       "publisher": "The Guardian",
       "published_at": "2026-12-07T06:00:17.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
+      "fetched_at": "2026-12-08T22:16:45.366Z",
       "excerpt": "Well-known AI artists such as Sienna Rose and Enlly Blue did not have releases labelled as such on some platforms AI-generated music with millions of plays is being streamed unlabelled across major platforms, according to a leaked report from one of the world’s biggest record companies. Research",
       "source_ids": {
         "feed": "guardian-ai",
@@ -86,7 +242,7 @@
       "canonical_url": "https://www.theguardian.com/news/audio/2026/dec/07/french-out-ai-in-what-to-teach-kids-in-2026-podcast",
       "publisher": "The Guardian",
       "published_at": "2026-12-07T03:00:12.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
+      "fetched_at": "2026-12-08T22:16:45.366Z",
       "excerpt": "Education editor, Richard Adams, reports on the government’s proposed changes to the national curriculum in England Rarely can proposed changes to a school curriculum have prompted so much rage. “I choose my words very, very carefully,” said the opposition leader, Kemi Badenoch, at prime minister’s",
       "source_ids": {
         "feed": "guardian-ai",
@@ -99,167 +255,11 @@
       "canonical_url": "https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use",
       "publisher": "The Guardian",
       "published_at": "2026-12-06T13:00:55.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
+      "fetched_at": "2026-12-08T22:16:45.366Z",
       "excerpt": "Exclusive: Campaigners claim local council erred by failing to carry out environmental impact assessment Plans for a major datacentre near the M1 in Bedfordshire are facing a legal challenge from campaigners who claim it could blow a large hole in Britain’s carbon dioxide budget. Consent for the",
       "source_ids": {
         "feed": "guardian-ai",
         "guid": "https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use"
-      },
-      "adapter": "press-wire-rss"
-    },
-    {
-      "headline": "UK business secretary rejects calls for new law to regulate AI",
-      "canonical_url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
-      "publisher": "The Guardian",
-      "published_at": "2026-12-06T10:28:41.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
-      "excerpt": "Jonathan Reynolds says move would put British access to cutting-edge technology being developed abroad at risk The business secretary has rejected calls for a new law to regulate artificial intelligence after a series of warnings about the pace at which the technology is developing. Jonathan",
-      "source_ids": {
-        "feed": "guardian-ai",
-        "guid": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai"
-      },
-      "adapter": "press-wire-rss"
-    },
-    {
-      "headline": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
-      "canonical_url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
-      "publisher": "The Guardian",
-      "published_at": "2026-12-06T08:00:50.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
-      "excerpt": "Move just before Christmas means losing festive sales but small businesses are angry their content could be used to train AI models Artists and makers are closing their shops on Etsy even though it means missing out on vital Christmas sales after the online marketplace said their content could be",
-      "source_ids": {
-        "feed": "guardian-ai",
-        "guid": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy"
-      },
-      "adapter": "press-wire-rss"
-    },
-    {
-      "headline": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
-      "canonical_url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
-      "publisher": "The Guardian",
-      "published_at": "2026-12-06T06:00:48.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
-      "excerpt": "In a tiny village in Fife, the prospect of these electricity-sucking leviathans has prompted palpable fear – but also a defiance that will be replicated elsewhere Auchtertool is a tiny village in Fife, about four miles from Gordon Brown’s old turf of Kirkcaldy. Its estimated population is 635, and",
-      "source_ids": {
-        "feed": "guardian-ai",
-        "guid": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence"
-      },
-      "adapter": "press-wire-rss"
-    },
-    {
-      "headline": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
-      "canonical_url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
-      "publisher": "The Guardian",
-      "published_at": "2026-12-05T19:15:21.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
-      "excerpt": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they were speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography",
-      "source_ids": {
-        "feed": "guardian-ai",
-        "guid": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards"
-      },
-      "adapter": "press-wire-rss"
-    },
-    {
-      "headline": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-      "canonical_url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
-      "publisher": "The Guardian",
-      "published_at": "2026-12-05T15:20:27.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
-      "excerpt": "Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentres A rave in London or a packed-out working men’s club in Manchester may seem like an unusual setting to strategise around the existential threat of artificial intelligence, but for thousands",
-      "source_ids": {
-        "feed": "guardian-ai",
-        "guid": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation"
-      },
-      "adapter": "press-wire-rss"
-    },
-    {
-      "headline": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-      "canonical_url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-      "publisher": "The Guardian",
-      "published_at": "2026-12-05T13:49:14.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
-      "excerpt": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain’s foreign intelligence agency has warned of the “potentially catastrophic",
-      "source_ids": {
-        "feed": "guardian-ai",
-        "guid": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
-      },
-      "adapter": "press-wire-rss"
-    },
-    {
-      "headline": "How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks",
-      "canonical_url": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
-      "publisher": "The Guardian",
-      "published_at": "2026-12-05T13:31:47.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
-      "excerpt": "AI is being used to drive mistrust and escalate conflict between UK, France and Russia amid war in Ukraine, says Blaise Metreweli MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare The head of Britain’s overseas intelligence service has warned of AI being used to",
-      "source_ids": {
-        "feed": "guardian-ai",
-        "guid": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks"
-      },
-      "adapter": "press-wire-rss"
-    },
-    {
-      "headline": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
-      "canonical_url": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
-      "publisher": "The Guardian",
-      "published_at": "2026-12-05T12:00:27.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
-      "excerpt": "That attractive and relatable nurse telling you about a must-have vitamin pill? She’s AI and I made her 20 minutes ago ‘I often recommend this to my patients,” says Dr Emma, offering me a jar of expensive-looking dietary supplements and smiling. “If you’re struggling, this could help.” Dr Emma",
-      "source_ids": {
-        "feed": "guardian-ai",
-        "guid": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need"
-      },
-      "adapter": "press-wire-rss"
-    },
-    {
-      "headline": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now’s the time to decide | Gaby Hinsliff",
-      "canonical_url": "https://www.theguardian.com/commentisfree/2026/dec/05/ai-slop-bbc-licence-fee-streamers-public-broadcaster",
-      "publisher": "The Guardian",
-      "published_at": "2026-12-05T07:00:19.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
-      "excerpt": "Extending the licence fee to streamers would only stoke public resentment – but the broadcaster is crucial to our national wellbeing, and we must say so “Slopaganda” is, according to the publishers of the Oxford English Dictionary, officially its word of 2026 . If it doesn’t ring any bells, you’ll",
-      "source_ids": {
-        "feed": "guardian-ai",
-        "guid": "https://www.theguardian.com/commentisfree/2026/dec/05/ai-slop-bbc-licence-fee-streamers-public-broadcaster"
-      },
-      "adapter": "press-wire-rss"
-    },
-    {
-      "headline": "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia",
-      "canonical_url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
-      "publisher": "The Guardian",
-      "published_at": "2026-12-04T22:13:48.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
-      "excerpt": "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congress A committee of US senators grilled the Nvidia CEO, Jensen Huang , for more than three hours on Thursday. He sits at",
-      "source_ids": {
-        "feed": "guardian-ai",
-        "guid": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next"
-      },
-      "adapter": "press-wire-rss"
-    },
-    {
-      "headline": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
-      "canonical_url": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
-      "publisher": "The Guardian",
-      "published_at": "2026-12-04T18:12:21.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
-      "excerpt": "Minister has persuaded Andy Burnham to engage with how the technology can reshape government Kanishka Narayan had just landed back in the UK after an exhausting three-day conference in Silicon Valley last month when he read something that stopped him in his tracks. As he made his way from Heathrow",
-      "source_ids": {
-        "feed": "guardian-ai",
-        "guid": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously"
-      },
-      "adapter": "press-wire-rss"
-    },
-    {
-      "headline": "AI and the power to transform society",
-      "canonical_url": "https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society",
-      "publisher": "The Guardian",
-      "published_at": "2026-12-04T17:30:44.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
-      "excerpt": "Phil Godsiff and Cathy Mulligan say solving the Riemann hypothesis and determining what constitutes a just society are fundamentally different endeavours. Plus letters from Lewis M Lewin and Charles Walker Your editorial on artificial intelligence and the Riemann hypothesis ( 27 November ) rightly",
-      "source_ids": {
-        "feed": "guardian-ai",
-        "guid": "https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society"
       },
       "adapter": "press-wire-rss"
     }

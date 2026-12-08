@@ -1,6 +1,20 @@
 {
   "adapter": "press-wire-rss",
   "source": "pr-newswire",
-  "fetched_at": "2026-12-08T00:24:33.157Z",
-  "items": []
+  "fetched_at": "2026-12-08T22:16:45.301Z",
+  "items": [
+    {
+      "headline": "Dotwork Acquires LaunchNotes to Make Enterprise Decisions Stick",
+      "canonical_url": "https://www.prnewswire.com/news-releases/dotwork-acquires-launchnotes-to-make-enterprise-decisions-stick-302961107.html",
+      "publisher": "PR Newswire",
+      "published_at": "2026-12-08T21:33:00.000Z",
+      "fetched_at": "2026-12-08T22:16:45.362Z",
+      "excerpt": "LaunchNotes founders join Dotwork's leadership team in the company's second acquisition this quarter. GEORGETOWN, Texas, Dec. 8, 2026 /PRNewswire/ -- Dotwork, an AI-native enterprise operating platform, today announced it has acquired LaunchNotes, the product communication and...",
+      "source_ids": {
+        "feed": "pr-newswire",
+        "guid": "https://www.prnewswire.com/news-releases/dotwork-acquires-launchnotes-to-make-enterprise-decisions-stick-302961107.html"
+      },
+      "adapter": "press-wire-rss"
+    }
+  ]
 }

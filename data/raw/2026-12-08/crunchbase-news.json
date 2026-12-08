@@ -1,14 +1,40 @@
 {
   "adapter": "press-wire-rss",
   "source": "crunchbase-news",
-  "fetched_at": "2026-12-08T00:24:33.157Z",
+  "fetched_at": "2026-12-08T22:16:45.301Z",
   "items": [
+    {
+      "headline": "Exclusive: Ex-Meta Engineers Raise $6.5M To Help AI Keep Up with Changes At Work",
+      "canonical_url": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/",
+      "publisher": "Crunchbase News",
+      "published_at": "2026-12-08T15:00:32.000Z",
+      "fetched_at": "2026-12-08T22:16:45.365Z",
+      "excerpt": "ContextPath, a London-based startup founded by two former Meta engineers who helped build WhatsApp Business Messaging, has raised $6.5 million in its first outside funding round, it tells Crunchbase News exclusively. The startup is making its public debut with software designed to help businesses",
+      "source_ids": {
+        "feed": "crunchbase-news",
+        "guid": "https://news.crunchbase.com/?p=94493"
+      },
+      "adapter": "press-wire-rss"
+    },
+    {
+      "headline": "Crunchbase Predicts: What Startup Buyers Will Look For In 2027",
+      "canonical_url": "https://news.crunchbase.com/ma/ai-startup-acquisition-predictions-outlook-2027-companies-agentic-genai/",
+      "publisher": "Crunchbase News",
+      "published_at": "2026-12-08T12:00:07.000Z",
+      "fetched_at": "2026-12-08T22:16:45.365Z",
+      "excerpt": "Industry sources who spoke with Crunchbase News expect startup acquisitions to pick up in 2027 as more companies opt to buy AI technology, while Crunchbase predictive intelligence points to generative AI and agentic AI startups as the likeliest targets.",
+      "source_ids": {
+        "feed": "crunchbase-news",
+        "guid": "https://news.crunchbase.com/?p=94490"
+      },
+      "adapter": "press-wire-rss"
+    },
     {
       "headline": "The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
       "canonical_url": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
       "publisher": "Crunchbase News",
       "published_at": "2026-12-04T18:40:01.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
+      "fetched_at": "2026-12-08T22:16:45.365Z",
       "excerpt": "This week brought a bevy of ultra-large funding rounds, primarily for startups with an AI bent.",
       "source_ids": {
         "feed": "crunchbase-news",
@@ -21,7 +47,7 @@
       "canonical_url": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/",
       "publisher": "Crunchbase News",
       "published_at": "2026-12-04T12:00:39.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
+      "fetched_at": "2026-12-08T22:16:45.365Z",
       "excerpt": "Companies at the intersection of biotech and AI have raised about $15 billion this year. That’s more than double last year’s total, and the highest on record by a long shot.",
       "source_ids": {
         "feed": "crunchbase-news",
@@ -34,7 +60,7 @@
       "canonical_url": "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/",
       "publisher": "Crunchbase News",
       "published_at": "2026-12-03T12:00:32.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
+      "fetched_at": "2026-12-08T22:16:45.365Z",
       "excerpt": "Global venture funding rose 18% year over year to $50 billion in November, Crunchbase data shows. More than half of that money went to just 11 AI-related companies, each of which raised at least $500 million after already raising capital earlier this year. While the month&#8217;s biggest deal —",
       "source_ids": {
         "feed": "crunchbase-news",
@@ -47,7 +73,7 @@
       "canonical_url": "https://news.crunchbase.com/health-wellness-biotech/ai-megarounds-big-deals-data/",
       "publisher": "Crunchbase News",
       "published_at": "2026-12-02T12:00:59.000Z",
-      "fetched_at": "2026-12-08T00:24:33.200Z",
+      "fetched_at": "2026-12-08T22:16:45.365Z",
       "excerpt": "This year has delivered a record-setting biotech round, and eight of the largest biotech funding rounds in the Crunchbase dataset closed in 2026 or 2025.",
       "source_ids": {
         "feed": "crunchbase-news",

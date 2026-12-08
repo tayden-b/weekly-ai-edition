@@ -1,14 +1,32 @@
 {
   "adapter": "newsroom-rss",
   "source": "mit-tr-ai",
-  "fetched_at": "2026-12-08T00:24:33.157Z",
+  "fetched_at": "2026-12-08T22:16:45.301Z",
   "items": [
+    {
+      "headline": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "canonical_url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "publisher": "MIT Technology Review",
+      "published_at": "2026-12-08T17:00:00.000Z",
+      "fetched_at": "2026-12-08T22:16:45.711Z",
+      "excerpt": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate",
+      "source_ids": {
+        "rss_guid": "https://www.technologyreview.com/?p=1151617",
+        "newsroom_feed": "mit-tr-ai"
+      },
+      "categories": [
+        "Artificial intelligence",
+        "App",
+        "artificial intelligence"
+      ],
+      "adapter": "newsroom-rss"
+    },
     {
       "headline": "AI’s cryptography scare exposed a communication problem that isn’t going away",
       "canonical_url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
       "publisher": "MIT Technology Review",
       "published_at": "2026-12-07T18:28:21.000Z",
-      "fetched_at": "2026-12-08T00:24:34.131Z",
+      "fetched_at": "2026-12-08T22:16:45.711Z",
       "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s",
       "source_ids": {
         "rss_guid": "https://www.technologyreview.com/?p=1151431",
@@ -27,7 +45,7 @@
       "canonical_url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
       "publisher": "MIT Technology Review",
       "published_at": "2026-12-07T11:21:08.000Z",
-      "fetched_at": "2026-12-08T00:24:34.131Z",
+      "fetched_at": "2026-12-08T22:16:45.711Z",
       "excerpt": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to",
       "source_ids": {
         "rss_guid": "https://www.technologyreview.com/?p=1151253",
@@ -45,7 +63,7 @@
       "canonical_url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
       "publisher": "MIT Technology Review",
       "published_at": "2026-12-03T14:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.131Z",
+      "fetched_at": "2026-12-08T22:16:45.711Z",
       "excerpt": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to",
       "source_ids": {
         "rss_guid": "https://www.technologyreview.com/?p=1148873",
@@ -62,7 +80,7 @@
       "canonical_url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
       "publisher": "MIT Technology Review",
       "published_at": "2026-12-03T14:00:00.000Z",
-      "fetched_at": "2026-12-08T00:24:34.131Z",
+      "fetched_at": "2026-12-08T22:16:45.711Z",
       "excerpt": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance",
       "source_ids": {
         "rss_guid": "https://www.technologyreview.com/?p=1148908",

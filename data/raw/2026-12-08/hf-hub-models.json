@@ -1,14 +1,26 @@
 {
   "adapter": "hf-hub",
   "source": "hf-hub-models",
-  "fetched_at": "2026-12-08T00:24:33.157Z",
+  "fetched_at": "2026-12-08T22:16:45.301Z",
   "items": [
+    {
+      "headline": "google/magenta-realtime-3",
+      "canonical_url": "https://huggingface.co/google/magenta-realtime-3",
+      "publisher": "google",
+      "published_at": "2026-12-07T16:20:48.000Z",
+      "fetched_at": "2026-12-08T22:16:45.344Z",
+      "excerpt": "google/magenta-realtime-3 — audio-to-audio",
+      "source_ids": {
+        "hf_model_id": "google/magenta-realtime-3"
+      },
+      "adapter": "hf-hub"
+    },
     {
       "headline": "microsoft/Sico-GUI-9B",
       "canonical_url": "https://huggingface.co/microsoft/Sico-GUI-9B",
       "publisher": "microsoft",
       "published_at": "2026-12-04T07:06:55.000Z",
-      "fetched_at": "2026-12-08T00:24:33.186Z",
+      "fetched_at": "2026-12-08T22:16:45.344Z",
       "excerpt": "microsoft/Sico-GUI-9B — image-text-to-text",
       "source_ids": {
         "hf_model_id": "microsoft/Sico-GUI-9B"
@@ -20,7 +32,7 @@
       "canonical_url": "https://huggingface.co/microsoft/Sico-GUI-4B",
       "publisher": "microsoft",
       "published_at": "2026-12-04T07:06:52.000Z",
-      "fetched_at": "2026-12-08T00:24:33.186Z",
+      "fetched_at": "2026-12-08T22:16:45.344Z",
       "excerpt": "microsoft/Sico-GUI-4B — image-text-to-text",
       "source_ids": {
         "hf_model_id": "microsoft/Sico-GUI-4B"
@@ -32,7 +44,7 @@
       "canonical_url": "https://huggingface.co/microsoft/Sico-GUI-2B",
       "publisher": "microsoft",
       "published_at": "2026-12-04T07:06:50.000Z",
-      "fetched_at": "2026-12-08T00:24:33.186Z",
+      "fetched_at": "2026-12-08T22:16:45.344Z",
       "excerpt": "microsoft/Sico-GUI-2B — image-text-to-text",
       "source_ids": {
         "hf_model_id": "microsoft/Sico-GUI-2B"
@@ -44,7 +56,7 @@
       "canonical_url": "https://huggingface.co/microsoft/Sico-GUI-0.8B",
       "publisher": "microsoft",
       "published_at": "2026-12-04T07:06:48.000Z",
-      "fetched_at": "2026-12-08T00:24:33.186Z",
+      "fetched_at": "2026-12-08T22:16:45.344Z",
       "excerpt": "microsoft/Sico-GUI-0.8B — image-text-to-text",
       "source_ids": {
         "hf_model_id": "microsoft/Sico-GUI-0.8B"
@@ -56,7 +68,7 @@
       "canonical_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
       "publisher": "Qwen",
       "published_at": "2026-12-03T02:46:44.000Z",
-      "fetched_at": "2026-12-08T00:24:33.186Z",
+      "fetched_at": "2026-12-08T22:16:45.344Z",
       "excerpt": "Qwen/Qwen4-35B-A3B-FP8 — image-text-to-text",
       "source_ids": {
         "hf_model_id": "Qwen/Qwen4-35B-A3B-FP8"
@@ -68,7 +80,7 @@
       "canonical_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "publisher": "Qwen",
       "published_at": "2026-12-03T02:45:46.000Z",
-      "fetched_at": "2026-12-08T00:24:33.186Z",
+      "fetched_at": "2026-12-08T22:16:45.344Z",
       "excerpt": "Qwen/Qwen4-35B-A3B — image-text-to-text",
       "source_ids": {
         "hf_model_id": "Qwen/Qwen4-35B-A3B"
@@ -80,7 +92,7 @@
       "canonical_url": "https://huggingface.co/amazon/ivus_ddpm_generation",
       "publisher": "amazon",
       "published_at": "2026-12-03T01:29:18.000Z",
-      "fetched_at": "2026-12-08T00:24:33.186Z",
+      "fetched_at": "2026-12-08T22:16:45.344Z",
       "excerpt": "amazon/ivus_ddpm_generation — unconditional-image-generation",
       "source_ids": {
         "hf_model_id": "amazon/ivus_ddpm_generation"

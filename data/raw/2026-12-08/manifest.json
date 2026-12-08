@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "ran_at": "2026-12-08T00:24:33.157Z",
+  "ran_at": "2026-12-08T22:16:45.301Z",
   "window": {
     "from": "2026-12-02T00:00:00.000Z",
     "to": "2026-12-08T23:59:59.999Z"
@@ -10,25 +10,25 @@
       "source": "openai-news",
       "adapter": "lab-blogs",
       "ok": true,
-      "count": 13
+      "count": 16
     },
     {
       "source": "anthropic-news",
       "adapter": "lab-blogs",
       "ok": true,
-      "count": 35
+      "count": 36
     },
     {
       "source": "google-deepmind-blog",
       "adapter": "lab-blogs",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "source": "google-ai-blog",
       "adapter": "lab-blogs",
       "ok": true,
-      "count": 4
+      "count": 6
     },
     {
       "source": "meta-ai-blog",
@@ -82,31 +82,31 @@
       "source": "huggingface-blog",
       "adapter": "lab-blogs",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     {
       "source": "microsoft-ai",
       "adapter": "lab-blogs",
       "ok": true,
-      "count": 11
+      "count": 13
     },
     {
       "source": "hf-hub-models",
       "adapter": "hf-hub",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     {
       "source": "gh-vllm",
       "adapter": "github-releases",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "source": "gh-llama-cpp",
       "adapter": "github-releases",
       "ok": true,
-      "count": 91
+      "count": 106
     },
     {
       "source": "gh-ollama",
@@ -118,7 +118,7 @@
       "source": "gh-langchain",
       "adapter": "github-releases",
       "ok": true,
-      "count": 9
+      "count": 10
     },
     {
       "source": "gh-transformers",
@@ -160,19 +160,19 @@
       "source": "epoch-ai-data",
       "adapter": "benchmarks",
       "ok": true,
-      "count": 15
+      "count": 24
     },
     {
       "source": "arxiv-lab-papers",
       "adapter": "arxiv",
       "ok": true,
-      "count": 50
+      "count": 83
     },
     {
       "source": "hn-algolia",
       "adapter": "hn-algolia",
       "ok": true,
-      "count": 391
+      "count": 412
     },
     {
       "source": "techcrunch-ai",
@@ -190,13 +190,13 @@
       "source": "ars-ai",
       "adapter": "newsroom-rss",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "source": "mit-tr-ai",
       "adapter": "newsroom-rss",
       "ok": true,
-      "count": 4
+      "count": 5
     },
     {
       "source": "reuters-tech",
@@ -220,13 +220,13 @@
       "source": "ai-lately",
       "adapter": "newsroom-rss",
       "ok": true,
-      "count": 62
+      "count": 71
     },
     {
       "source": "ai-atlas",
       "adapter": "newsroom-rss",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     {
       "source": "third-run-time",
@@ -238,7 +238,7 @@
       "source": "the-morning-build",
       "adapter": "newsroom-rss",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     {
       "source": "silicon-report",
@@ -250,31 +250,31 @@
       "source": "funding-index",
       "adapter": "newsroom-rss",
       "ok": true,
-      "count": 16
+      "count": 22
     },
     {
       "source": "sec-edgar-fts",
       "adapter": "sec-edgar",
       "ok": true,
-      "count": 67
+      "count": 80
     },
     {
       "source": "sec-edgar-current-feed",
       "adapter": "sec-edgar",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     {
       "source": "pr-newswire",
       "adapter": "press-wire-rss",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "source": "business-wire",
       "adapter": "press-wire-rss",
       "ok": true,
-      "count": 5
+      "count": 17
     },
     {
       "source": "globenewswire",
@@ -292,19 +292,19 @@
       "source": "axios-pro-rata",
       "adapter": "press-wire-rss",
       "ok": true,
-      "count": 14
+      "count": 17
     },
     {
       "source": "crunchbase-news",
       "adapter": "press-wire-rss",
       "ok": true,
-      "count": 4
+      "count": 6
     },
     {
       "source": "ft-headlines",
       "adapter": "press-wire-rss",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     {
       "source": "guardian-ai",
@@ -346,7 +346,7 @@
       "source": "distribute-releases",
       "adapter": "distribute-software",
       "ok": true,
-      "count": 10
+      "count": 12
     },
     {
       "source": "distribute-stories",
@@ -359,6 +359,6 @@
     "sources": 58,
     "ok": 58,
     "failed": 0,
-    "items": 1101
+    "items": 1242
   }
 }
