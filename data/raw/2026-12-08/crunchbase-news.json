@@ -1,0 +1,59 @@
+{
+  "adapter": "press-wire-rss",
+  "source": "crunchbase-news",
+  "fetched_at": "2026-12-08T00:24:33.157Z",
+  "items": [
+    {
+      "headline": "The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
+      "canonical_url": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
+      "publisher": "Crunchbase News",
+      "published_at": "2026-12-04T18:40:01.000Z",
+      "fetched_at": "2026-12-08T00:24:33.200Z",
+      "excerpt": "This week brought a bevy of ultra-large funding rounds, primarily for startups with an AI bent.",
+      "source_ids": {
+        "feed": "crunchbase-news",
+        "guid": "https://news.crunchbase.com/?p=94488"
+      },
+      "adapter": "press-wire-rss"
+    },
+    {
+      "headline": "Biotech Startup Funding Hits Highest Level In Four Years",
+      "canonical_url": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/",
+      "publisher": "Crunchbase News",
+      "published_at": "2026-12-04T12:00:39.000Z",
+      "fetched_at": "2026-12-08T00:24:33.200Z",
+      "excerpt": "Companies at the intersection of biotech and AI have raised about $15 billion this year. That’s more than double last year’s total, and the highest on record by a long shot.",
+      "source_ids": {
+        "feed": "crunchbase-news",
+        "guid": "https://news.crunchbase.com/?p=94483"
+      },
+      "adapter": "press-wire-rss"
+    },
+    {
+      "headline": "11 Companies Raised More Than Half Of November’s $50B In Startup Funding",
+      "canonical_url": "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/",
+      "publisher": "Crunchbase News",
+      "published_at": "2026-12-03T12:00:32.000Z",
+      "fetched_at": "2026-12-08T00:24:33.200Z",
+      "excerpt": "Global venture funding rose 18% year over year to $50 billion in November, Crunchbase data shows. More than half of that money went to just 11 AI-related companies, each of which raised at least $500 million after already raising capital earlier this year. While the month&#8217;s biggest deal —",
+      "source_ids": {
+        "feed": "crunchbase-news",
+        "guid": "https://news.crunchbase.com/?p=94480"
+      },
+      "adapter": "press-wire-rss"
+    },
+    {
+      "headline": "Biotech Megarounds Are On The Rise, Boosted By AI",
+      "canonical_url": "https://news.crunchbase.com/health-wellness-biotech/ai-megarounds-big-deals-data/",
+      "publisher": "Crunchbase News",
+      "published_at": "2026-12-02T12:00:59.000Z",
+      "fetched_at": "2026-12-08T00:24:33.200Z",
+      "excerpt": "This year has delivered a record-setting biotech round, and eight of the largest biotech funding rounds in the Crunchbase dataset closed in 2026 or 2025.",
+      "source_ids": {
+        "feed": "crunchbase-news",
+        "guid": "https://news.crunchbase.com/?p=94466"
+      },
+      "adapter": "press-wire-rss"
+    }
+  ]
+}

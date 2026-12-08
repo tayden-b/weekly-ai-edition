@@ -1,0 +1,31 @@
+{
+  "adapter": "lab-blogs",
+  "source": "amazon-science-blog",
+  "fetched_at": "2026-12-08T00:24:33.157Z",
+  "items": [
+    {
+      "headline": "Introducing Chronos-3: Steering forecasts with natural language",
+      "canonical_url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "publisher": "Amazon Science",
+      "published_at": "2026-12-04T00:00:00.000Z",
+      "fetched_at": "2026-12-08T00:24:33.182Z",
+      "excerpt": "Forecast steering lets time series foundation models use textual context that numerical covariates alone can’t capture.",
+      "source_ids": {
+        "guid": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "AWS Trainium4 delivers the full value of 4-bit AI, with almost nothing wasted",
+      "canonical_url": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
+      "publisher": "Amazon Science",
+      "published_at": "2026-12-04T00:00:00.000Z",
+      "fetched_at": "2026-12-08T00:24:33.182Z",
+      "excerpt": "Trainium4's in-hardware computed-permutation trellis coding reaches 98% of the theoretical precision limit, so developers get cheaper, faster tokens without the quality loss that low-precision formats usually bring.",
+      "source_ids": {
+        "guid": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted"
+      },
+      "adapter": "lab-blogs"
+    }
+  ]
+}

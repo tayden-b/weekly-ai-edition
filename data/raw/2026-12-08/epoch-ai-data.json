@@ -1,0 +1,202 @@
+{
+  "adapter": "benchmarks",
+  "source": "epoch-ai-data",
+  "fetched_at": "2026-12-08T00:24:33.157Z",
+  "items": [
+    {
+      "headline": "GPQA Diamond: glm-5.4_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=gpqa_diamond&model=glm-5.4_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-03T16:41:52.000Z",
+      "fetched_at": "2026-12-08T00:24:33.191Z",
+      "excerpt": "mean_score: 0.9053030303030303 · Best score (across scorers): 0.9053030303030303 · Organization: Z.ai (Zhipu AI) · Release date: 2026-11-23",
+      "source_ids": {
+        "epoch_eval_id": "iX99FekibijLF69a6xSPvf",
+        "epoch_benchmark": "gpqa_diamond"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "GPQA Diamond: Ergo",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=gpqa_diamond&model=Ergo",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-02T13:30:17.000Z",
+      "fetched_at": "2026-12-08T00:24:33.191Z",
+      "excerpt": "mean_score: 0.9154040404040404 · Best score (across scorers): 0.9154040404040404 · Organization: Amazon · Release date: 2026-12-01",
+      "source_ids": {
+        "epoch_eval_id": "KnePW5CKfnPUogPwmptYFa",
+        "epoch_benchmark": "gpqa_diamond"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "OTIS Mock AIME 2024/2025: glm-5.4_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=otis_mock_aime_2024_2025&model=glm-5.4_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-03T16:41:52.000Z",
+      "fetched_at": "2026-12-08T00:24:33.191Z",
+      "excerpt": "mean_score: 0.9722222222222222 · Best score (across scorers): 0.9722222222222222 · Organization: Z.ai (Zhipu AI) · Release date: 2026-11-23",
+      "source_ids": {
+        "epoch_eval_id": "fzUyoADBkyjvbCA9uBYHCU",
+        "epoch_benchmark": "otis_mock_aime_2024_2025"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "OTIS Mock AIME 2024/2025: Ergo",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=otis_mock_aime_2024_2025&model=Ergo",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-02T13:30:17.000Z",
+      "fetched_at": "2026-12-08T00:24:33.191Z",
+      "excerpt": "mean_score: 0.9722222222222222 · Best score (across scorers): 0.9722222222222222 · Organization: Amazon · Release date: 2026-12-01",
+      "source_ids": {
+        "epoch_eval_id": "79Q2QUT6JgPFvfsiHdjtoW",
+        "epoch_benchmark": "otis_mock_aime_2024_2025"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "FrontierMath Tiers 1–3 v2: glm-5.4_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=frontiermath_tiers_1_3_v2&model=glm-5.4_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-03T16:41:52.000Z",
+      "fetched_at": "2026-12-08T00:24:33.191Z",
+      "excerpt": "mean_score: 0.6736842105263158 · Best score (across scorers): 0.6736842105263158 · Organization: Z.ai (Zhipu AI) · Release date: 2026-11-23",
+      "source_ids": {
+        "epoch_eval_id": "cJL5pNvVoEe42U7YgC5PvM",
+        "epoch_benchmark": "frontiermath_tiers_1_3_v2"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "FrontierMath Tiers 1–3 v2: Ergo",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=frontiermath_tiers_1_3_v2&model=Ergo",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-02T13:30:17.000Z",
+      "fetched_at": "2026-12-08T00:24:33.191Z",
+      "excerpt": "mean_score: 0.6982456140350877 · Best score (across scorers): 0.6982456140350877 · Organization: Amazon · Release date: 2026-12-01",
+      "source_ids": {
+        "epoch_eval_id": "4wdT6wckQPaqATuWBP2tKJ",
+        "epoch_benchmark": "frontiermath_tiers_1_3_v2"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "FrontierMath Tier 4 v2: glm-5.4_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=frontiermath_tier_4_v2&model=glm-5.4_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-03T16:41:52.000Z",
+      "fetched_at": "2026-12-08T00:24:33.191Z",
+      "excerpt": "mean_score: 0.4146341463414634 · Best score (across scorers): 0.4146341463414634 · Organization: Z.ai (Zhipu AI) · Release date: 2026-11-23",
+      "source_ids": {
+        "epoch_eval_id": "4qfzhLiUVyPFTZFJpsWz6h",
+        "epoch_benchmark": "frontiermath_tier_4_v2"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "FrontierMath Tier 4 v2: Ergo",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=frontiermath_tier_4_v2&model=Ergo",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-02T13:30:17.000Z",
+      "fetched_at": "2026-12-08T00:24:33.191Z",
+      "excerpt": "mean_score: 0.5121951219512195 · Best score (across scorers): 0.5121951219512195 · Organization: Amazon · Release date: 2026-12-01",
+      "source_ids": {
+        "epoch_eval_id": "89yZKyWVXdkuF9D5E4wStK",
+        "epoch_benchmark": "frontiermath_tier_4_v2"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "SimpleQA Verified: glm-5.4_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=simpleqa_verified&model=glm-5.4_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-03T16:41:52.000Z",
+      "fetched_at": "2026-12-08T00:24:33.191Z",
+      "excerpt": "mean_score: 0.37 · Best score (across scorers): 0.37 · Organization: Z.ai (Zhipu AI) · Release date: 2026-11-23",
+      "source_ids": {
+        "epoch_eval_id": "JjagkYRRaBuoTJpLYDh9De",
+        "epoch_benchmark": "simpleqa_verified"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "SimpleQA Verified: Ergo",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=simpleqa_verified&model=Ergo",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-02T13:30:17.000Z",
+      "fetched_at": "2026-12-08T00:24:33.191Z",
+      "excerpt": "mean_score: 0.393 · Best score (across scorers): 0.393 · Organization: Amazon · Release date: 2026-12-01",
+      "source_ids": {
+        "epoch_eval_id": "auEB5bUpZzBCWLUf9rJyfv",
+        "epoch_benchmark": "simpleqa_verified"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "Chess Puzzles: glm-5.4_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=chess_puzzles&model=glm-5.4_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-03T16:41:52.000Z",
+      "fetched_at": "2026-12-08T00:24:33.191Z",
+      "excerpt": "mean_score: 0.39 · Best score (across scorers): 0.39 · Organization: Z.ai (Zhipu AI) · Release date: 2026-11-23",
+      "source_ids": {
+        "epoch_eval_id": "T2gPwXWBsr8KH6qL6Z47LM",
+        "epoch_benchmark": "chess_puzzles"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "Chess Puzzles: Ergo",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=chess_puzzles&model=Ergo",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-02T13:30:17.000Z",
+      "fetched_at": "2026-12-08T00:24:33.191Z",
+      "excerpt": "mean_score: 0.4 · Best score (across scorers): 0.4 · Organization: Amazon · Release date: 2026-12-01",
+      "source_ids": {
+        "epoch_eval_id": "89SAmEChCeW3z3evyYMbgd",
+        "epoch_benchmark": "chess_puzzles"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "mystery game puzzles: glm-5.4_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=mystery_game_puzzles&model=glm-5.4_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-03T16:41:52.000Z",
+      "fetched_at": "2026-12-08T00:24:33.191Z",
+      "excerpt": "mean_score: 0.43 · Best score (across scorers): 0.43 · Organization: Z.ai (Zhipu AI) · Release date: 2026-11-23",
+      "source_ids": {
+        "epoch_eval_id": "HG9zJiQg8vf4vhQUt2DF5y",
+        "epoch_benchmark": "mystery_game_puzzles"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "mystery game puzzles: Ergo",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=mystery_game_puzzles&model=Ergo",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-02T13:30:17.000Z",
+      "fetched_at": "2026-12-08T00:24:33.191Z",
+      "excerpt": "mean_score: 0.41 · Best score (across scorers): 0.41 · Organization: Amazon · Release date: 2026-12-01",
+      "source_ids": {
+        "epoch_eval_id": "RmNZHmtYQnqtBn4ChmKA72",
+        "epoch_benchmark": "mystery_game_puzzles"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "furniture assembly: glm-5.4_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=furniture_assembly&model=glm-5.4_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-03T16:42:04.000Z",
+      "fetched_at": "2026-12-08T00:24:33.191Z",
+      "excerpt": "mean_score: 0.23333333333333334 · Best score (across scorers): 0.23333333333333334 · Organization: Z.ai (Zhipu AI) · Release date: 2026-11-23",
+      "source_ids": {
+        "epoch_eval_id": "XXmgPUoYCR4wfao87v8Fmo",
+        "epoch_benchmark": "furniture_assembly"
+      },
+      "adapter": "benchmarks"
+    }
+  ]
+}
