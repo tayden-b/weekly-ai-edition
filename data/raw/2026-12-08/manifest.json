@@ -82,7 +82,7 @@
       "source": "huggingface-blog",
       "adapter": "lab-blogs",
       "ok": true,
-      "count": 8
+      "count": 9
     },
     {
       "source": "microsoft-ai",
@@ -112,7 +112,7 @@
       "source": "gh-ollama",
       "adapter": "github-releases",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "source": "gh-langchain",
@@ -172,19 +172,19 @@
       "source": "hn-algolia",
       "adapter": "hn-algolia",
       "ok": true,
-      "count": 412
+      "count": 489
     },
     {
       "source": "techcrunch-ai",
       "adapter": "newsroom-rss",
       "ok": true,
-      "count": 20
+      "count": 34
     },
     {
       "source": "theverge-ai",
       "adapter": "newsroom-rss",
       "ok": true,
-      "count": 10
+      "count": 17
     },
     {
       "source": "ars-ai",
@@ -208,7 +208,7 @@
       "source": "bloomberg-tech",
       "adapter": "newsroom-rss",
       "ok": true,
-      "count": 20
+      "count": 40
     },
     {
       "source": "venturebeat-ai",
@@ -244,7 +244,7 @@
       "source": "silicon-report",
       "adapter": "newsroom-rss",
       "ok": true,
-      "count": 50
+      "count": 60
     },
     {
       "source": "funding-index",
@@ -262,7 +262,7 @@
       "source": "sec-edgar-current-feed",
       "adapter": "sec-edgar",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "source": "pr-newswire",
@@ -274,7 +274,7 @@
       "source": "business-wire",
       "adapter": "press-wire-rss",
       "ok": true,
-      "count": 17
+      "count": 22
     },
     {
       "source": "globenewswire",
@@ -304,13 +304,13 @@
       "source": "ft-headlines",
       "adapter": "press-wire-rss",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "source": "guardian-ai",
       "adapter": "press-wire-rss",
       "ok": true,
-      "count": 20
+      "count": 32
     },
     {
       "source": "nyt-tech",
@@ -352,13 +352,13 @@
       "source": "distribute-stories",
       "adapter": "distribute-software",
       "ok": true,
-      "count": 100
+      "count": 173
     }
   ],
   "totals": {
     "sources": 58,
     "ok": 58,
     "failed": 0,
-    "items": 1242
+    "items": 1464
   }
 }

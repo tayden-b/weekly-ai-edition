@@ -2,5 +2,20 @@
   "adapter": "sec-edgar",
   "source": "sec-edgar-current-feed",
   "fetched_at": "2026-12-08T22:16:45.301Z",
-  "items": []
+  "items": [
+    {
+      "headline": "D/A — Demand AI Group Inc",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2090458/000209045826000003/0002090458-26-000003-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-07T22:08:43.000Z",
+      "fetched_at": "2026-12-08T00:24:34.641Z",
+      "excerpt": "Filed: 2026-12-07 AccNo: 0002090458-26-000003 Size: 7 KB",
+      "source_ids": {
+        "edgar_accession": "0002090458-26-000003",
+        "edgar_cik": "0002090458",
+        "edgar_form": "D/A"
+      },
+      "adapter": "sec-edgar"
+    }
+  ]
 }
