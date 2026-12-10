@@ -1,0 +1,67 @@
+{
+  "adapter": "hf-hub",
+  "source": "hf-hub-models",
+  "fetched_at": "2026-12-10T01:22:34.083Z",
+  "items": [
+    {
+      "headline": "google/magenta-realtime-3",
+      "canonical_url": "https://huggingface.co/google/magenta-realtime-3",
+      "publisher": "google",
+      "published_at": "2026-12-07T16:20:48.000Z",
+      "fetched_at": "2026-12-10T01:22:34.120Z",
+      "excerpt": "google/magenta-realtime-3 — audio-to-audio",
+      "source_ids": {
+        "hf_model_id": "google/magenta-realtime-3"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "microsoft/Sico-GUI-9B",
+      "canonical_url": "https://huggingface.co/microsoft/Sico-GUI-9B",
+      "publisher": "microsoft",
+      "published_at": "2026-12-04T07:06:55.000Z",
+      "fetched_at": "2026-12-10T01:22:34.120Z",
+      "excerpt": "microsoft/Sico-GUI-9B — image-text-to-text",
+      "source_ids": {
+        "hf_model_id": "microsoft/Sico-GUI-9B"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "microsoft/Sico-GUI-4B",
+      "canonical_url": "https://huggingface.co/microsoft/Sico-GUI-4B",
+      "publisher": "microsoft",
+      "published_at": "2026-12-04T07:06:52.000Z",
+      "fetched_at": "2026-12-10T01:22:34.120Z",
+      "excerpt": "microsoft/Sico-GUI-4B — image-text-to-text",
+      "source_ids": {
+        "hf_model_id": "microsoft/Sico-GUI-4B"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "microsoft/Sico-GUI-2B",
+      "canonical_url": "https://huggingface.co/microsoft/Sico-GUI-2B",
+      "publisher": "microsoft",
+      "published_at": "2026-12-04T07:06:50.000Z",
+      "fetched_at": "2026-12-10T01:22:34.120Z",
+      "excerpt": "microsoft/Sico-GUI-2B — image-text-to-text",
+      "source_ids": {
+        "hf_model_id": "microsoft/Sico-GUI-2B"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "microsoft/Sico-GUI-0.8B",
+      "canonical_url": "https://huggingface.co/microsoft/Sico-GUI-0.8B",
+      "publisher": "microsoft",
+      "published_at": "2026-12-04T07:06:48.000Z",
+      "fetched_at": "2026-12-10T01:22:34.120Z",
+      "excerpt": "microsoft/Sico-GUI-0.8B — image-text-to-text",
+      "source_ids": {
+        "hf_model_id": "microsoft/Sico-GUI-0.8B"
+      },
+      "adapter": "hf-hub"
+    }
+  ]
+}

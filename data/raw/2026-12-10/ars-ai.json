@@ -1,0 +1,29 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "ars-ai",
+  "fetched_at": "2026-12-10T01:22:34.083Z",
+  "items": [
+    {
+      "headline": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "canonical_url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "publisher": "Ars Technica",
+      "published_at": "2026-12-08T17:14:00.000Z",
+      "fetched_at": "2026-12-10T01:22:35.270Z",
+      "excerpt": "The new model rolls out across Google's Gemini ecosystem today.",
+      "source_ids": {
+        "rss_guid": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+        "newsroom_feed": "ars-ai"
+      },
+      "categories": [
+        "AI",
+        "Google",
+        "AI image generation",
+        "Artificial Intelligence",
+        "generative ai",
+        "google",
+        "nano banana"
+      ],
+      "adapter": "newsroom-rss"
+    }
+  ]
+}
