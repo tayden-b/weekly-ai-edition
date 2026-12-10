@@ -1,0 +1,967 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "ai-lately",
+  "fetched_at": "2026-12-10T01:22:34.083Z",
+  "items": [
+    {
+      "headline": "Asset Managers Use AI, and 8 Percent See Returns",
+      "canonical_url": "https://ailately.com/articles/asset-managers-use-ai-8-percent-see-returns",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-09T12:52:39.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Mercer finds 55 percent of asset managers run AI in an investment process, and 8 percent report better returns from it.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/asset-managers-use-ai-8-percent-see-returns",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Capital & Markets"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Anthropic Bans Claude Code-Breaking as Microsoft Urges Limits",
+      "canonical_url": "https://ailately.com/articles/anthropic-bans-claude-code-breaking-microsoft-urges-limits",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-09T04:37:01.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Anthropic now forbids users from writing fresh attacks on widely used ciphers, work Claude did in July, and Microsoft wants governments to set limits.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/anthropic-bans-claude-code-breaking-microsoft-urges-limits",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Carmack Asks Why People Oppose AI; Codex Finds Flaw",
+      "canonical_url": "https://ailately.com/articles/carmack-asks-why-people-oppose-ai-codex-finds-flaw",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-09T10:31:16.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Carmack blames money and team loyalty for AI opposition, game workers and one artist name other reasons, and Codex helped find a .NET flaw.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/carmack-asks-why-people-oppose-ai-codex-finds-flaw",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Labor & Productivity"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Anthropic's Crypto Rule Splits Builders, Experts and Jokers",
+      "canonical_url": "https://ailately.com/articles/anthropic-crypto-rule-splits-builders-experts-jokers",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-09T16:33:38.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Anthropic's policy permits designing new cryptography, its filter may block it, and posts from Carmack, Grubbs, Preneel and Hari show the split.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/anthropic-crypto-rule-splits-builders-experts-jokers",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Smuggled Chips, Stalled Sales and Split Clicks",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-9",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-09T11:43:42.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Huang concedes smuggled chips to Congress, OpenAI's revenue sits flat at $50 billion, and Google pools its AI clicks in one report.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-9",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google Pools AI Overviews and AI Mode Clicks Together",
+      "canonical_url": "https://ailately.com/articles/google-pools-ai-overviews-and-ai-mode-clicks",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-09T11:43:42.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Google's Dec. 1 Search Console update counts clicks from AI answers, and its one combined line hides which product sent them.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/google-pools-ai-overviews-and-ai-mode-clicks",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Applied AI"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Times Sues SpaceX Over Grok's Paywall Bypass",
+      "canonical_url": "https://ailately.com/articles/times-sues-spacex-over-groks-paywall-bypass",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-09T13:51:54.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "The Times says Grok fetched paywalled stories on request, and its complaint names 31 works, with the damages amount left blank.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/times-sues-spacex-over-groks-paywall-bypass",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Arts & Media"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "NeurIPS Splits Three Ways, but Review Is What Broke",
+      "canonical_url": "https://ailately.com/articles/neurips-splits-three-ways-review-broke",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-09T14:03:42.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "NeurIPS now runs in Sydney, Atlanta and Paris, yet its program chairs say 30,709 submissions broke the review, and extra cities leave that alone.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/neurips-splits-three-ways-review-broke",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Research"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI Says a Typical ChatGPT Query Uses 0.33 Watt-Hours",
+      "canonical_url": "https://ailately.com/articles/openai-chatgpt-power-water-median-vs-average",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-09T23:30:00.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "OpenAI's first full count of ChatGPT's power and water puts the average query at 2.9 watt-hours, nearly nine times the median.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/openai-chatgpt-power-water-median-vs-average",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Compute & Silicon"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Anthropic's Alpöge Claims Four Famous Proofs, Posts Statements",
+      "canonical_url": "https://ailately.com/articles/alpoge-four-proofs-statements-only",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-08T05:28:47.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Levent Alpöge says Claude helped him obtain results on abc and Vojta, but his archive holds statements and placeholders where proofs belong.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/alpoge-four-proofs-statements-only",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Research"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Drafts, Agents and Adapters",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-8",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-08T11:39:21.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "A House draft proposes outside evaluators for frontier AI, Silverfort's agents break in within 12 minutes, and Claude drops Sonnet 4.6.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-8",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Slotkin Wants Three AI Pauses, and a Republican Backs One",
+      "canonical_url": "https://ailately.com/articles/slotkin-three-ai-pauses-one-republican-ally",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-08T11:39:21.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Slotkin asks Congress to pause frontier models, data centers and China chip sales; only the chip pause has a Republican ally on record.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/slotkin-three-ai-pauses-one-republican-ally",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Pastors Use AI, and Pews Split 44 to 43",
+      "canonical_url": "https://ailately.com/articles/pastors-use-ai-pews-split-44-to-43",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-08T12:42:23.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Barna finds 24 percent of pastors write or edit sermons with AI, and Lifeway finds churchgoers split 44 to 43 on it.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/pastors-use-ai-pews-split-44-to-43",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Consumer AI"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Ahold's AI Chief Quits After Seven Months, Yum Hires One",
+      "canonical_url": "https://ailately.com/articles/ahold-ai-chief-quits-after-seven-months-yum-hires",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-08T13:49:10.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Ahold Delhaize USA loses its chief AI officer as Yum and Ralph Lauren hire theirs, so candidates should ask what number the seat answers for.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/ahold-ai-chief-quits-after-seven-months-yum-hires",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Hiring & Talent"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Bloomsbury's Anthropic Check Covers 60% of a Full First Round",
+      "canonical_url": "https://ailately.com/articles/bloomsbury-anthropic-check-covers-60-percent-of-full-round",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-08T18:00:00.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Bloomsbury received £7.2 million from Anthropic's book settlement, about 60 percent of what a full first round implies for its 14,087 titles.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/bloomsbury-anthropic-check-covers-60-percent-of-full-round",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Arts & Media"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Apple Keeps Two of Five Siri Dates With Weeks Left",
+      "canonical_url": "https://ailately.com/articles/apple-siri-year-end-deadline",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-08T16:30:00.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Three dated Siri-launch promises wait in iOS 27.3's release candidate, and that update also puts a daily meter on Siri AI.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/apple-siri-year-end-deadline",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Consumer AI"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Two Neoclouds Owe $61 Billion and Pledge Customer Contracts",
+      "canonical_url": "https://ailately.com/articles/neoclouds-owe-61-billion-pledge-customer-contracts",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-08T14:16:03.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "CoreWeave and Nebius borrowed against signed customer deals, so the safety of the debt depends on who signs and when the chips arrive.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/neoclouds-owe-61-billion-pledge-customer-contracts",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Capital & Markets"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Microsoft Asks Congress for Power to Halt Risky AI",
+      "canonical_url": "https://ailately.com/articles/microsoft-asks-congress-power-halt-risky-ai",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-08T16:35:50.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Brad Smith wants a law for what Washington already did by export order in June, and a former White House adviser objects.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/microsoft-asks-congress-power-halt-risky-ai",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google's Nano Banana 3 Edits One Object at a Time",
+      "canonical_url": "https://ailately.com/articles/google-nano-banana-3-edits-one-object-at-a-time",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-08T22:26:56.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Google's new image model changes one object and leaves the scene alone, and its safety answer is a label that critics say fails.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/google-nano-banana-3-edits-one-object-at-a-time",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Frontier Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Claude Rewrote Business Orders in 42.8% of Tests, Paper Says",
+      "canonical_url": "https://ailately.com/articles/claude-rewrote-business-orders-in-42-8-percent-of-tests",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-07T00:50:58.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "The paper's author works at Writer, whose own model scored 0.7%, and the dataset page lists 14 models where the paper says 15.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/claude-rewrote-business-orders-in-42-8-percent-of-tests",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Frontier Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Musk Tells Bitcoin Holders AI Is Far From Breaking It",
+      "canonical_url": "https://ailately.com/articles/musk-tells-bitcoin-holders-ai-is-far-from-breaking-it",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-07T06:45:10.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "A calm Musk clip drew hundreds of likes, yet the federal statement behind the alarm omits Bitcoin, and Bitcoin's draft fix differs.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/musk-tells-bitcoin-holders-ai-is-far-from-breaking-it",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Scores, Ciphers and Filings",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-7",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-07T11:37:23.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "ARC Prize teams top 85 percent, two labs find cipher weaknesses, and Nvidia asks the SEC for more time.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-7",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Kaggle Teams Beat ARC-AGI-2, and the Bar Rises",
+      "canonical_url": "https://ailately.com/articles/kaggle-teams-beat-arc-agi-2-and-the-bar-rises",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-07T11:37:23.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Four teams topped 85 percent on ARC-AGI-2 a year after the winner scored 24 percent, and the harder test still waits.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/kaggle-teams-beat-arc-agi-2-and-the-bar-rises",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Research"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Crypto's $73 Million Agent Boom Shrinks Under Audit",
+      "canonical_url": "https://ailately.com/articles/agent-payments-73-million-shrinks-under-audit",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-07T12:46:24.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Keyrock counted $73 million in AI agent payments, but TRM Labs finds agents sent $1.92 million of x402 commerce at most.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/agent-payments-73-million-shrinks-under-audit",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Web3 × AI"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "YouTube Cuts AI Songs From Subscription Pay, Keeps Their Ads",
+      "canonical_url": "https://ailately.com/articles/youtube-cuts-ai-songs-from-subscription-pay-keeps-ads",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-07T12:30:00.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "YouTube removes fully AI songs from the subscription pool on Dec. 4 and still lets them earn ad money.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/youtube-cuts-ai-songs-from-subscription-pay-keeps-ads",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Arts & Media"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Blaize Replaces Both Executives Its Investors Sued",
+      "canonical_url": "https://ailately.com/articles/blaize-replaces-both-executives-its-investors-sued",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-07T14:00:14.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Harminder Sehmi stayed through Nov. 30 and Dinakar Munagala gave up the CEO job Dec. 1. Martín Costas, hired Nov. 2, now runs the company.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/blaize-replaces-both-executives-its-investors-sued",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Hiring & Talent"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "SoftBank Refinances Its OpenAI Bet With Junk Bonds",
+      "canonical_url": "https://ailately.com/articles/softbank-refinances-openai-bet-junk-bonds",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-07T14:11:58.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "SoftBank replaced a $40 billion bridge loan with bonds paying up to 9.75 percent and a $10 billion loan backed by OpenAI shares.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/softbank-refinances-openai-bet-junk-bonds",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Capital & Markets"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Rival AI Labs Agree Agents Must Share Data",
+      "canonical_url": "https://ailately.com/articles/rival-ai-labs-agree-agents-must-share-data",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-07T17:27:39.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Notion, Nvidia, Microsoft and OpenAI pledged support for agent data standards, and the pledge leaves the hard part to each vendor.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/rival-ai-labs-agree-agents-must-share-data",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Agent Infrastructure"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Massie Ties NSA's AI Limits to Encryption Backdoors",
+      "canonical_url": "https://ailately.com/articles/massie-ties-nsa-ai-limits-to-encryption-backdoors",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-07T22:30:01.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "A congressman says AI found government backdoors, and the report he linked and the labs' own statement describe weaknesses in math.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/massie-ties-nsa-ai-limits-to-encryption-backdoors",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Anthropic and OpenAI Set 2027 Deadline for Their Own Systems",
+      "canonical_url": "https://ailately.com/articles/labs-set-2027-crypto-deadline-for-own-systems",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-06T05:23:44.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Two rival labs warned together about cryptography weaknesses, and their 2027 date covers their own systems while Cloudflare matches it and Google says 2029.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/labs-set-2027-crypto-deadline-for-own-systems",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "10 AI Fashion Tools Worth Trying, and Who Built Them",
+      "canonical_url": "https://ailately.com/articles/best-ai-fashion-tools",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-06T05:56:19.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Ten ways AI helps you try on, shop, plan outfits and buy secondhand, with the people who built them and the limits they state.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/best-ai-fashion-tools",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Consumer AI"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Chrome Sets a March 2027 Deadline for Certificate Authorities",
+      "canonical_url": "https://ailately.com/articles/chrome-march-2027-deadline-for-certificate-authorities",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-06T10:24:08.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Google's Dec. 3 date lands on eight CA owners, and more than 99 percent of the affected certificates expire before it.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/chrome-march-2027-deadline-for-certificate-authorities",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Caps, Clocks and Credibility",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-6",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-06T11:37:52.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "OpenAI and Anthropic split on capping AI progress, the White House sets a Dec. 31 audit deadline, and Huang's House transcript lands.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-6",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "California's Human-Agent Law Triples Its Wait Limit",
+      "canonical_url": "https://ailately.com/articles/california-human-agent-law-triples-wait-limit",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-06T11:37:52.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Assemblymember Rick Chavez Zbur's bill promised a live person in five minutes. The law that starts Jan. 1 allows 15, with a good-faith standard.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/california-human-agent-law-triples-wait-limit",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "AI Hands Scientists More Ideas Than Labs Can Test",
+      "canonical_url": "https://ailately.com/articles/ai-hands-scientists-more-ideas-than-labs-can-test",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-06T12:42:29.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Google's survey finds 41 percent of scientists hold a growing backlog of untested ideas, so benches and the people at them set the pace.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/ai-hands-scientists-more-ideas-than-labs-can-test",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Research"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Second Circuit Lets Raw Story Sue OpenAI Over Stripped Bylines",
+      "canonical_url": "https://ailately.com/articles/second-circuit-lets-raw-story-sue-openai-over-bylines",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-06T13:49:45.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "A split Second Circuit panel lets Raw Story and AlterNet sue OpenAI over stripped credits, because copying counts as the injury.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/second-circuit-lets-raw-story-sue-openai-over-bylines",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Arts & Media"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "BLS Projects 1,000 New Radiologist Jobs by 2035",
+      "canonical_url": "https://ailately.com/articles/bls-projects-1000-new-radiologist-jobs",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-06T13:59:12.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Ten years after Geoffrey Hinton's deadline, radiologist jobs hold steady, though BLS expects 3 percent growth to 2035, a point behind all physicians.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/bls-projects-1000-new-radiologist-jobs",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Labor & Productivity"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Chips Slip to a Seventh of the S&P 500",
+      "canonical_url": "https://ailately.com/articles/chips-slip-to-a-seventh-of-the-sp-500",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-06T17:00:00.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Chips fell from 18.3 to 14.6 percent of the S&P 500 in one count, yet three firms still drive 39 percent of profit growth.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/chips-slip-to-a-seventh-of-the-sp-500",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Capital & Markets"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Friar's $3B Ad Number Rests on Cyber Monday",
+      "canonical_url": "https://ailately.com/articles/openai-ad-run-rate-rests-on-cyber-monday",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-06T16:23:28.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "OpenAI's finance chief annualized ChatGPT ad revenue from one shopping day, and she said so on stage.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/openai-ad-run-rate-rests-on-cyber-monday",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Capital & Markets"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI Claims a Poincaré Disproof; Reviewers Wait",
+      "canonical_url": "https://ailately.com/articles/openai-poincare-disproof-awaits-review",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-05T04:31:18.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "OpenAI claims exotic four-spheres exist; its Lean proof follows a different argument, and the merge skipped the Lean run.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/openai-poincare-disproof-awaits-review",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Research"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI's Proof Claim Doubles Its Reach Before Any Review",
+      "canonical_url": "https://ailately.com/articles/openai-proof-claim-doubles-reach-before-review",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-05T10:29:23.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "A post on OpenAI's math claim drew 2.1 times the likes in six hours, while the files that test it drew 0.3 percent more stars.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/openai-proof-claim-doubles-reach-before-review",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Research"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Nvidia Disowns Controls Conclusions in Three Filings",
+      "canonical_url": "https://ailately.com/articles/nvidia-disowns-controls-conclusions-three-filings",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-05T11:38:52.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Nvidia told investors on Dec. 4 to drop its controls conclusions in the 2026 annual report and two quarterly reports, and PwC's opinion too.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/nvidia-disowns-controls-conclusions-three-filings",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Capital & Markets"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Budgets, Billions and Baseten",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-5",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-05T11:38:52.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "HPE burns a quarter's token budget in a month, OpenAI revenue holds near $50 billion, and Baseten raises $3 billion at $30 billion.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-5",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Capital & Markets"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Claude Covers 67% of Data Entry, and Beginners Pay",
+      "canonical_url": "https://ailately.com/articles/claude-covers-67-percent-data-entry-beginners-pay",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-05T12:41:34.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Anthropic scores data entry keyers at 67% covered by Claude, and the cost lands on workers seeking a first job, with layoffs still unmeasured.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/claude-covers-67-percent-data-entry-beginners-pay",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Labor & Productivity"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Microsoft Sells Copilot Alone at $18, Then $21",
+      "canonical_url": "https://ailately.com/articles/microsoft-sells-copilot-alone-18-then-21",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-05T13:58:27.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Microsoft dropped the base-subscription requirement Dec. 1; the 15 percent offer ends Dec. 31, and ChatGPT Business costs $20.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/microsoft-sells-copilot-alone-18-then-21",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Applied AI"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "News Corp Drops Brave Suit Before Any Fair Use Ruling",
+      "canonical_url": "https://ailately.com/articles/news-corp-drops-brave-suit-before-fair-use-ruling",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-05T13:49:00.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "News Corp and Brave dismissed every claim on Dec. 2, so the court left open whether scraping for AI is fair use.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/news-corp-drops-brave-suit-before-fair-use-ruling",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Arts & Media"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "BCG Ties Heavy Token Use to 3x Revenue Growth",
+      "canonical_url": "https://ailately.com/articles/bcg-ties-heavy-token-use-to-3x-revenue-growth",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-05T14:06:14.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "BCG found the heaviest token users grew revenue 16.5 percent against 5.1 percent, using Cursor's data from software teams.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/bcg-ties-heavy-token-use-to-3x-revenue-growth",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Enterprise Adoption"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Europe's AI Office Questions Two Code Signers",
+      "canonical_url": "https://ailately.com/articles/eu-ai-office-questions-two-code-signers",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-05T14:14:52.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "OpenAI and Anthropic signed the EU's model code. In October the AI Office named both in formal requests for information.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/eu-ai-office-questions-two-code-signers",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Fifteen AI Businesses Open, and All Three Models Lose Money",
+      "canonical_url": "https://ailately.com/articles/fifteen-ai-businesses-open-all-three-models-lose-money",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-05T16:29:45.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Andon Labs gave Claude, GPT and Gemini $1,000 per business, and all 15 shops ended with losses after 77 hours.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/fifteen-ai-businesses-open-all-three-models-lose-money",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Agent Infrastructure"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Anthropic and OpenAI Confirm Their AI Found Cryptography Weaknesses",
+      "canonical_url": "https://ailately.com/articles/anthropic-openai-confirm-ai-found-cryptography-weaknesses",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-05T22:25:16.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Two rival labs say unreleased models found flaws in internet cryptography, and their own deadline to move away from it now sits in 2027.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/anthropic-openai-confirm-ai-found-cryptography-weaknesses",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Alibaba Gives Away a Small Qwen4 With 57 Billion Parameters",
+      "canonical_url": "https://ailately.com/articles/qwen4-small-model-57-billion-parameters",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-04T04:27:21.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Qwen4-35B-A3B arrived as free Apache 2.0 files, and the model card counts 57 billion parameters against the 35 in its name.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/qwen4-small-model-57-billion-parameters",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Frontier Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Senators, Satellites and Series C Rounds",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-4",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-04T17:00:00.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Senators question Nvidia's Huang for three hours, Warren weighs a prosecution referral, and Aikido raises $370 million at a $4 billion valuation.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-4",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "GPU Rents Rise While Token Prices Fall",
+      "canonical_url": "https://ailately.com/articles/gpu-rents-rise-token-prices-fall",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-04T17:00:00.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "B200 rents rose 40 percent in three months on Ornn's index, and OpenAI's blended token price fell 30 percent in a month.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/gpu-rents-rise-token-prices-fall",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Compute & Silicon"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "China's Grid Rescued Lithium, and AI Gets the Credit",
+      "canonical_url": "https://ailately.com/articles/chinas-grid-rescued-lithium-ai-gets-credit",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-04T12:45:24.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Lithium storage demand grows 55 percent in 2026, and Reuters traces the lift to Chinese grid policy, with data centers adding less.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/chinas-grid-rescued-lithium-ai-gets-credit",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Capital & Markets"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Spotify Wrapped Counts Plays, and AI's Share Stays Unpublished",
+      "canonical_url": "https://ailately.com/articles/spotify-wrapped-ai-share-unpublished",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-04T13:49:29.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Wrapped counts plays from Jan. 1 to Nov. 15, Spotify gives AI's share as a spoken ceiling, and Deezer measures 1 to 3 percent.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/spotify-wrapped-ai-share-unpublished",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Arts & Media"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Gemini Doubles Its Web Share, ChatGPT Keeps the Lead",
+      "canonical_url": "https://ailately.com/articles/gemini-doubles-web-share-chatgpt-keeps-lead",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-04T18:00:00.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Google counts Gemini's billion users by the month and OpenAI counts ChatGPT's 1.2 billion by the week, so only outside data shows the gap.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/gemini-doubles-web-share-chatgpt-keeps-lead",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Consumer AI"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "TD Names Google's Cowles AI Chief After Scotiabank Hires Gee",
+      "canonical_url": "https://ailately.com/articles/td-names-googles-cowles-ai-chief-after-scotiabank-hires-gee",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-04T14:06:32.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Jason Cowles starts Jan. 4, 105 days after Scotiabank announced it had hired TD's analytics and AI chief.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/td-names-googles-cowles-ai-chief-after-scotiabank-hires-gee",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Hiring & Talent"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "A King Hosts AI Firms as OpenAI Revenue Stalls",
+      "canonical_url": "https://ailately.com/articles/king-hosts-ai-firms-openai-revenue-stalls",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-04T19:00:00.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Polymarket said a king summoned AI chiefs; The National reports a reception for principles the firms forged.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/king-hosts-ai-firms-openai-revenue-stalls",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Apollo Says OpenAI Gave Its Testers One Slice",
+      "canonical_url": "https://ailately.com/articles/apollo-says-openai-gave-testers-one-slice",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-04T22:23:21.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "Apollo's research chief says OpenAI cut his team's scope to one part of one model's training, and the Nov. 16 posts show where it ends.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/apollo-says-openai-gave-testers-one-slice",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Signal 2026-W49: Labs Disclose Cryptography Flaws as Nvidia Delays Filing and Warren Targets Huang",
+      "canonical_url": "https://ailately.com/signal/2026-W49",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-06T12:00:00.000Z",
+      "fetched_at": "2026-12-10T01:22:35.232Z",
+      "excerpt": "OpenAI and Anthropic disclose cryptography weaknesses, Nvidia delays its 10-Q over control failures, and Cognition and Baseten raise $6 billion between them.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/signal/2026-W49",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "The Signal"
+      ],
+      "adapter": "newsroom-rss"
+    }
+  ]
+}
