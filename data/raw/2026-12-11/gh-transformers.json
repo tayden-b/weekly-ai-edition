@@ -1,0 +1,20 @@
+{
+  "adapter": "github-releases",
+  "source": "gh-transformers",
+  "fetched_at": "2026-12-11T04:16:21.573Z",
+  "items": [
+    {
+      "headline": "Release v5.27.0",
+      "canonical_url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+      "publisher": "GitHub: huggingface/transformers",
+      "published_at": "2026-12-07T17:05:26Z",
+      "fetched_at": "2026-12-11T04:16:21.617Z",
+      "excerpt": "# Release v5.27.0 ## New Model additions ### Cohere ASR v2 <img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/4002be53-6291-49cf-b76a-702ee4769ee4\" /> Cohere ASR v2 is a Conformer encoder-decoder speech recognition model from Cohere and the successor to",
+      "source_ids": {
+        "github_repo": "huggingface/transformers",
+        "github_release_tag": "v5.27.0"
+      },
+      "adapter": "github-releases"
+    }
+  ]
+}

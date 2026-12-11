@@ -1,0 +1,85 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "ai-atlas",
+  "fetched_at": "2026-12-11T04:16:21.573Z",
+  "items": [
+    {
+      "headline": "Meta released a brain-signal model trained on 113,000 hours of EEG, MEG and fMRI",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-10",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-10T21:00:00.000Z",
+      "fetched_at": "2026-12-11T04:16:23.813Z",
+      "excerpt": "Meta FAIR released Universal Brain Model on 10 December, a single encoder for EEG, MEG, iEEG, fMRI and fNIRS recordings, pretrained on 113,000 hours of brain data.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-10",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Meta cut Muse Ember 1.1 token prices 30% and dropped its long-prompt surcharge",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-09",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-09T21:00:00.000Z",
+      "fetched_at": "2026-12-11T04:16:23.813Z",
+      "excerpt": "Meta released Muse Ember 1.1 on 8 December, a small multimodal model priced at $0.07 per million input tokens and $0.35 per million output tokens after a free period that ends 15 December.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-09",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google released Nano Banana 3, which edits single objects and splits images into layers",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-08",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-08T21:00:00.000Z",
+      "fetched_at": "2026-12-11T04:16:23.813Z",
+      "excerpt": "Google released Nano Banana 3 on 8 December, an image model that isolates single objects for editing, priced from $0.034 per image at 1K resolution.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-08",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "MiniMax open-sourced MFlashKV, an SSD cache engine it says matches HBM latency",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-07",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-07T21:00:00.000Z",
+      "fetched_at": "2026-12-11T04:16:23.813Z",
+      "excerpt": "MiniMax open-sourced MFlashKV on 7 December, an engine that stores a model's KV cache on SSDs, and reports it matched all-HBM latency at 768 concurrent sessions.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-07",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google launched Gemini 4 Live, a voice model that replies in 0.39 seconds",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-06",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-06T21:00:00.000Z",
+      "fetched_at": "2026-12-11T04:16:23.813Z",
+      "excerpt": "Google launched Gemini 4 Live on 2 December, a voice model it says gives a first reply in 0.39 seconds, more than three times faster than Gemini 3.8 Live.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-06",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI preprint claims to disprove the smooth four-dimensional Poincaré conjecture",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-05",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-05T21:00:00.000Z",
+      "fetched_at": "2026-12-11T04:16:23.813Z",
+      "excerpt": "OpenAI posted a preprint on 4 December claiming to disprove the smooth four-dimensional Poincaré conjecture by finding exotic four-spheres detected by Khovanov homology.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-05",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    }
+  ]
+}

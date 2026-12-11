@@ -1,0 +1,20 @@
+{
+  "adapter": "benchmarks",
+  "source": "epoch-ai-data",
+  "fetched_at": "2026-12-11T04:16:21.573Z",
+  "items": [
+    {
+      "headline": "OTIS Mock AIME 2024/2025: inkling-2-mini_xhigh",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=otis_mock_aime_2024_2025&model=inkling-2-mini_xhigh",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-08T19:26:29.000Z",
+      "fetched_at": "2026-12-11T04:16:21.620Z",
+      "excerpt": "mean_score: 0.925 · Best score (across scorers): 0.925 · Organization: Thinking Machines · Release date: 2026-11-20",
+      "source_ids": {
+        "epoch_eval_id": "jJEXBRd5nY5xJ2VQnDHM2G",
+        "epoch_benchmark": "otis_mock_aime_2024_2025"
+      },
+      "adapter": "benchmarks"
+    }
+  ]
+}

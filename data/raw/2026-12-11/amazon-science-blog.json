@@ -1,0 +1,31 @@
+{
+  "adapter": "lab-blogs",
+  "source": "amazon-science-blog",
+  "fetched_at": "2026-12-11T04:16:21.573Z",
+  "items": [
+    {
+      "headline": "Formally verifying authorization decisions with Verus",
+      "canonical_url": "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus",
+      "publisher": "Amazon Science",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "fetched_at": "2026-12-11T04:16:21.609Z",
+      "excerpt": "Mathematically proving that the Amazon Web Services authorization service does what it’s supposed to not only prevents bugs but enables more aggressive optimization and greater design flexibility.",
+      "source_ids": {
+        "guid": "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Shoring up the AutomationBench benchmark",
+      "canonical_url": "https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark",
+      "publisher": "Amazon Science",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "fetched_at": "2026-12-11T04:16:21.609Z",
+      "excerpt": "New analysis shows that about 40% of AutomationBench’s 600 public tasks have verifier or instruction defects and need modification.",
+      "source_ids": {
+        "guid": "https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark"
+      },
+      "adapter": "lab-blogs"
+    }
+  ]
+}
