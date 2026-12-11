@@ -1,0 +1,91 @@
+{
+  "adapter": "hf-hub",
+  "source": "hf-hub-models",
+  "fetched_at": "2026-12-11T04:16:21.573Z",
+  "items": [
+    {
+      "headline": "google/magenta-realtime-3",
+      "canonical_url": "https://huggingface.co/google/magenta-realtime-3",
+      "publisher": "google",
+      "published_at": "2026-12-07T16:20:48.000Z",
+      "fetched_at": "2026-12-11T04:16:21.614Z",
+      "excerpt": "google/magenta-realtime-3 — audio-to-audio",
+      "source_ids": {
+        "hf_model_id": "google/magenta-realtime-3"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "microsoft/moge-2-vitb-normal",
+      "canonical_url": "https://huggingface.co/microsoft/moge-2-vitb-normal",
+      "publisher": "microsoft",
+      "published_at": "2026-12-11T03:57:35.000Z",
+      "fetched_at": "2026-12-11T04:16:21.614Z",
+      "excerpt": "microsoft/moge-2-vitb-normal — depth-estimation",
+      "source_ids": {
+        "hf_model_id": "microsoft/moge-2-vitb-normal"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "microsoft/moge-2-vits-normal",
+      "canonical_url": "https://huggingface.co/microsoft/moge-2-vits-normal",
+      "publisher": "microsoft",
+      "published_at": "2026-12-11T03:55:30.000Z",
+      "fetched_at": "2026-12-11T04:16:21.614Z",
+      "excerpt": "microsoft/moge-2-vits-normal — depth-estimation",
+      "source_ids": {
+        "hf_model_id": "microsoft/moge-2-vits-normal"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "microsoft/moge-2-vitl-normal",
+      "canonical_url": "https://huggingface.co/microsoft/moge-2-vitl-normal",
+      "publisher": "microsoft",
+      "published_at": "2026-12-11T03:53:27.000Z",
+      "fetched_at": "2026-12-11T04:16:21.614Z",
+      "excerpt": "microsoft/moge-2-vitl-normal — depth-estimation",
+      "source_ids": {
+        "hf_model_id": "microsoft/moge-2-vitl-normal"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "microsoft/moge-2-vitl",
+      "canonical_url": "https://huggingface.co/microsoft/moge-2-vitl",
+      "publisher": "microsoft",
+      "published_at": "2026-12-11T03:50:48.000Z",
+      "fetched_at": "2026-12-11T04:16:21.614Z",
+      "excerpt": "microsoft/moge-2-vitl",
+      "source_ids": {
+        "hf_model_id": "microsoft/moge-2-vitl"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "microsoft/moge-3-vitg",
+      "canonical_url": "https://huggingface.co/microsoft/moge-3-vitg",
+      "publisher": "microsoft",
+      "published_at": "2026-12-11T02:53:07.000Z",
+      "fetched_at": "2026-12-11T04:16:21.614Z",
+      "excerpt": "microsoft/moge-3-vitg — depth-estimation",
+      "source_ids": {
+        "hf_model_id": "microsoft/moge-3-vitg"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "microsoft/moge-3-vitl",
+      "canonical_url": "https://huggingface.co/microsoft/moge-3-vitl",
+      "publisher": "microsoft",
+      "published_at": "2026-12-11T02:47:08.000Z",
+      "fetched_at": "2026-12-11T04:16:21.614Z",
+      "excerpt": "microsoft/moge-3-vitl — depth-estimation",
+      "source_ids": {
+        "hf_model_id": "microsoft/moge-3-vitl"
+      },
+      "adapter": "hf-hub"
+    }
+  ]
+}

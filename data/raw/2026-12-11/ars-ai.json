@@ -1,0 +1,50 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "ars-ai",
+  "fetched_at": "2026-12-11T04:16:21.573Z",
+  "items": [
+    {
+      "headline": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "canonical_url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "publisher": "Ars Technica",
+      "published_at": "2026-12-10T17:25:57.000Z",
+      "fetched_at": "2026-12-11T04:16:23.204Z",
+      "excerpt": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+      "source_ids": {
+        "rss_guid": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+        "newsroom_feed": "ars-ai"
+      },
+      "categories": [
+        "AI",
+        "Google",
+        "Artificial Intelligence",
+        "gemini 4",
+        "gemini notebook",
+        "google"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "canonical_url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "publisher": "Ars Technica",
+      "published_at": "2026-12-08T17:14:00.000Z",
+      "fetched_at": "2026-12-11T04:16:23.204Z",
+      "excerpt": "The new model rolls out across Google's Gemini ecosystem today.",
+      "source_ids": {
+        "rss_guid": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+        "newsroom_feed": "ars-ai"
+      },
+      "categories": [
+        "AI",
+        "Google",
+        "AI image generation",
+        "Artificial Intelligence",
+        "generative ai",
+        "google",
+        "nano banana"
+      ],
+      "adapter": "newsroom-rss"
+    }
+  ]
+}
