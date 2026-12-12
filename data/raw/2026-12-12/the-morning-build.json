@@ -1,0 +1,98 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "the-morning-build",
+  "fetched_at": "2026-12-12T04:00:31.148Z",
+  "items": [
+    {
+      "headline": "The Morning Build for December 10, 2026: Google adds Minis and rival models to Gemini, Muse expands into Adobe and HubSpot",
+      "canonical_url": "https://themorningbuild.com/digest/2026-12-10/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "fetched_at": "2026-12-12T04:00:32.993Z",
+      "excerpt": "Google adds Minis and multi-vendor models to Gemini; Meta expands Muse integrations and Meta Research releases a Universal Brain Model pretrained on 113k hours.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-12-10/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "big-tech",
+        "dev-tools"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Morning Build for December 9, 2026: Agentic Token Takeoff, Google’s Nano Banana 3, Microsoft Presses for AI Laws",
+      "canonical_url": "https://themorningbuild.com/digest/2026-12-09/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-12-09T00:00:00.000Z",
+      "fetched_at": "2026-12-12T04:00:32.993Z",
+      "excerpt": "OpenRouter: agents now account for most tokens; Google ships Nano Banana 3 image editor; Microsoft calls for AI laws; Cloudflare releases cf 1.0 CLI.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-12-09/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "dev-tools",
+        "policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Morning Build for December 8, 2026: Cohere's Transcribe 2, Inco AI Raises $45M, Tidal Purges 29M AI Tracks",
+      "canonical_url": "https://themorningbuild.com/digest/2026-12-08/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "fetched_at": "2026-12-12T04:00:32.993Z",
+      "excerpt": "Cohere releases Transcribe 2 and 2 Nano under Apache 2.0; Inco AI raises $45M for agent-driven inference; Tidal will delete 29M AI tracks; Google/Kaggle course Jan 25–29, 2027.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-12-08/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "big-tech",
+        "dev-tools",
+        "startups"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Morning Build for December 7, 2026: Shared model knowledge, crypto caveats, YouTube music rules, G42 expansion, and OpenAI's stopping-point pitch",
+      "canonical_url": "https://themorningbuild.com/digest/2026-12-07/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-12-07T00:00:00.000Z",
+      "fetched_at": "2026-12-12T04:00:32.993Z",
+      "excerpt": "Stanford shows cross-model activation transfer; OpenAI and Anthropic limit crypto disclosures; YouTube excludes fully AI tracks from subscription payouts; G42 warns rules lag; OpenAI proposes a perplexity stop.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-12-07/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "big-tech",
+        "policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Morning Build for December 6, 2026: MAI Transcribe 2.5, Mistral Vibe, OpenAI math claim, and crypto upgrades",
+      "canonical_url": "https://themorningbuild.com/digest/2026-12-06/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-12-06T00:00:00.000Z",
+      "fetched_at": "2026-12-12T04:00:32.993Z",
+      "excerpt": "MAI Transcribe 2.5 claims under 6s/hour latency; Mistral launches Vibe; OpenAI posts Dec. 4 topology manuscripts; OpenAI and Anthropic move to NIST PQ in H1 2027.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-12-06/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "dev-tools",
+        "policy"
+      ],
+      "adapter": "newsroom-rss"
+    }
+  ]
+}

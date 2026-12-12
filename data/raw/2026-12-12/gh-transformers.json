@@ -1,0 +1,33 @@
+{
+  "adapter": "github-releases",
+  "source": "gh-transformers",
+  "fetched_at": "2026-12-12T04:00:31.148Z",
+  "items": [
+    {
+      "headline": "Patch release v5.27.1",
+      "canonical_url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
+      "publisher": "GitHub: huggingface/transformers",
+      "published_at": "2026-12-11T15:38:15Z",
+      "fetched_at": "2026-12-12T04:00:31.194Z",
+      "excerpt": "# Patch release v5.27.1 This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below: - Keep the Inkling 2 Loop message gates' down_proj out of quantization (#51740) by @qgallouedec - Move Inkling 2's relative bias and dynamic conv into named functions (#51374) by",
+      "source_ids": {
+        "github_repo": "huggingface/transformers",
+        "github_release_tag": "v5.27.1"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "Release v5.27.0",
+      "canonical_url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+      "publisher": "GitHub: huggingface/transformers",
+      "published_at": "2026-12-07T17:05:26Z",
+      "fetched_at": "2026-12-12T04:00:31.194Z",
+      "excerpt": "# Release v5.27.0 ## New Model additions ### Cohere ASR v2 <img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/4002be53-6291-49cf-b76a-702ee4769ee4\" /> Cohere ASR v2 is a Conformer encoder-decoder speech recognition model from Cohere and the successor to",
+      "source_ids": {
+        "github_repo": "huggingface/transformers",
+        "github_release_tag": "v5.27.0"
+      },
+      "adapter": "github-releases"
+    }
+  ]
+}

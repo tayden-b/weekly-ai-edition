@@ -1,0 +1,85 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "ai-atlas",
+  "fetched_at": "2026-12-12T04:00:31.148Z",
+  "items": [
+    {
+      "headline": "OpenAI released GPT-6.3 Astra with native audio and video at GPT-6.2 prices",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-11",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-11T21:00:00.000Z",
+      "fetched_at": "2026-12-12T04:00:33.354Z",
+      "excerpt": "OpenAI released GPT-6.3 Astra on 11 December, a flagship model that understands audio and video natively, at the same API rates as GPT-6.2 Astra.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-11",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Meta released a brain-signal model trained on 113,000 hours of EEG, MEG and fMRI",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-10",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-10T21:00:00.000Z",
+      "fetched_at": "2026-12-12T04:00:33.354Z",
+      "excerpt": "Meta FAIR released Universal Brain Model on 10 December, a single encoder for EEG, MEG, iEEG, fMRI and fNIRS recordings, pretrained on 113,000 hours of brain data.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-10",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Meta cut Muse Ember 1.1 token prices 30% and dropped its long-prompt surcharge",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-09",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-09T21:00:00.000Z",
+      "fetched_at": "2026-12-12T04:00:33.354Z",
+      "excerpt": "Meta released Muse Ember 1.1 on 8 December, a small multimodal model priced at $0.07 per million input tokens and $0.35 per million output tokens after a free period that ends 15 December.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-09",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google released Nano Banana 3, which edits single objects and splits images into layers",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-08",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-08T21:00:00.000Z",
+      "fetched_at": "2026-12-12T04:00:33.354Z",
+      "excerpt": "Google released Nano Banana 3 on 8 December, an image model that isolates single objects for editing, priced from $0.034 per image at 1K resolution.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-08",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "MiniMax open-sourced MFlashKV, an SSD cache engine it says matches HBM latency",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-07",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-07T21:00:00.000Z",
+      "fetched_at": "2026-12-12T04:00:33.354Z",
+      "excerpt": "MiniMax open-sourced MFlashKV on 7 December, an engine that stores a model's KV cache on SSDs, and reports it matched all-HBM latency at 768 concurrent sessions.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-07",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google launched Gemini 4 Live, a voice model that replies in 0.39 seconds",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-06",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-06T21:00:00.000Z",
+      "fetched_at": "2026-12-12T04:00:33.354Z",
+      "excerpt": "Google launched Gemini 4 Live on 2 December, a voice model it says gives a first reply in 0.39 seconds, more than three times faster than Gemini 3.8 Live.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-06",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    }
+  ]
+}
