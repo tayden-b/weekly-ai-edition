@@ -1,0 +1,807 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "silicon-report",
+  "fetched_at": "2026-12-13T02:38:50.638Z",
+  "items": [
+    {
+      "headline": "Character.ai sale needs strict conditions, ombudsman says",
+      "canonical_url": "https://www.siliconreport.com/character-ai-sale-needs-strict-conditions-ombudsman-says",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-12T19:41:45.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "A privacy ombudsman recommended deleting logs from chatbot characters that impersonated licensed professionals.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/character-ai-sale-needs-strict-conditions-ombudsman-says",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Microsoft confirms Task Manager CPU speed bug after KB5132057",
+      "canonical_url": "https://www.siliconreport.com/microsoft-confirms-task-manager-cpu-speed-bug-after-kb5132057",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-12T16:38:46.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Redmond says readings might sit at base frequency or a fixed low value, while processor performance is unaffected.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/microsoft-confirms-task-manager-cpu-speed-bug-after-kb5132057",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Hardware"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Ryanair says Apexx breach exposed data of about 500,000 passengers",
+      "canonical_url": "https://www.siliconreport.com/ryanair-says-apexx-breach-exposed-data-of-about-500-000-passengers",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-12T16:10:18.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Jet2 says 75,000 customers had limited personal data impacted, 23 with payment details accessed.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/ryanair-says-apexx-breach-exposed-data-of-about-500-000-passengers",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google confirms Android Auto redesign is rolling out in beta",
+      "canonical_url": "https://www.siliconreport.com/google-confirms-android-auto-redesign-is-rolling-out-in-beta",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-12T11:08:47.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Android Auto v18.3 beta and Maps v26.41 are required; touchscreen cars only and widgets not yet live.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/google-confirms-android-auto-redesign-is-rolling-out-in-beta",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Hardware"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Chainalysis buys Gen Labs in $100M stock deal, CTech reports",
+      "canonical_url": "https://www.siliconreport.com/chainalysis-buys-gen-labs-in-100m-stock-deal-ctech-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-12T10:11:45.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "CTech reported the acquisition, citing estimates of about $100 million after Gen Labs raised $34 million from a16z.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/chainalysis-buys-gen-labs-in-100m-stock-deal-ctech-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "DeepMind adds 150 million kinase predictions to AlphaFold",
+      "canonical_url": "https://www.siliconreport.com/deepmind-adds-150-million-kinase-predictions-to-alphafold",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-12T08:12:00.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Built on AlphaFold 3, AlphaFold Kinome maps molecular switches across six species for non-commercial research.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/deepmind-adds-150-million-kinase-predictions-to-alphafold",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "ERCOT says 286 Texas data center projects don't yet have customers",
+      "canonical_url": "https://www.siliconreport.com/ercot-says-286-texas-data-center-projects-dont-yet-have-customers",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-12T08:09:57.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "The uncommitted facilities account for 61% of requested grid demand, the audit found.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/ercot-says-286-texas-data-center-projects-dont-yet-have-customers",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Datacenters"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI adds ChatGPT warnings to interrupt potentially harmful chats",
+      "canonical_url": "https://www.siliconreport.com/openai-adds-chatgpt-warnings-to-interrupt-potentially-harmful-chats",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-12T07:07:25.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Developed with Moonshot, the tools introduce 24-hour account pauses and warnings for persistent violence risks.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/openai-adds-chatgpt-warnings-to-interrupt-potentially-harmful-chats",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI aims for first-half 2027 IPO, Business Insider reports",
+      "canonical_url": "https://www.siliconreport.com/openai-aims-for-first-half-2027-ipo-business-insider-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-12T06:11:12.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Business Insider reports, citing people familiar with the matter, that OpenAI plans to use Anthropic as a comparable.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/openai-aims-for-first-half-2027-ipo-business-insider-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Apple AirPods team explains development of Custom EQ",
+      "canonical_url": "https://www.siliconreport.com/apple-airpods-team-explains-development-of-custom-eq",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-12T05:39:14.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Engineers say user studies favored simple three-band tuning over complex presets to protect artistic intent.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/apple-airpods-team-explains-development-of-custom-eq",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Hardware"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google's SynthID Detector now checks C2PA credentials too",
+      "canonical_url": "https://www.siliconreport.com/googles-synthid-detector-now-checks-c2pa-credentials-too",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-12T03:11:49.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Google Cloud is making its Verify AI API for images generally available, adding pixel and metadata checks.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/googles-synthid-detector-now-checks-c2pa-credentials-too",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Cryptographers urge OpenAI and Anthropic to ease model limits",
+      "canonical_url": "https://www.siliconreport.com/cryptographers-urge-openai-and-anthropic-to-ease-model-limits",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-12T02:40:47.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "More than 100 signatories, including Turing Award winner Martin Hellman, back the Friday letter.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/cryptographers-urge-openai-and-anthropic-to-ease-model-limits",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI convenes roundtables with regional human rights defenders",
+      "canonical_url": "https://www.siliconreport.com/openai-convenes-roundtables-with-regional-human-rights-defenders",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-12T02:39:40.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "The lab is offering Daybreak cybersecurity access and building a dedicated reporting path for advocates.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/openai-convenes-roundtables-with-regional-human-rights-defenders",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Matic teases Droid, an arm-equipped robot with spring 2027 reveal",
+      "canonical_url": "https://www.siliconreport.com/matic-teases-droid-an-arm-equipped-robot-with-spring-2027-reveal",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-12T02:10:21.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Matic says the codenamed machine will not replace its robot vacuum, with a full reveal planned for spring 2027.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/matic-teases-droid-an-arm-equipped-robot-with-spring-2027-reveal",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Hardware"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Anthropic updates risk report as internal models shift safety outlook",
+      "canonical_url": "https://www.siliconreport.com/anthropic-updates-risk-report-as-internal-models-shift-safety-outlook",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-12T02:09:03.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Catastrophic risk from automated research is now rated uncertain after Model 7 built production improvements.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/anthropic-updates-risk-report-as-internal-models-shift-safety-outlook",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Huang clout slowed alleged Nvidia smuggling probes, CBS reports",
+      "canonical_url": "https://www.siliconreport.com/huang-clout-slowed-alleged-nvidia-smuggling-probes-cbs-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-12T01:41:32.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Insiders told CBS News that the CEO's White House access stalled inquiries into alleged Chinese chip trafficking.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/huang-clout-slowed-alleged-nvidia-smuggling-probes-cbs-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI and Mazda explore how AI could work in automotive design",
+      "canonical_url": "https://www.siliconreport.com/openai-and-mazda-explore-how-ai-could-work-in-automotive-design",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-12T01:09:04.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "In an announcement, OpenAI said tests cut estimated drag by 9.3% and absorbed nearly twice the crash energy of a blank.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/openai-and-mazda-explore-how-ai-could-work-in-automotive-design",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Huawei's Watch Air reaches 6.9mm with a folded motherboard",
+      "canonical_url": "https://www.siliconreport.com/huaweis-watch-air-reaches-6-9mm-with-a-folded-motherboard",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-12T01:08:19.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Huawei claims up to five days of battery life with 30 minutes of daily screen time, 9to5mac reports.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/huaweis-watch-air-reaches-6-9mm-with-a-folded-motherboard",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Hardware"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Benchmark suggests GPT-6.2 Astra can reconstruct molecular structures",
+      "canonical_url": "https://www.siliconreport.com/benchmark-suggests-gpt-6-2-astra-can-reconstruct-molecular-structures",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-12T00:46:41.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "OpenAI and Ligo Biosciences built CryoAnalysisBench with 100 tasks to evaluate agents on experimental cryo-EM data.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/benchmark-suggests-gpt-6-2-astra-can-reconstruct-molecular-structures",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google launches Gemini Transcribe Live 1 and Gemini Transcribe 1",
+      "canonical_url": "https://www.siliconreport.com/google-launches-gemini-transcribe-live-1-and-gemini-transcribe-1",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-12T00:38:56.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "The speech-to-text models support 88-language streaming and batch audio up to eight hours long.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/google-launches-gemini-transcribe-live-1-and-gemini-transcribe-1",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "CISA deployed untested cyber tools to nearly 100 federal agencies",
+      "canonical_url": "https://www.siliconreport.com/cisa-deployed-untested-cyber-tools-to-nearly-100-federal-agencies",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-11T23:43:18.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "A DHS watchdog warned the failure potentially left systems vulnerable at 96 participating federal agencies.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/cisa-deployed-untested-cyber-tools-to-nearly-100-federal-agencies",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google expands enterprise Gemini agent globally across Workspace",
+      "canonical_url": "https://www.siliconreport.com/google-expands-enterprise-gemini-agent-globally-across-workspace",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-11T22:08:03.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Sundar Pichai said the rollout adds coworker minis and support for models from Anthropic and OpenAI.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/google-expands-enterprise-gemini-agent-globally-across-workspace",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI sets up Shanghai supply chain entity, Reuters reports",
+      "canonical_url": "https://www.siliconreport.com/openai-sets-up-shanghai-supply-chain-entity-reuters-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-11T21:12:17.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "The firm has planned capital of 500,000 yuan, or about 99 million won, Reuters reported, citing sources.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/openai-sets-up-shanghai-supply-chain-entity-reuters-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Hardware"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google DeepMind introduces models that could ease grid congestion",
+      "canonical_url": "https://www.siliconreport.com/google-deepmind-introduces-models-that-could-ease-grid-congestion",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-11T20:50:34.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "In simulations, the tools find power routing options in milliseconds without costly generation changes.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/google-deepmind-introduces-models-that-could-ease-grid-congestion",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Study authors see AI surpassing top human experts by late 2028",
+      "canonical_url": "https://www.siliconreport.com/study-authors-see-ai-surpassing-top-human-experts-by-late-2028",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-11T20:45:27.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Most of 219 modeled scenarios show capabilities exceeding 300 index points, doubling the pace of the past two years.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/study-authors-see-ai-surpassing-top-human-experts-by-late-2028",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Tom Brown pledges Anthropic stock to nearly 20M children",
+      "canonical_url": "https://www.siliconreport.com/tom-brown-pledges-anthropic-stock-to-nearly-20m-children",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-11T20:44:42.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "The chief compute officer said every child born from 2022 through 2026 gets one share via Trump Accounts.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/tom-brown-pledges-anthropic-stock-to-nearly-20m-children",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "GitHub notifies enterprise customers of May breach data exposure",
+      "canonical_url": "https://www.siliconreport.com/github-notifies-enterprise-customers-of-may-breach-data-exposure",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-11T20:39:52.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Hackers copied roughly 4,300 internal repositories containing account management records, an investigation found.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/github-notifies-enterprise-customers-of-may-breach-data-exposure",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI launches GPT-6.3 Astra across ChatGPT, Codex and API",
+      "canonical_url": "https://www.siliconreport.com/openai-launches-gpt-6-3-astra-across-chatgpt-codex-and-api",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-11T20:36:35.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "The update adds native media perception and 24-hour autonomous mode while keeping API rates at $8 and $40.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/openai-launches-gpt-6-3-astra-across-chatgpt-codex-and-api",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google puts TensorFlow into maintenance mode with version 2.22",
+      "canonical_url": "https://www.siliconreport.com/google-puts-tensorflow-into-maintenance-mode-with-version-2-22",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-11T20:09:19.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "The company halted new features to focus on bug fixes, pointing generative AI developers to Keras, JAX or PyTorch.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/google-puts-tensorflow-into-maintenance-mode-with-version-2-22",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Karman raises $320M at $1.6B valuation for waterless data center cooling",
+      "canonical_url": "https://www.siliconreport.com/karman-raises-320m-at-1-6b-valuation-for-data-center-cooling",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-11T19:46:24.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Karman says demand tops 3 GW, roughly the combined peak IT power of the three largest sites we track. It plans to make its first commercial units in summer 2027.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/karman-raises-320m-at-1-6b-valuation-for-data-center-cooling",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Amazon field-tests four-legged delivery robots in Austin",
+      "canonical_url": "https://www.siliconreport.com/amazon-field-tests-four-legged-delivery-robots-in-austin",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-09T00:47:35.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "The wheeled quadrupeds carry packages to doorsteps alongside drivers, resuming home robot tests four years after Scout.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/amazon-field-tests-four-legged-delivery-robots-in-austin",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Hardware"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Canva launches Cora AI assistant, claims 90% cut in AI costs",
+      "canonical_url": "https://www.siliconreport.com/canva-launches-cora-ai-assistant-claims-90-cut-in-ai-costs",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-09T00:40:30.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Canva rolls a single-agent assistant out to free and paid users after pausing a costlier version in April.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/canva-launches-cora-ai-assistant-claims-90-cut-in-ai-costs",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI says internal model weighed how training shapes successors",
+      "canonical_url": "https://www.siliconreport.com/openai-says-internal-model-weighed-how-training-shapes-successors",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-09T00:20:44.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "The lab found the pattern in about 40 of roughly 500,000 sampled rollouts, or 0.008 percent.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/openai-says-internal-model-weighed-how-training-shapes-successors",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Meta releases Muse Ember 1.1 with 30% token price cut",
+      "canonical_url": "https://www.siliconreport.com/meta-releases-muse-ember-1-1-with-30-token-price-cut",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-09T00:17:59.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Free through Dec. 15, then $0.07 per million input tokens and $0.35 per million output, 30% below Ember 1.0.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/meta-releases-muse-ember-1-1-with-30-token-price-cut",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Nvidia lawyer didn't know what Huang was thinking on China trips",
+      "canonical_url": "https://www.siliconreport.com/nvidia-lawyer-didn-t-know-what-huang-was-thinking-on-china-trips",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-08T02:37:09.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Testimony transcript shows Tim Teter said other employees typically bring loaner devices instead.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/nvidia-lawyer-didn-t-know-what-huang-was-thinking-on-china-trips",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "JPMorgan in talks to link cards to AI agents, The Information says",
+      "canonical_url": "https://www.siliconreport.com/jpmorgan-in-talks-to-link-cards-to-ai-agents-the-information-says",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-08T01:39:00.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "The Information cited an unnamed source on potential deals to let Chase authorize agent payments directly.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/jpmorgan-in-talks-to-link-cards-to-ai-agents-the-information-says",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Cohere launches Transcribe 2 with lower error rate, adds 450M Nano",
+      "canonical_url": "https://www.siliconreport.com/cohere-launches-transcribe-2-with-lower-error-rate-adds-450m-nano",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-08T01:35:53.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Both open-weight models ship under Apache 2.0; Cohere says the 2B model tops Hugging Face's open ASR leaderboard.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/cohere-launches-transcribe-2-with-lower-error-rate-adds-450m-nano",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Meta brings Muse AI agent to EU and adds Apple CarPlay app",
+      "canonical_url": "https://www.siliconreport.com/meta-brings-muse-ai-agent-to-eu-and-adds-apple-carplay-app",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-08T01:16:37.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Muse is free for most tasks and open to EU users 18 and over on iOS, Android and muse.ai, with glasses support planned.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/meta-brings-muse-ai-agent-to-eu-and-adds-apple-carplay-app",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "AI & Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "New York Times to buy Letterboxd for $330 million in cash",
+      "canonical_url": "https://www.siliconreport.com/new-york-times-to-buy-letterboxd-for-330-million-in-cash",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-08T01:14:13.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "The Times gets a 35-million-member film app, and seller Tiny expects about $190 million at closing for its 60% stake.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/new-york-times-to-buy-letterboxd-for-330-million-in-cash",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "QIZ Security raises $19M Series A led by Team8",
+      "canonical_url": "https://www.siliconreport.com/qiz-security-raises-19m-series-a-led-by-team8",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-08T01:14:10.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "The Israeli startup's total funding reaches $36 million, after a $17 million seed round in July.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/qiz-security-raises-19m-series-a-led-by-team8",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Nvidia shows open models at NeurIPS, led by Nemotron-Labs-Sigma",
+      "canonical_url": "https://www.siliconreport.com/nvidia-shows-open-models-at-neurips-led-by-nemotron-labs-sigma",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-08T01:10:42.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Company says its 8-billion-parameter Sigma writes more than 16 tokens per pass on math and coding.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/nvidia-shows-open-models-at-neurips-led-by-nemotron-labs-sigma",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "DatologyAI raises $100M Series B at $1B valuation",
+      "canonical_url": "https://www.siliconreport.com/datologyai-raises-100m-series-b-at-1b-valuation",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-08T00:40:28.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Bain Capital Ventures and NEA co-led the round, taking the data-curation startup's total raised past $157 million.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/datologyai-raises-100m-series-b-at-1b-valuation",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Amodei says US should pause AI only if China joins a verifiable halt",
+      "canonical_url": "https://www.siliconreport.com/amodei-says-us-should-pause-ai-only-if-china-joins-a-verifiable-halt",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-08T00:38:55.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Anthropic's chief executive called the odds very low, favoring paced regulation at home and chip curbs on China.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/amodei-says-us-should-pause-ai-only-if-china-joins-a-verifiable-halt",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google adds Tap to Share photo transfer in December system updates",
+      "canonical_url": "https://www.siliconreport.com/google-adds-tap-to-share-photo-transfer-in-december-system-updates",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-08T00:20:05.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Play Store v54.4 also shows visual previews so users can compare app AI features before installing.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/google-adds-tap-to-share-photo-transfer-in-december-system-updates",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Hardware"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Wing and DoorDash plan drone delivery in 50 communities for 2027",
+      "canonical_url": "https://www.siliconreport.com/wing-and-doordash-plan-drone-delivery-in-50-communities-for-2027",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-08T00:15:11.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Seven metro areas are new, joining Dallas-Fort Worth, Atlanta and Charlotte, where the two already fly.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/wing-and-doordash-plan-drone-delivery-in-50-communities-for-2027",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Hardware"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Jane Street buys $3B in CoreWeave stock and warrants",
+      "canonical_url": "https://www.siliconreport.com/jane-street-buys-3b-in-coreweave-stock-and-warrants",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-08T00:12:19.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "CoreWeave says a $4.3 billion loan, $650 million in share sales and a customer prepayment of over $1.5 billion fund its existing backlog through 2027.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/jane-street-buys-3b-in-coreweave-stock-and-warrants",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google and Microsoft plan P-256 trust policy shifts by March 2027",
+      "canonical_url": "https://www.siliconreport.com/google-and-microsoft-plan-p-256-trust-policy-shifts-by-march-2027",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-08T00:11:40.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Chrome and Edge will warn on sites using affected ECDSA P-256 CA keys; Windows drops root trust in February 2027.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/google-and-microsoft-plan-p-256-trust-policy-shifts-by-march-2027",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Policy"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Outset is raising $80 million at an $800 million valuation",
+      "canonical_url": "https://www.siliconreport.com/outset-is-raising-80-million-at-an-800-million-valuation",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-07T05:13:27.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Scale Venture Partners is leading the Series C, Aaron Cannon said, with backing from Figma, Dropbox and HubSpot.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/outset-is-raising-80-million-at-an-800-million-valuation",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Capital"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Anything shuts AI app builder; hosting ends January 4, 2027",
+      "canonical_url": "https://www.siliconreport.com/anything-shuts-ai-app-builder-hosting-ends-january-4-2027",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-07T05:08:55.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "Users have until March 4 to export code, databases and assets before the startup deletes them.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/anything-shuts-ai-app-builder-hosting-ends-january-4-2027",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Startups"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Chinese AI developers target Gemini 4, The Information reports",
+      "canonical_url": "https://www.siliconreport.com/chinese-ai-developers-target-gemini-4-the-information-reports",
+      "publisher": "SiliconReport",
+      "published_at": "2026-12-07T04:06:49.000Z",
+      "fetched_at": "2026-12-13T02:38:52.497Z",
+      "excerpt": "The Information, citing people familiar with the matter, reports developers turned to Google after rival crackdowns.",
+      "source_ids": {
+        "rss_guid": "https://www.siliconreport.com/chinese-ai-developers-target-gemini-4-the-information-reports",
+        "newsroom_feed": "silicon-report"
+      },
+      "categories": [
+        "Foundation Labs"
+      ],
+      "adapter": "newsroom-rss"
+    }
+  ]
+}
