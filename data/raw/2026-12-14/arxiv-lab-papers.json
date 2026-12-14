@@ -1,0 +1,79 @@
+{
+  "adapter": "arxiv",
+  "source": "arxiv-lab-papers",
+  "fetched_at": "2026-12-14T02:23:32.993Z",
+  "items": [
+    {
+      "headline": "Consensus-Gated Lateral Prompting for Mathematical Discovery",
+      "canonical_url": "https://arxiv.org/abs/2612.17067",
+      "publisher": "arXiv",
+      "published_at": "2026-12-10T16:43:56.000Z",
+      "fetched_at": "2026-12-14T02:23:33.035Z",
+      "excerpt": "Frontier LLMs can execute deep mathematical reasoning, yet routinely become trapped in familiar \"idea basins.\" We present Consensus-Gated Lateral Prompting (CG-Lateral), a reproducible black-box multi-agent protocol separating two complementary layers: (i) verification-disciplined orchestration",
+      "source_ids": {
+        "arxiv_id": "2612.17067"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+      "canonical_url": "https://arxiv.org/abs/2612.16953",
+      "publisher": "arXiv",
+      "published_at": "2026-12-10T15:40:47.000Z",
+      "fetched_at": "2026-12-14T02:23:33.035Z",
+      "excerpt": "Reliability is a core but currently unsatisfied requirement of the Agentic Web, the emerging ecosystem of LLM-powered agents coordinating via standardized APIs such as MCP and A2A. Prevailing agent communication protocols adopt stateless, request-response interaction models that cannot prevent",
+      "source_ids": {
+        "arxiv_id": "2612.16953"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "PhAIL: Real-Robot Policy Benchmarking from First Principles",
+      "canonical_url": "https://arxiv.org/abs/2612.16633",
+      "publisher": "arXiv",
+      "published_at": "2026-12-10T12:16:22.000Z",
+      "fetched_at": "2026-12-14T02:23:33.035Z",
+      "excerpt": "Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical trilemma: fixed task suites require re-running every prior model when tasks are added, pairwise arenas discard tied runs and output shifting Elo scores instead of task",
+      "source_ids": {
+        "arxiv_id": "2612.16633"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Shared roots, national divides: Mapping the commercial data supply network for large language models",
+      "canonical_url": "https://arxiv.org/abs/2612.15301",
+      "publisher": "arXiv",
+      "published_at": "2026-12-09T16:58:57.000Z",
+      "fetched_at": "2026-12-14T02:23:33.035Z",
+      "excerpt": "The structure of data supply chains for large language model (LLM) developers has not been analysed, limiting our understanding of critical dependencies in LLM supply chains. We reconstructed the commercial supply network from multiple public sources to assess risks from shared dependence and trace",
+      "source_ids": {
+        "arxiv_id": "2612.15301"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
+      "canonical_url": "https://arxiv.org/abs/2612.13614",
+      "publisher": "arXiv",
+      "published_at": "2026-12-08T18:04:59.000Z",
+      "fetched_at": "2026-12-14T02:23:33.035Z",
+      "excerpt": "We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages. On REDACT, a third-party benchmark, in its 13 European languages, Heimdal leaves 7.9% of personal-data characters visible,",
+      "source_ids": {
+        "arxiv_id": "2612.13614"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+      "canonical_url": "https://arxiv.org/abs/2612.12517",
+      "publisher": "arXiv",
+      "published_at": "2026-12-08T05:43:01.000Z",
+      "fetched_at": "2026-12-14T02:23:33.035Z",
+      "excerpt": "A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead air, while an executive producer (EP) in the earpiece works out the facts, figures and",
+      "source_ids": {
+        "arxiv_id": "2612.12517"
+      },
+      "adapter": "arxiv"
+    }
+  ]
+}
