@@ -1,0 +1,43 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "the-morning-build",
+  "fetched_at": "2026-12-15T08:25:14.699Z",
+  "items": [
+    {
+      "headline": "The Morning Build for December 10, 2026: Google adds Minis and rival models to Gemini, Muse expands into Adobe and HubSpot",
+      "canonical_url": "https://themorningbuild.com/digest/2026-12-10/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "fetched_at": "2026-12-15T08:25:16.251Z",
+      "excerpt": "Google adds Minis and multi-vendor models to Gemini; Meta expands Muse integrations and Meta Research releases a Universal Brain Model pretrained on 113k hours.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-12-10/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "big-tech",
+        "dev-tools"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Morning Build for December 9, 2026: Agentic Token Takeoff, Google’s Nano Banana 3, Microsoft Presses for AI Laws",
+      "canonical_url": "https://themorningbuild.com/digest/2026-12-09/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-12-09T00:00:00.000Z",
+      "fetched_at": "2026-12-15T08:25:16.251Z",
+      "excerpt": "OpenRouter: agents now account for most tokens; Google ships Nano Banana 3 image editor; Microsoft calls for AI laws; Cloudflare releases cf 1.0 CLI.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-12-09/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "dev-tools",
+        "policy"
+      ],
+      "adapter": "newsroom-rss"
+    }
+  ]
+}

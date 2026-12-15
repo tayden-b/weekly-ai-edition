@@ -1,0 +1,514 @@
+{
+  "adapter": "github-releases",
+  "source": "gh-llama-cpp",
+  "fetched_at": "2026-12-15T08:25:14.699Z",
+  "items": [
+    {
+      "headline": "b13304",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13304",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-15T00:46:15Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> vulkan: add n-first quantized matmul for faster AMD GCN prompt processing (#34197) * vulkan: add n-first matmul mode for AMD GCN * fix larger ubatch, tune quants * remove unnecessary check </details> **Website:** - <https://llama.app> **Attestations:** -",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13304"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13302",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13302",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-15T00:30:01Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> cuda : compute the hc_pre weights inside the hc_pre kernel (#34207) When the MUL -> ADD -> SIGMOID -> SCALE weights chain feeds only DSV4_HC_PRE, the hc_pre kernel now computes the weights itself, so the dsv4_hc_weights launch for that chain goes away. F32 only, like the weights",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13302"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13299",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13299",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-15T00:15:20Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> ggml-hrx : add elementwise ops, CONCAT and PAD (#34243) * ggml-hrx : add elementwise ops, CONCAT and PAD Add F32 ADD, SUB, MUL, DIV, SCALE, UNARY, SWIGLU, CONCAT and PAD kernels to the HRX backend, tests for the PAD perf shapes and the HRX column of the ops table. * ggml-hrx : share",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13299"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13298",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13298",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-14T23:58:06Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> models: qwen35/qwen35moe: move inp_out_ids crop before wo in last layer (#34046) Advance the ggml_get_rows(..., inp_out_ids) crop of the last layer to run right after build_attn, before sigmoid(gate), mul and the output projection wo, in qwen35.cpp and qwen35moe.cpp. sigmoid, mul and",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13298"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13269",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13269",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-14T18:29:05Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> CUDA: use the SIMT implicit GEMM conv2d on NVIDIA without MMA (#34625) The implicit GEMM path of CONV_2D ran only on devices with MMA, on MUSA and on AMD without WMMA. NVIDIA GPUs older than Turing (Maxwell, Pascal, Volta) fell back to the direct kernel, 5 to 30x slower on real",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13269"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13267",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13267",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-14T15:03:36Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> CUDA: use q4_0 and q8_0 K/V in the tile kernel (#31234) * CUDA: use q4_0 and q8_0 K/V in the tile kernel Generate tile instances for q4_0 and q8_0 K/V combinations. Dequantize each K/V block in flash_attn_load_tile_dequant into shared memory, and leave the tile math unchanged. Select",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13267"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13265",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13265",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-14T13:08:37Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> vulkan: compile shaders on demand with shaderc (#33639) * vulkan: compile shaders on demand with Shaderc Embed GLSL sources and compile each shader variant on first use. Cache the SPIR-V across pipelines and devices. Build a pinned Shaderc from source and allow static ggml consumers",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13265"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13264",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13264",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-14T12:48:10Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> hexagon: HVX optimizations in FA and MM (#34650) * hexagon : use native INT8 vrmpy for Q8_0 K in HVX flash attention Assisted-by: Gemini * hexagon : add packed 1D weight DMA and valign kernels for HVX tiled matmul Assisted-by: Gemini * hexagon : add GQA multi-head 2h QK and 4h dealt",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13264"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13263",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13263",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-14T11:55:10Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> vulkan: disable integer dot product on Turnip Adreno 6xx (#33922) * vulkan: disable integer dot product on Turnip Adreno 6xx The mixed-signedness integer dot product gives wrong results on Turnip with Adreno 6xx, which breaks every q8_1 matmul path (MMQ / MMQ_SUDOT). Assisted-by:",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13263"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13171",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13171",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-11T06:49:18Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> vulkan : support LIGHTNING_INDEXER on devices without fp16 (#33937) * vulkan : support LIGHTNING_INDEXER on devices without fp16 Assisted-by: Claude Opus 5.5 * vulkan : compute the exact lightning indexer shared memory size Assisted-by: Claude Opus 5.5 * vulkan : use FLOAT16 and",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13171"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13170",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13170",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-11T05:58:04Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> rpc : do not run custom ops on the server (#34302) The op params of a custom op are client pointers: a function and its userdata, or the id string of an internal op. The server called the backend supports_op on them, and the CPU backend read the id string of ggml_internal_top_k_rows",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13170"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13159",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13159",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-11T05:25:54Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> ggml-cpu : add RVV dot products for F16 and F8_E4M3 (#33440) Assisted-by: Antigravity </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/79664963> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13159"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13146",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13146",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-10T16:20:36Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> moe-cache : look up and fill the cache within the graph (#33963) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/79355293> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13146"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13145",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13145",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-10T12:54:18Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> deepseek41: prompt processing optimization (#33578) * deepseek41: prompt processing optimization * deepseek41 : fix multi-ubatch SWA masking and rollback margin Assisted-by: Antigravity * deepseek41: added support for the DSpark model * deepseek41: bug fix for the stale KV for DSpark",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13145"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13144",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13144",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-10T12:31:25Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> ggml : BF16 for the DSV4 hc_pre and hc_post ops (CPU, CUDA) and CUDA REPEAT (#34062) * ggml : BF16 for the DSV4 hc_pre and hc_post ops (CPU, CUDA) and CUDA REPEAT * CUDA : drop the _f32 suffix of the templated dsv4 hc_pre and hc_post kernels </details> **Website:** -",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13144"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13141",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13141",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-10T10:40:32Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> ggml : use a separate host weight copy for each split (#33256) * ggml : use a separate host weight copy for each split * ggml : address review findings for per-split host weight copies Assisted-by: Gemini 4 Neon * ggml : add co-author trailer Co-authored-by: erdincyasar",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13141"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13132",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13132",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T22:07:55Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> ggml-hrx : transpile kernels to .loomb at build time (#33754) * ggml-hrx : transpile kernels to .loomb at build time * ggml-hrx : transpile the target records to .loomb * ggml-hrx : escape the byte regex replacements and check for a missing kernel * ggml-hrx: index one bytecode file",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13132"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13129",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13129",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T21:51:03Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> CUDA: fuse the Inkling 2 relative-position bias (#33726) * CUDA: fuse the Inkling 2 relative-position bias * CUDA: check dst in the rel-bias fusion, cap grid.y at the SM count * inkling2 : build the rel bias before the KV stores --------- Co-authored-by: praneshgo",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13129"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13122",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13122",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T21:30:32Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> vulkan : fuse qwen4exp's SIGMOID -> SCALE -> hc_post chain again (#33710) Since #31028 qwen4exp builds the hc_post weights as 2*sigmoid(inject), with the 1/hc scale moved into the inject matmul. The existing HC_POST_GATE pattern expects SCALE -> UNARY -> SCALE -> DSV4_HC_POST, so it",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13122"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13121",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13121",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T21:12:27Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> vulkan: use the large tile for the i-quant and K-quant matmul on GCN (#33784) * vulkan: use the large tile for the i-quant and K-quant matmul on GCN The medium tile for the quant matmul is 64x64 on GCN. The 128x128 large tile halves the shared memory traffic per MAC and is up to 16%",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13121"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13120",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13120",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T20:49:22Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> vulkan: optimize expert selection in topk_moe (#33170) * vulkan : keep topk_moe expert arrays in registers The argmax scan was bounded by n_experts, which is a push constant for expert counts that are not a power of two. The loop never unrolled and probs[] and selection_probs[] were",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13120"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13115",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13115",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T20:14:31Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> CUDA/HIP: support gdn prolog fusion on non-warp32 machines (#34076) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/78866858> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13115"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13111",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13111",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T19:56:52Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> model : fix fused QKV support in qwen4exp (#33853) * model : support fused QKV with strided views in qwen4exp Use build_qkv for full attention layers and preserve the per-head query and gate layout using the projection tensor strides. Add a regression test comparing fused and",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13111"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13107",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13107",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T19:16:38Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> vulkan: dequantize once per row in mul_mat_vec; prefer dequant path over MMVQ on Mali (#33704) * vulkan: Mali: prefer dequant mul_mat_vec over MMVQ, dequantize once per row On ARM Mali (G720) the MMVQ path is slower than the dequant mul_mat_vec shader, so do not use it there. In",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13107"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13105",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13105",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T19:01:21Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> common: return freed state blobs to the system on Apple platforms (#34106) libmalloc keeps freed large blocks in the process footprint for reuse. With the prompt cache and the context checkpoints this adds about 3 GB on a long agent load, so the server goes well past --cache-ram.",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13105"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13104",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13104",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T17:48:49Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> vulkan: handle misaligned tensors in rope and rope fusion (#33234) * vulkan: handle misaligned tensors in rope and rope fusion rms_norm_mul_rope fusion requires mul operand to have contiguous rows. Enable rms_norm_mul_rope fusion for mrope/imrope. Helps qwen models a tiny bit. tg128",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13104"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13101",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13101",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T15:26:11Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> server: thin out old context checkpoints by the min-step spacing (#34101) The min-step spacing was only applied once a slot held n_ctx_checkpoints checkpoints, so every user message kept one. On hybrid models a long agent conversation then holds 20 to 24 recurrent states, and only a",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13101"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13099",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13099",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T14:05:30Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> argmax : fix returning -1 on all-neg-inf rows (metal, cuda, webgpu) (#33974) * metal : fix argmax returning -1 on all-neg-inf rows Allow each thread with larg < 0 to record the first -INFINITY element it visits, so non-empty rows that contain only -INFINITY values return a valid",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13099"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13098",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13098",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T07:31:50Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> CUDA: accept fully read sources in fusion overlap checks (#34089) Since the allocator reuses view parents in place, the Q/K RMS_NORM writes over its reshaped input, so the fused RMS_NORM + MUL + ROPE output is the norm input itself and the overlap check turned the fusion down.",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13098"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13097",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13097",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T05:57:47Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> vulkan: add initial support for PowerVR GPUs (#32400) * Introducing experimental Vulkan backend support for PowerVR GPUs * Force 64 SGS for Imagination devices due to lack of support for 128 SGS in some f16 aligned flash attention shaders * Skip GGML_OP_CONCAT and asynchronous",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13097"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13095",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13095",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T05:16:04Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> rpc : forget cached graph uids on the client when a buffer is freed (#34054) * rpc : forget cached graph uids on the client when a buffer is freed Since #24292 the server discards all of its cached graphs on FREE_BUFFER, but the client kept the uids in graph_uids. The next compute of",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13095"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13093",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13093",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T04:28:50Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> sycl: XMX enablement 2/4 - Complete type support (#32730) Co-authored-by: Titaniumtown <titaniumtown@proton.me> Co-authored-by: cwriter <cwriter@localhost> </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/78464944>",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13093"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13091",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13091",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T03:57:17Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> server : keep a stop request made while the model loads (#33901) Assisted-by: Claude Opus 5.5 </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/78455737> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13091"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13090",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13090",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T03:36:15Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> ggml-cpu : round the chunk size up to an even number when MUL_MAT nrc=2 (#33541) When mul_mat falls back to one chunk per thread (NUMA, or fewer than 4 chunks per thread), dr0/dr1 can be odd. Every chunk then fails the even-range check and the whole matmul runs with",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13090"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13089",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13089",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T03:20:04Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> CUDA: read the Inkling 2 loop-controller inputs in place (#33925) * CUDA: read the Inkling 2 loop-controller inputs in place * CUDA: prefetch from the token 0 blocks only, check the 7-node CONCAT explicitly --------- Co-authored-by: praneshgo",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13089"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13088",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13088",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T03:04:19Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> CUDA: fuse the GDN conv state and prologue chains (#33868) * CUDA: fuse the GDN conv state and prologue chains Two fusions for the gated delta net layers of the recurrent models (Qwen3.5/3.6, Qwen4, qwen4exp): - conv state: the CONCAT of the conv state and the input, the store of the",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13088"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13086",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13086",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T02:42:32Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> webgpu : use row strides in CUMSUM and index rows past one dispatch dimension (#34005) * webgpu : use row strides in CUMSUM and index rows past one dispatch dimension Assisted-by: Claude Code * webgpu : drop the dst strides from CUMSUM Assisted-by: Claude Code </details> **Website:**",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13086"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13085",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13085",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T02:17:28Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> hexagon: avoid qf32 branch PHI miscompile in hvx_copy_f32_f16_loop_body (#34016) * hexagon: avoid qf32 branch PHI miscompile in hvx_copy_f32_f16_loop_body Convert both low and high qf32 halves to sf unconditionally before the nloe >= 32 branch to avoid a HEXAGON_Tools 21.0.04",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13085"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13084",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13084",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-09T00:56:00Z",
+      "fetched_at": "2026-12-15T08:25:14.726Z",
+      "excerpt": "<details open> server: notify download progress for router clients (#33835) * server: notify download progress for router clients In router mode, a model instance that downloads files while loading (e.g. a draft-mtp model) reported no progress, so from the outside it looks like nothing happens.",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13084"
+      },
+      "adapter": "github-releases"
+    }
+  ]
+}

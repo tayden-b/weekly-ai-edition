@@ -1,0 +1,148 @@
+{
+  "adapter": "distribute-software",
+  "source": "distribute-releases",
+  "fetched_at": "2026-12-15T08:25:14.699Z",
+  "items": [
+    {
+      "headline": "Meet Skydive",
+      "canonical_url": "https://openai.com/index/meet-skydive",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-14T18:00:00.000Z",
+      "fetched_at": "2026-12-15T08:25:17.198Z",
+      "excerpt": "Meet Skydive",
+      "source_ids": {
+        "feed": "distribute-releases",
+        "distribute_id": "release-1469",
+        "distribute_url": "https://distribute.software/companies/openai",
+        "distribute_source": "lab",
+        "distribute_companies": "openai"
+      },
+      "adapter": "distribute-software"
+    },
+    {
+      "headline": "DeepSeek-V4.1-Flash-1214 Update",
+      "canonical_url": "https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update",
+      "publisher": "DeepSeek",
+      "published_at": "2026-12-14T00:00:00.000Z",
+      "fetched_at": "2026-12-15T08:25:17.198Z",
+      "excerpt": "DeepSeek-V4.1-Flash-1214 Update",
+      "source_ids": {
+        "feed": "distribute-releases",
+        "distribute_id": "release-1466",
+        "distribute_url": "https://distribute.software/companies/deepseek",
+        "distribute_source": "lab",
+        "distribute_companies": "deepseek"
+      },
+      "adapter": "distribute-software"
+    },
+    {
+      "headline": "Introducing GPT‑6.3 Astra",
+      "canonical_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-11T19:00:00.000Z",
+      "fetched_at": "2026-12-15T08:25:17.198Z",
+      "excerpt": "Introducing GPT‑6.3 Astra",
+      "source_ids": {
+        "feed": "distribute-releases",
+        "distribute_id": "release-1464",
+        "distribute_url": "https://distribute.software/companies/openai",
+        "distribute_source": "lab",
+        "distribute_companies": "openai"
+      },
+      "adapter": "distribute-software"
+    },
+    {
+      "headline": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "canonical_url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "publisher": "Cloudflare",
+      "published_at": "2026-12-11T14:00:00.000Z",
+      "fetched_at": "2026-12-15T08:25:17.198Z",
+      "excerpt": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "source_ids": {
+        "feed": "distribute-releases",
+        "distribute_id": "release-1457",
+        "distribute_url": "https://distribute.software/companies/cloudflare",
+        "distribute_source": "lab",
+        "distribute_companies": "cloudflare"
+      },
+      "adapter": "distribute-software"
+    },
+    {
+      "headline": "Inkling 2 Mini Base",
+      "canonical_url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+      "publisher": "Thinking Machines",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "fetched_at": "2026-12-15T08:25:17.198Z",
+      "excerpt": "Inkling 2 Mini Base",
+      "source_ids": {
+        "feed": "distribute-releases",
+        "distribute_id": "release-1465",
+        "distribute_url": "https://distribute.software/?show=labs&lab=thinking-machines",
+        "distribute_source": "lab"
+      },
+      "adapter": "distribute-software"
+    },
+    {
+      "headline": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
+      "canonical_url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+      "publisher": "Meta",
+      "published_at": "2026-12-10T16:00:49.000Z",
+      "fetched_at": "2026-12-15T08:25:17.198Z",
+      "excerpt": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
+      "source_ids": {
+        "feed": "distribute-releases",
+        "distribute_id": "release-1443",
+        "distribute_url": "https://distribute.software/companies/meta",
+        "distribute_source": "lab",
+        "distribute_companies": "meta"
+      },
+      "adapter": "distribute-software"
+    },
+    {
+      "headline": "Try your Google AI Ultra plan in eligible coding agents",
+      "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "publisher": "Google DeepMind",
+      "published_at": "2026-12-09T22:30:00.000Z",
+      "fetched_at": "2026-12-15T08:25:17.198Z",
+      "excerpt": "Try your Google AI Ultra plan in eligible coding agents",
+      "source_ids": {
+        "feed": "distribute-releases",
+        "distribute_id": "release-1437",
+        "distribute_url": "https://distribute.software/companies/google",
+        "distribute_source": "lab",
+        "distribute_companies": "google"
+      },
+      "adapter": "distribute-software"
+    },
+    {
+      "headline": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "canonical_url": "https://qwen.ai/blog?id=qwen-svg",
+      "publisher": "Qwen",
+      "published_at": "2026-12-09T16:00:00.000Z",
+      "fetched_at": "2026-12-15T08:25:17.198Z",
+      "excerpt": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "source_ids": {
+        "feed": "distribute-releases",
+        "distribute_id": "release-1438",
+        "distribute_url": "https://distribute.software/?show=labs&lab=qwen",
+        "distribute_source": "lab"
+      },
+      "adapter": "distribute-software"
+    },
+    {
+      "headline": "Introducing ElevenAI: Building for the hybrid workforce",
+      "canonical_url": "https://elevenlabs.io/blog/elevenai",
+      "publisher": "ElevenLabs",
+      "published_at": "2026-12-09T12:00:00.000Z",
+      "fetched_at": "2026-12-15T08:25:17.198Z",
+      "excerpt": "Introducing ElevenAI: Building for the hybrid workforce",
+      "source_ids": {
+        "feed": "distribute-releases",
+        "distribute_id": "release-1432",
+        "distribute_url": "https://distribute.software/?show=labs&lab=elevenlabs",
+        "distribute_source": "lab"
+      },
+      "adapter": "distribute-software"
+    }
+  ]
+}

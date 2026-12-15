@@ -1,0 +1,55 @@
+{
+  "adapter": "lab-blogs",
+  "source": "amazon-science-blog",
+  "fetched_at": "2026-12-15T08:25:14.699Z",
+  "items": [
+    {
+      "headline": "Personalizing Seller Forum discussions for over a million sellers across five stores",
+      "canonical_url": "https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores",
+      "publisher": "Amazon Science",
+      "published_at": "2026-12-14T00:00:00.000Z",
+      "fetched_at": "2026-12-15T08:25:14.722Z",
+      "excerpt": "Gradient-boosted trees handle missing values and mixed feature types natively, while using large language models for content selection ensures that each model has clarity of purpose.",
+      "source_ids": {
+        "guid": "https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Proving the robustness of AWS Aurora’s data distribution protocol in Lean 4",
+      "canonical_url": "https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4",
+      "publisher": "Amazon Science",
+      "published_at": "2026-12-14T00:00:00.000Z",
+      "fetched_at": "2026-12-15T08:25:14.722Z",
+      "excerpt": "Large language models write both the formal specifications and proofs of the protocol, and the Lean 4 theorem prover checks every step, accelerating protocol development.",
+      "source_ids": {
+        "guid": "https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Formally verifying authorization decisions with Verus",
+      "canonical_url": "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus",
+      "publisher": "Amazon Science",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "fetched_at": "2026-12-15T08:25:14.722Z",
+      "excerpt": "Mathematically proving that the Amazon Web Services authorization service does what it’s supposed to not only prevents bugs but enables more aggressive optimization and greater design flexibility.",
+      "source_ids": {
+        "guid": "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Shoring up the AutomationBench benchmark",
+      "canonical_url": "https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark",
+      "publisher": "Amazon Science",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "fetched_at": "2026-12-15T08:25:14.722Z",
+      "excerpt": "New analysis shows that about 40% of AutomationBench’s 600 public tasks have verifier or instruction defects and need modification.",
+      "source_ids": {
+        "guid": "https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark"
+      },
+      "adapter": "lab-blogs"
+    }
+  ]
+}
