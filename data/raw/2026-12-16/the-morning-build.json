@@ -1,0 +1,25 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "the-morning-build",
+  "fetched_at": "2026-12-16T04:58:31.363Z",
+  "items": [
+    {
+      "headline": "The Morning Build for December 10, 2026: Google adds Minis and rival models to Gemini, Muse expands into Adobe and HubSpot",
+      "canonical_url": "https://themorningbuild.com/digest/2026-12-10/",
+      "publisher": "The Morning Build",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "fetched_at": "2026-12-16T04:58:33.311Z",
+      "excerpt": "Google adds Minis and multi-vendor models to Gemini; Meta expands Muse integrations and Meta Research releases a Universal Brain Model pretrained on 113k hours.",
+      "source_ids": {
+        "rss_guid": "https://themorningbuild.com/digest/2026-12-10/",
+        "newsroom_feed": "the-morning-build"
+      },
+      "categories": [
+        "ai",
+        "big-tech",
+        "dev-tools"
+      ],
+      "adapter": "newsroom-rss"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "adapter": "lab-blogs",
+  "source": "huggingface-blog",
+  "fetched_at": "2026-12-16T04:58:31.363Z",
+  "items": [
+    {
+      "headline": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "canonical_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "fetched_at": "2026-12-16T04:58:31.407Z",
+      "excerpt": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "canonical_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "fetched_at": "2026-12-16T04:58:31.407Z",
+      "excerpt": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "canonical_url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "fetched_at": "2026-12-16T04:58:31.407Z",
+      "excerpt": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/ibm-research/rad-tfm"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "canonical_url": "https://huggingface.co/blog/diffusersjs",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "fetched_at": "2026-12-16T04:58:31.407Z",
+      "excerpt": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/diffusersjs"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "canonical_url": "https://huggingface.co/blog/phonon-small",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "fetched_at": "2026-12-16T04:58:31.407Z",
+      "excerpt": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/phonon-small"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "canonical_url": "https://huggingface.co/blog/training-swarms-part-2",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "fetched_at": "2026-12-16T04:58:31.407Z",
+      "excerpt": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/training-swarms-part-2"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "canonical_url": "https://huggingface.co/blog/hf-s3ream",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "fetched_at": "2026-12-16T04:58:31.407Z",
+      "excerpt": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/hf-s3ream"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Training the next Olmo with Google Cloud TPUs",
+      "canonical_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "fetched_at": "2026-12-16T04:58:31.407Z",
+      "excerpt": "Training the next Olmo with Google Cloud TPUs",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/allenai/google-cloud-neurips"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "canonical_url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "fetched_at": "2026-12-16T04:58:31.407Z",
+      "excerpt": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/qvac/transcribepsy2"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Phonon TTS now speaks 15 languages",
+      "canonical_url": "https://huggingface.co/blog/phonon-15-languages",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "fetched_at": "2026-12-16T04:58:31.407Z",
+      "excerpt": "Phonon TTS now speaks 15 languages",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/phonon-15-languages"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Accelerating Color’s beta development with open models",
+      "canonical_url": "https://huggingface.co/blog/color-speech",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "fetched_at": "2026-12-16T04:58:31.407Z",
+      "excerpt": "Accelerating Color’s beta development with open models",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/color-speech"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "canonical_url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "fetched_at": "2026-12-16T04:58:31.407Z",
+      "excerpt": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/evaleval-eu-ai-office"
+      },
+      "adapter": "lab-blogs"
+    }
+  ]
+}
