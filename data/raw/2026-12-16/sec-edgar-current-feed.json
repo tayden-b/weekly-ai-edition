@@ -1,0 +1,21 @@
+{
+  "adapter": "sec-edgar",
+  "source": "sec-edgar-current-feed",
+  "fetched_at": "2026-12-16T20:12:19.227Z",
+  "items": [
+    {
+      "headline": "D — SOVRA AI, Inc.",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2170726/000217072626000001/0002170726-26-000001-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-16T20:08:52.000Z",
+      "fetched_at": "2026-12-16T20:12:20.863Z",
+      "excerpt": "Filed: 2026-12-16 AccNo: 0002170726-26-000001 Size: 7 KB",
+      "source_ids": {
+        "edgar_accession": "0002170726-26-000001",
+        "edgar_cik": "0002170726",
+        "edgar_form": "D"
+      },
+      "adapter": "sec-edgar"
+    }
+  ]
+}
