@@ -1,0 +1,31 @@
+{
+  "adapter": "lab-blogs",
+  "source": "microsoft-research-blog",
+  "fetched_at": "2026-12-17T17:09:05.644Z",
+  "items": [
+    {
+      "headline": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "canonical_url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "publisher": "Microsoft Research",
+      "published_at": "2026-12-14T00:00:00.000Z",
+      "fetched_at": "2026-12-17T17:09:05.673Z",
+      "excerpt": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the",
+      "source_ids": {
+        "guid": "https://www.microsoft.com/en-us/research/?p=1194866"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "canonical_url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "publisher": "Microsoft Research",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "fetched_at": "2026-12-17T17:09:05.673Z",
+      "excerpt": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new",
+      "source_ids": {
+        "guid": "https://www.microsoft.com/en-us/research/?p=1196254"
+      },
+      "adapter": "lab-blogs"
+    }
+  ]
+}

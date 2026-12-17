@@ -1,0 +1,21 @@
+{
+  "adapter": "sec-edgar",
+  "source": "sec-edgar-current-feed",
+  "fetched_at": "2026-12-17T17:09:05.644Z",
+  "items": [
+    {
+      "headline": "D — Filmless AI, Inc.",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2103815/000210381526000002/0002103815-26-000002-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-17T17:05:28.000Z",
+      "fetched_at": "2026-12-17T17:09:06.602Z",
+      "excerpt": "Filed: 2026-12-17 AccNo: 0002103815-26-000002 Size: 6 KB",
+      "source_ids": {
+        "edgar_accession": "0002103815-26-000002",
+        "edgar_cik": "0002103815",
+        "edgar_form": "D"
+      },
+      "adapter": "sec-edgar"
+    }
+  ]
+}
