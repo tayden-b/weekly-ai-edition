@@ -1,0 +1,151 @@
+{
+  "adapter": "lab-blogs",
+  "source": "huggingface-blog",
+  "fetched_at": "2026-12-18T16:39:54.213Z",
+  "items": [
+    {
+      "headline": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "canonical_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-18T16:39:54.250Z",
+      "excerpt": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "canonical_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-18T16:39:54.250Z",
+      "excerpt": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/qwen4-harness-adapters"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "canonical_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "fetched_at": "2026-12-18T16:39:54.250Z",
+      "excerpt": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/allenai/molmo3-vllm"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "canonical_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "fetched_at": "2026-12-18T16:39:54.250Z",
+      "excerpt": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "canonical_url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "fetched_at": "2026-12-18T16:39:54.250Z",
+      "excerpt": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "SmolSwarm: learning to collaborate through self-distillation",
+      "canonical_url": "https://huggingface.co/blog/smolswarm",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "fetched_at": "2026-12-18T16:39:54.250Z",
+      "excerpt": "SmolSwarm: learning to collaborate through self-distillation",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/smolswarm"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Hugging Face Memo Series",
+      "canonical_url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "fetched_at": "2026-12-18T16:39:54.250Z",
+      "excerpt": "Hugging Face Memo Series",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "canonical_url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "fetched_at": "2026-12-18T16:39:54.250Z",
+      "excerpt": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/tokenizers-v1-release"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "canonical_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "fetched_at": "2026-12-18T16:39:54.250Z",
+      "excerpt": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "canonical_url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "fetched_at": "2026-12-18T16:39:54.250Z",
+      "excerpt": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/ibm-research/rad-tfm"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "canonical_url": "https://huggingface.co/blog/diffusersjs",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "fetched_at": "2026-12-18T16:39:54.250Z",
+      "excerpt": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/diffusersjs"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "canonical_url": "https://huggingface.co/blog/phonon-small",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "fetched_at": "2026-12-18T16:39:54.250Z",
+      "excerpt": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "source_ids": {
+        "guid": "https://huggingface.co/blog/phonon-small"
+      },
+      "adapter": "lab-blogs"
+    }
+  ]
+}

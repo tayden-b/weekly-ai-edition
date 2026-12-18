@@ -1,0 +1,22 @@
+{
+  "adapter": "sec-edgar",
+  "source": "sec-edgar-current-feed",
+  "fetched_at": "2026-12-18T16:39:54.213Z",
+  "items": [
+    {
+      "headline": "D — FW-AI A, LLC",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2165382/000216538226000001/0002165382-26-000001-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-18T16:19:54.000Z",
+      "fetched_at": "2026-12-18T16:39:55.808Z",
+      "excerpt": "Filed: 2026-12-18 AccNo: 0002165382-26-000001 Size: 7 KB Item 3C: Investment Company Act Section 3(c) Item 3C.7: Section 3(c)(7)",
+      "source_ids": {
+        "edgar_accession": "0002165382-26-000001",
+        "edgar_cik": "0002165382",
+        "edgar_form": "D",
+        "edgar_items": "3C,3C.7"
+      },
+      "adapter": "sec-edgar"
+    }
+  ]
+}

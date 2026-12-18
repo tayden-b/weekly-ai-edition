@@ -1,0 +1,33 @@
+{
+  "adapter": "github-releases",
+  "source": "gh-ollama",
+  "fetched_at": "2026-12-18T16:39:54.213Z",
+  "items": [
+    {
+      "headline": "v0.40.24",
+      "canonical_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+      "publisher": "GitHub: ollama/ollama",
+      "published_at": "2026-12-17T22:05:01Z",
+      "fetched_at": "2026-12-18T16:39:54.253Z",
+      "excerpt": "## MolmoWeb2 Ai2's [molmoweb2](https://ollama.com/library/molmoweb2) is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ``` ollama pull molmoweb2:9b ``` Note: MolmoWeb2 is a browser agent",
+      "source_ids": {
+        "github_repo": "ollama/ollama",
+        "github_release_tag": "v0.40.24"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "v0.40.23",
+      "canonical_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+      "publisher": "GitHub: ollama/ollama",
+      "published_at": "2026-12-14T20:48:44Z",
+      "fetched_at": "2026-12-18T16:39:54.253Z",
+      "excerpt": "## Nemotron 3.5 Decision 8B NVIDIA's [nemotron-3.5-decision](https://ollama.com/library/nemotron-3.5-decision) is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2",
+      "source_ids": {
+        "github_repo": "ollama/ollama",
+        "github_release_tag": "v0.40.23"
+      },
+      "adapter": "github-releases"
+    }
+  ]
+}

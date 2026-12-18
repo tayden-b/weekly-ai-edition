@@ -1,0 +1,33 @@
+{
+  "adapter": "press-wire-rss",
+  "source": "ft-headlines",
+  "fetched_at": "2026-12-18T16:39:54.213Z",
+  "items": [
+    {
+      "headline": "FT People of the Year: Dario and Daniela Amodei",
+      "canonical_url": "https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1",
+      "publisher": "Financial Times",
+      "published_at": "2026-12-18T13:00:10.000Z",
+      "fetched_at": "2026-12-18T16:39:54.267Z",
+      "excerpt": "FT People of the Year: Dario and Daniela Amodei",
+      "source_ids": {
+        "feed": "ft-headlines",
+        "guid": "879ec638-f7ff-43f3-9409-ca734c639a0a"
+      },
+      "adapter": "press-wire-rss"
+    },
+    {
+      "headline": "Trump-linked firm sets up vehicle to invest in Bezos AI venture",
+      "canonical_url": "https://www.ft.com/content/8e04b1ac-10d7-41a6-9b7b-5a0bd1bb26e2?syn-25a6b1a6=1",
+      "publisher": "Financial Times",
+      "published_at": "2026-12-18T05:00:23.000Z",
+      "fetched_at": "2026-12-18T16:39:54.267Z",
+      "excerpt": "Trump-linked firm sets up vehicle to invest in Bezos AI venture",
+      "source_ids": {
+        "feed": "ft-headlines",
+        "guid": "8e04b1ac-10d7-41a6-9b7b-5a0bd1bb26e2"
+      },
+      "adapter": "press-wire-rss"
+    }
+  ]
+}
