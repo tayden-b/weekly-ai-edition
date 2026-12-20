@@ -1,0 +1,1307 @@
+{
+  "adapter": "benchmarks",
+  "source": "lmarena-leaderboard",
+  "fetched_at": "2026-12-20T16:00:47.458Z",
+  "items": [
+    {
+      "headline": "LMArena text — GPT-6.3 Astra (Max) (#1)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=GPT-6.3+Astra+%28Max%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 1 · rating: 1545.2478133731245 · vote_count: 4143 · organization: openai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "GPT-6.3 Astra (Max)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Gemini 4 Carbon (High) (#2)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Gemini+4+Carbon+%28High%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 2 · rating: 1537.3505517145636 · vote_count: 12069 · organization: google · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Gemini 4 Carbon (High)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Gemini 4 Argon (High) (#3)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Gemini+4+Argon+%28High%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 3 · rating: 1530.9041021840017 · vote_count: 44564 · organization: google · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Gemini 4 Argon (High)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Gemini 4 Neon (xHigh) (#4)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Gemini+4+Neon+%28xHigh%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 4 · rating: 1523.5120610088952 · vote_count: 13829 · organization: google · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Gemini 4 Neon (xHigh)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Claude Opus 5.5 (High) (#5)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Claude+Opus+5.5+%28High%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 5 · rating: 1510.7505394334635 · vote_count: 24236 · organization: anthropic · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Claude Opus 5.5 (High)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Claude Fable 5.1 (Max) (#6)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Claude+Fable+5.1+%28Max%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 6 · rating: 1510.6728545653655 · vote_count: 27156 · organization: anthropic · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Claude Fable 5.1 (Max)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Claude Opus 5 (Max) (#7)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Claude+Opus+5+%28Max%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 7 · rating: 1506.2909733046056 · vote_count: 35311 · organization: anthropic · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Claude Opus 5 (Max)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Gemini 4 Hydrogen (xHigh) (#8)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Gemini+4+Hydrogen+%28xHigh%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 8 · rating: 1505.9908958808091 · vote_count: 12936 · organization: google · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Gemini 4 Hydrogen (xHigh)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Muse Wonder (Max) (#9)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Muse+Wonder+%28Max%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 9 · rating: 1504.8162470022035 · vote_count: 24740 · organization: meta · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Muse Wonder (Max)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Gemini Helium (xHigh) (#10)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Gemini+Helium+%28xHigh%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 10 · rating: 1502.7734238382734 · vote_count: 5582 · organization: google · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Gemini Helium (xHigh)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Claude Opus 5 (High) (#11)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Claude+Opus+5+%28High%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 11 · rating: 1502.1442638941664 · vote_count: 72828 · organization: anthropic · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Claude Opus 5 (High)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Claude Opus 4.6 (High) (#12)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Claude+Opus+4.6+%28High%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 12 · rating: 1501.5912864856948 · vote_count: 83742 · organization: anthropic · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Claude Opus 4.6 (High)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Gemini 3.8 Flash (High) (#13)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Gemini+3.8+Flash+%28High%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 13 · rating: 1499.1340329411107 · vote_count: 108650 · organization: google · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Gemini 3.8 Flash (High)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Claude Opus 4.6 (#14)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Claude+Opus+4.6",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 14 · rating: 1496.6563418431888 · vote_count: 88547 · organization: anthropic · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Claude Opus 4.6",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Muse Spark 1.3 (Max) (#15)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Muse+Spark+1.3+%28Max%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 15 · rating: 1492.3677012233259 · vote_count: 38714 · organization: meta · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Muse Spark 1.3 (Max)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — MiMo-V2.6-Pro (#16)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=MiMo-V2.6-Pro",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 16 · rating: 1491.7466294221208 · vote_count: 4024 · organization: xiaomi · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "MiMo-V2.6-Pro",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Claude Fable 5 (High) (#17)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Claude+Fable+5+%28High%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 17 · rating: 1491.5538087662082 · vote_count: 45001 · organization: anthropic · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Claude Fable 5 (High)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Claude Opus 4.7 (High) (#18)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Claude+Opus+4.7+%28High%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 18 · rating: 1489.931725339545 · vote_count: 63760 · organization: anthropic · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Claude Opus 4.7 (High)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Gemini 3.7 Flash (High) (#19)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Gemini+3.7+Flash+%28High%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 19 · rating: 1489.6905195180325 · vote_count: 32829 · organization: google · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Gemini 3.7 Flash (High)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Qwen3.8-Max (#20)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Qwen3.8-Max",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 20 · rating: 1486.3037674989414 · vote_count: 48751 · organization: alibaba · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Qwen3.8-Max",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Muse Spark 1.2 (xHigh) (#21)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Muse+Spark+1.2+%28xHigh%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 21 · rating: 1484.5480881730386 · vote_count: 24527 · organization: meta · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Muse Spark 1.2 (xHigh)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Claude Opus 4.7 (#22)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Claude+Opus+4.7",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 22 · rating: 1483.3374156725565 · vote_count: 64820 · organization: anthropic · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Claude Opus 4.7",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Gemini 3.5 Flash (High) (#23)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Gemini+3.5+Flash+%28High%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 23 · rating: 1483.0229273866041 · vote_count: 47111 · organization: google · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Gemini 3.5 Flash (High)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Claude Fable 5.2 (Max) (#24)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Claude+Fable+5.2+%28Max%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 24 · rating: 1480.9471611076667 · vote_count: 10305 · organization: anthropic · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Claude Fable 5.2 (Max)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Gemini 3.1 Pro Preview (#25)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Gemini+3.1+Pro+Preview",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 25 · rating: 1480.1811522121575 · vote_count: 131202 · organization: google · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Gemini 3.1 Pro Preview",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Gemini 3 Pro (#26)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Gemini+3+Pro",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 26 · rating: 1479.760743244546 · vote_count: 41723 · organization: google · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Gemini 3 Pro",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Muse Spark 1.1 (#27)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Muse+Spark+1.1",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 27 · rating: 1479.4393590719371 · vote_count: 45060 · organization: meta · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Muse Spark 1.1",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Gemini 3.6 Flash (High) (#28)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Gemini+3.6+Flash+%28High%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 28 · rating: 1479.2729064542025 · vote_count: 35024 · organization: google · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Gemini 3.6 Flash (High)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Gemini 3.5 Flash (Medium) (#29)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Gemini+3.5+Flash+%28Medium%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 29 · rating: 1477.948115179342 · vote_count: 45876 · organization: google · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Gemini 3.5 Flash (Medium)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — GLM-5.3 (Max) (#30)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=GLM-5.3+%28Max%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 30 · rating: 1476.0680201528057 · vote_count: 42595 · organization: zai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "GLM-5.3 (Max)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Kimi K3 (Max) (#31)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Kimi+K3+%28Max%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 31 · rating: 1475.1678406717235 · vote_count: 51763 · organization: moonshot · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Kimi K3 (Max)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Muse Spark (#32)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Muse+Spark",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 32 · rating: 1474.9587516237923 · vote_count: 13921 · organization: meta · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Muse Spark",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Qwen3.7-Max-Preview (#33)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Qwen3.7-Max-Preview",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 33 · rating: 1474.5846982948215 · vote_count: 3876 · organization: alibaba · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Qwen3.7-Max-Preview",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Qwen3.5-Max-Preview (#34)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Qwen3.5-Max-Preview",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 34 · rating: 1471.1790566011814 · vote_count: 22300 · organization: alibaba · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Qwen3.5-Max-Preview",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — GPT-5.5 (High) (#35)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=GPT-5.5+%28High%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 35 · rating: 1471.1746854786302 · vote_count: 67730 · organization: openai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "GPT-5.5 (High)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Claude Sonnet 5.5 (xHigh) (#36)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Claude+Sonnet+5.5+%28xHigh%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 36 · rating: 1469.5855401994386 · vote_count: 22883 · organization: anthropic · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Claude Sonnet 5.5 (xHigh)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — GLM-5.2 (Max) (#37)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=GLM-5.2+%28Max%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 37 · rating: 1469.3848547636098 · vote_count: 53603 · organization: zai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "GLM-5.2 (Max)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — GLM-5.3-Flash (#38)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=GLM-5.3-Flash",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 38 · rating: 1469.3685800512483 · vote_count: 72155 · organization: zai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "GLM-5.3-Flash",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — GPT-5.4 (High) (#39)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=GPT-5.4+%28High%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 39 · rating: 1468.9646751776318 · vote_count: 63657 · organization: openai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "GPT-5.4 (High)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — ERNIE 5.1 (#40)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=ERNIE+5.1",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 40 · rating: 1467.6285019476259 · vote_count: 38791 · organization: baidu · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "ERNIE 5.1",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — GPT-5.5 (#41)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=GPT-5.5",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 41 · rating: 1466.3447151948071 · vote_count: 69326 · organization: openai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "GPT-5.5",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Gemini 3 Flash (#42)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Gemini+3+Flash",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 42 · rating: 1466.0983669966222 · vote_count: 31060 · organization: google · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Gemini 3 Flash",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Muse Ember 1.0 (Max) (#43)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Muse+Ember+1.0+%28Max%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 43 · rating: 1464.8365086231872 · vote_count: 13308 · organization: meta · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Muse Ember 1.0 (Max)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — MiMo-V2.5-Pro (#44)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=MiMo-V2.5-Pro",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 44 · rating: 1463.81583709138 · vote_count: 76099 · organization: xiaomi · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "MiMo-V2.5-Pro",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — GLM-5.1 (#45)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=GLM-5.1",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 45 · rating: 1462.4968304806468 · vote_count: 66458 · organization: zai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "GLM-5.1",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Claude Opus 4.8 (High) (#46)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Claude+Opus+4.8+%28High%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 46 · rating: 1461.680979833886 · vote_count: 62624 · organization: anthropic · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Claude Opus 4.8 (High)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Kimi K3.1 Pro (Max) (#47)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Kimi+K3.1+Pro+%28Max%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 47 · rating: 1460.804491811172 · vote_count: 13832 · organization: moonshot · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Kimi K3.1 Pro (Max)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Claude Sonnet 4.6 (#48)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Claude+Sonnet+4.6",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 48 · rating: 1458.0570293825397 · vote_count: 69533 · organization: anthropic · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Claude Sonnet 4.6",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Gemini 2.5 Pro (#49)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Gemini+2.5+Pro",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 49 · rating: 1457.8295968390998 · vote_count: 124475 · organization: google · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Gemini 2.5 Pro",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — GPT-5.6 Sol (xHigh) (#50)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=GPT-5.6+Sol+%28xHigh%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 50 · rating: 1457.4299776147723 · vote_count: 43480 · organization: openai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "GPT-5.6 Sol (xHigh)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Kimi K2.6 (#51)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Kimi+K2.6",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 51 · rating: 1455.8449136976926 · vote_count: 39314 · organization: moonshot · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Kimi K2.6",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Qwen3.7-Plus (#52)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Qwen3.7-Plus",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 52 · rating: 1453.9621497004687 · vote_count: 40954 · organization: alibaba · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Qwen3.7-Plus",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Claude Opus 4.8 (#53)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Claude+Opus+4.8",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 53 · rating: 1453.3508336022126 · vote_count: 63560 · organization: anthropic · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Claude Opus 4.8",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — GPT-5.4 (#54)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=GPT-5.4",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 54 · rating: 1452.4873636602665 · vote_count: 66668 · organization: openai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "GPT-5.4",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — DeepSeek-V4-Pro (#55)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=DeepSeek-V4-Pro",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 55 · rating: 1451.8542717698556 · vote_count: 56434 · organization: deepseek · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "DeepSeek-V4-Pro",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Grok 4.20 Beta (Reasoning, 0309) (#56)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Grok+4.20+Beta+%28Reasoning%2C+0309%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 56 · rating: 1451.5225607580935 · vote_count: 65215 · organization: xai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Grok 4.20 Beta (Reasoning, 0309)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Grok 4.20 Multi-Agent Beta (0309) (#57)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Grok+4.20+Multi-Agent+Beta+%280309%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 57 · rating: 1451.3864692952009 · vote_count: 63817 · organization: xai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Grok 4.20 Multi-Agent Beta (0309)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — MiMo-V2.6-Flash (#58)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=MiMo-V2.6-Flash",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 58 · rating: 1450.9915473403023 · vote_count: 46282 · organization: xiaomi · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "MiMo-V2.6-Flash",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Claude Opus 4.5 (20251101) (#59)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Claude+Opus+4.5+%2820251101%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 59 · rating: 1450.7879615844674 · vote_count: 71971 · organization: anthropic · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Claude Opus 4.5 (20251101)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — amazon-nova-experimental-chat (26-02-10) (#60)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=amazon-nova-experimental-chat+%2826-02-10%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 60 · rating: 1449.0212527749552 · vote_count: 3494 · organization: amazon · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "amazon-nova-experimental-chat (26-02-10)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — GPT-5.6 Terra (xHigh) (#61)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=GPT-5.6+Terra+%28xHigh%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 61 · rating: 1448.9318075612262 · vote_count: 48230 · organization: openai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "GPT-5.6 Terra (xHigh)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Dola Seed 2.0 Pro (#62)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Dola+Seed+2.0+Pro",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 62 · rating: 1448.7875295135996 · vote_count: 77655 · organization: bytedance · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Dola Seed 2.0 Pro",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Claude Opus 4.5 (High, 32K, 20251101) (#63)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Claude+Opus+4.5+%28High%2C+32K%2C+20251101%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 63 · rating: 1448.2271563196791 · vote_count: 37175 · organization: anthropic · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Claude Opus 4.5 (High, 32K, 20251101)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Grok 4.5 (#64)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Grok+4.5",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 64 · rating: 1447.7611172953123 · vote_count: 38763 · organization: xai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Grok 4.5",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Qwen3.6-Max-Preview (#65)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Qwen3.6-Max-Preview",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 65 · rating: 1446.6940112084526 · vote_count: 5350 · organization: alibaba · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Qwen3.6-Max-Preview",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — GLM-5 (#66)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=GLM-5",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 66 · rating: 1446.072027068301 · vote_count: 28878 · organization: zai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "GLM-5",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — GPT-6.1 Sol (Max) (#67)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=GPT-6.1+Sol+%28Max%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 67 · rating: 1445.989830170819 · vote_count: 21387 · organization: openai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "GPT-6.1 Sol (Max)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4) (#68)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=NVIDIA-Nemotron-3-Ultra-550B-A55B+%28NVFP4%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 68 · rating: 1445.856808445432 · vote_count: 11324 · organization: nvidia · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — MiniMax-M4 (#69)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=MiniMax-M4",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 69 · rating: 1445.778997457393 · vote_count: 3336 · organization: minimax · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "MiniMax-M4",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — DeepSeek-V4-Pro Preview (High) (#70)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=DeepSeek-V4-Pro+Preview+%28High%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 70 · rating: 1444.900500008252 · vote_count: 53859 · organization: deepseek · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "DeepSeek-V4-Pro Preview (High)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — DeepSeek-V4-Pro (High, 20260813) (#71)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=DeepSeek-V4-Pro+%28High%2C+20260813%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 71 · rating: 1444.750019320143 · vote_count: 9462 · organization: deepseek · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "DeepSeek-V4-Pro (High, 20260813)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Grok 4.20 Beta 1 (#72)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Grok+4.20+Beta+1",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 72 · rating: 1444.652570001588 · vote_count: 27495 · organization: xai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Grok 4.20 Beta 1",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Kimi K2.5 (Thinking) (#73)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Kimi+K2.5+%28Thinking%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 73 · rating: 1444.6467211753534 · vote_count: 73433 · organization: moonshot · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Kimi K2.5 (Thinking)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — ERNIE 5.0 (0110) (#74)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=ERNIE+5.0+%280110%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 74 · rating: 1444.184480288107 · vote_count: 36025 · organization: baidu · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "ERNIE 5.0 (0110)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — GPT-6 Astra (Max) (#75)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=GPT-6+Astra+%28Max%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 75 · rating: 1443.583311509332 · vote_count: 26407 · organization: openai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "GPT-6 Astra (Max)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Gemma 4 31B (#76)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Gemma+4+31B",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 76 · rating: 1443.2120039271197 · vote_count: 6094 · organization: google · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Gemma 4 31B",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Inkling (#77)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Inkling",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 77 · rating: 1442.8536826556442 · vote_count: 62313 · organization: thinky · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Inkling",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Step 5 Preview (#78)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Step+5+Preview",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 78 · rating: 1442.564177163676 · vote_count: 12183 · organization: stepfun · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Step 5 Preview",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — ERNIE-5.0-Preview (1203) (#79)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=ERNIE-5.0-Preview+%281203%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 79 · rating: 1442.5586110514093 · vote_count: 9720 · organization: baidu · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "ERNIE-5.0-Preview (1203)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — GPT-5.1 (High) (#80)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=GPT-5.1+%28High%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 80 · rating: 1442.5123606555862 · vote_count: 41299 · organization: openai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "GPT-5.1 (High)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Gemini 3 Flash (Minimal) (#81)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Gemini+3+Flash+%28Minimal%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 81 · rating: 1442.4655633081063 · vote_count: 89591 · organization: google · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Gemini 3 Flash (Minimal)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Claude Sonnet 5 (High) (#82)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Claude+Sonnet+5+%28High%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 82 · rating: 1441.9598479922483 · vote_count: 52378 · organization: anthropic · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Claude Sonnet 5 (High)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Qwen3.8-27B (#83)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Qwen3.8-27B",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 83 · rating: 1441.9246787902678 · vote_count: 563 · organization: alibaba · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Qwen3.8-27B",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Hy3 (#84)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Hy3",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 84 · rating: 1441.8544479662025 · vote_count: 18232 · organization: tencent · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Hy3",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — GLM-4.6 (#85)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=GLM-4.6",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 85 · rating: 1440.1656886167084 · vote_count: 35551 · organization: zai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "GLM-4.6",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Qwen3-Max-Preview (#86)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Qwen3-Max-Preview",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 86 · rating: 1438.9922854468623 · vote_count: 27233 · organization: alibaba · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Qwen3-Max-Preview",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Claude Sonnet 4.5 (20250929) (#87)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Claude+Sonnet+4.5+%2820250929%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 87 · rating: 1438.3601660375953 · vote_count: 81789 · organization: anthropic · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Claude Sonnet 4.5 (20250929)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — GPT-5.2 Chat (20260210) (#88)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=GPT-5.2+Chat+%2820260210%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 88 · rating: 1438.232645733257 · vote_count: 35481 · organization: openai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "GPT-5.2 Chat (20260210)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Qwen3.8-27B (#89)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Qwen3.8-27B",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 89 · rating: 1437.7915627556972 · vote_count: 41080 · organization: alibaba · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Qwen3.8-27B",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Qwen3.5-397B-A17B (#90)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Qwen3.5-397B-A17B",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 90 · rating: 1437.5072115063322 · vote_count: 96845 · organization: alibaba · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Qwen3.5-397B-A17B",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Grok 4.1 (Thinking) (#91)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Grok+4.1+%28Thinking%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 91 · rating: 1436.703493657266 · vote_count: 65768 · organization: xai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Grok 4.1 (Thinking)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Grok 4.1 (#92)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Grok+4.1",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 92 · rating: 1436.3762644544747 · vote_count: 67930 · organization: xai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Grok 4.1",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — MiMo-V2-Pro (#93)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=MiMo-V2-Pro",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 93 · rating: 1436.3359365187312 · vote_count: 25067 · organization: xiaomi · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "MiMo-V2-Pro",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Qwen3.6-Plus (#94)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Qwen3.6-Plus",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 94 · rating: 1436.3157405774325 · vote_count: 47279 · organization: alibaba · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Qwen3.6-Plus",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — GLM-4.7 (#95)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=GLM-4.7",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 95 · rating: 1435.7248583599976 · vote_count: 12132 · organization: zai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "GLM-4.7",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Gemini 3.5 Flash-Lite (#96)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Gemini+3.5+Flash-Lite",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 96 · rating: 1435.0606222638678 · vote_count: 34749 · organization: google · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Gemini 3.5 Flash-Lite",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Gemma 4 26B A4B (#97)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Gemma+4+26B+A4B",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 97 · rating: 1434.5836747013564 · vote_count: 6047 · organization: google · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Gemma 4 26B A4B",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — Claude Sonnet 4.5 (High, 32K, 20250929) (#98)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=Claude+Sonnet+4.5+%28High%2C+32K%2C+20250929%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 98 · rating: 1434.2265432794613 · vote_count: 83027 · organization: anthropic · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "Claude Sonnet 4.5 (High, 32K, 20250929)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — DeepSeek-V4-Flash (#99)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=DeepSeek-V4-Flash",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 99 · rating: 1431.78280877993 · vote_count: 50999 · organization: deepseek · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "DeepSeek-V4-Flash",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "LMArena text — GPT-5.6 Luna (xHigh) (#100)",
+      "canonical_url": "https://lmarena.ai/leaderboard?model=GPT-5.6+Luna+%28xHigh%29",
+      "publisher": "LMArena",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.495Z",
+      "excerpt": "rank: 100 · rating: 1431.153198885633 · vote_count: 40154 · organization: openai · leaderboard_publish_date: 2026-12-18",
+      "source_ids": {
+        "lmarena_model": "GPT-5.6 Luna (xHigh)",
+        "lmarena_category": "overall"
+      },
+      "adapter": "benchmarks"
+    }
+  ]
+}

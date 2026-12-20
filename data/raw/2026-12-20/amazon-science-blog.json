@@ -1,0 +1,55 @@
+{
+  "adapter": "lab-blogs",
+  "source": "amazon-science-blog",
+  "fetched_at": "2026-12-20T16:00:47.458Z",
+  "items": [
+    {
+      "headline": "Finding communities in a token graph speeds up long-context LLM inference",
+      "canonical_url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+      "publisher": "Amazon Science",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.488Z",
+      "excerpt": "Grouping tokens by how they attend to one another lets a model read only the relevant parts of its memory without retraining, speeding up long-context generation by as much as 71%.",
+      "source_ids": {
+        "guid": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Trusting the bytes: Automated formal verification at the machine code level",
+      "canonical_url": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level",
+      "publisher": "Amazon Science",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.488Z",
+      "excerpt": "LLMs are transforming formal verification into a tool that can validate code quickly and at scale, at both programming-language and machine level.",
+      "source_ids": {
+        "guid": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Personalizing Seller Forum discussions for over a million sellers across five stores",
+      "canonical_url": "https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores",
+      "publisher": "Amazon Science",
+      "published_at": "2026-12-14T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.488Z",
+      "excerpt": "Gradient-boosted trees handle missing values and mixed feature types natively, while using large language models for content selection ensures that each model has clarity of purpose.",
+      "source_ids": {
+        "guid": "https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Proving the robustness of AWS Aurora’s data distribution protocol in Lean 4",
+      "canonical_url": "https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4",
+      "publisher": "Amazon Science",
+      "published_at": "2026-12-14T00:00:00.000Z",
+      "fetched_at": "2026-12-20T16:00:47.488Z",
+      "excerpt": "Large language models write both the formal specifications and proofs of the protocol, and the Lean 4 theorem prover checks every step, accelerating protocol development.",
+      "source_ids": {
+        "guid": "https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4"
+      },
+      "adapter": "lab-blogs"
+    }
+  ]
+}
