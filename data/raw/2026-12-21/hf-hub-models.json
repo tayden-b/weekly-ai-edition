@@ -1,0 +1,139 @@
+{
+  "adapter": "hf-hub",
+  "source": "hf-hub-models",
+  "fetched_at": "2026-12-21T20:07:51.018Z",
+  "items": [
+    {
+      "headline": "google/gmr-v4",
+      "canonical_url": "https://huggingface.co/google/gmr-v4",
+      "publisher": "google",
+      "published_at": "2026-12-16T11:04:45.000Z",
+      "fetched_at": "2026-12-21T20:07:51.060Z",
+      "excerpt": "google/gmr-v4",
+      "source_ids": {
+        "hf_model_id": "google/gmr-v4"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "google/glr-v4",
+      "canonical_url": "https://huggingface.co/google/glr-v4",
+      "publisher": "google",
+      "published_at": "2026-12-16T11:03:05.000Z",
+      "fetched_at": "2026-12-21T20:07:51.060Z",
+      "excerpt": "google/glr-v4",
+      "source_ids": {
+        "hf_model_id": "google/glr-v4"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "google/gnm-expression-mapper-v4",
+      "canonical_url": "https://huggingface.co/google/gnm-expression-mapper-v4",
+      "publisher": "google",
+      "published_at": "2026-12-16T11:01:30.000Z",
+      "fetched_at": "2026-12-21T20:07:51.060Z",
+      "excerpt": "google/gnm-expression-mapper-v4",
+      "source_ids": {
+        "hf_model_id": "google/gnm-expression-mapper-v4"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "google/gnm-v4",
+      "canonical_url": "https://huggingface.co/google/gnm-v4",
+      "publisher": "google",
+      "published_at": "2026-12-15T15:45:16.000Z",
+      "fetched_at": "2026-12-21T20:07:51.060Z",
+      "excerpt": "google/gnm-v4",
+      "source_ids": {
+        "hf_model_id": "google/gnm-v4"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "canonical_url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "publisher": "mistralai",
+      "published_at": "2026-12-16T13:29:19.000Z",
+      "fetched_at": "2026-12-21T20:07:51.060Z",
+      "excerpt": "mistralai/NemoChonk-Nano-95B-A7B-Preview — image-text-to-text",
+      "source_ids": {
+        "hf_model_id": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "canonical_url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "publisher": "mistralai",
+      "published_at": "2026-12-16T13:27:53.000Z",
+      "fetched_at": "2026-12-21T20:07:51.060Z",
+      "excerpt": "mistralai/NemoChonk-Flash-422B-A24B-Preview — image-text-to-text",
+      "source_ids": {
+        "hf_model_id": "mistralai/NemoChonk-Flash-422B-A24B-Preview"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "amazon/chronos-3-synth-large",
+      "canonical_url": "https://huggingface.co/amazon/chronos-3-synth-large",
+      "publisher": "amazon",
+      "published_at": "2026-12-18T09:17:51.000Z",
+      "fetched_at": "2026-12-21T20:07:51.060Z",
+      "excerpt": "amazon/chronos-3-synth-large — time-series-forecasting",
+      "source_ids": {
+        "hf_model_id": "amazon/chronos-3-synth-large"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "amazon/chronos-3-synth-base",
+      "canonical_url": "https://huggingface.co/amazon/chronos-3-synth-base",
+      "publisher": "amazon",
+      "published_at": "2026-12-18T09:17:42.000Z",
+      "fetched_at": "2026-12-21T20:07:51.060Z",
+      "excerpt": "amazon/chronos-3-synth-base — time-series-forecasting",
+      "source_ids": {
+        "hf_model_id": "amazon/chronos-3-synth-base"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "amazon/chronos-3-synth-small",
+      "canonical_url": "https://huggingface.co/amazon/chronos-3-synth-small",
+      "publisher": "amazon",
+      "published_at": "2026-12-18T09:17:31.000Z",
+      "fetched_at": "2026-12-21T20:07:51.060Z",
+      "excerpt": "amazon/chronos-3-synth-small — time-series-forecasting",
+      "source_ids": {
+        "hf_model_id": "amazon/chronos-3-synth-small"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "amazon/chronos-3-synth-mini",
+      "canonical_url": "https://huggingface.co/amazon/chronos-3-synth-mini",
+      "publisher": "amazon",
+      "published_at": "2026-12-18T09:17:22.000Z",
+      "fetched_at": "2026-12-21T20:07:51.060Z",
+      "excerpt": "amazon/chronos-3-synth-mini — time-series-forecasting",
+      "source_ids": {
+        "hf_model_id": "amazon/chronos-3-synth-mini"
+      },
+      "adapter": "hf-hub"
+    },
+    {
+      "headline": "amazon/chronos-3-synth-tiny",
+      "canonical_url": "https://huggingface.co/amazon/chronos-3-synth-tiny",
+      "publisher": "amazon",
+      "published_at": "2026-12-18T09:16:30.000Z",
+      "fetched_at": "2026-12-21T20:07:51.060Z",
+      "excerpt": "amazon/chronos-3-synth-tiny — time-series-forecasting",
+      "source_ids": {
+        "hf_model_id": "amazon/chronos-3-synth-tiny"
+      },
+      "adapter": "hf-hub"
+    }
+  ]
+}

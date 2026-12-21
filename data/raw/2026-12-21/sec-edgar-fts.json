@@ -1,0 +1,609 @@
+{
+  "adapter": "sec-edgar",
+  "source": "sec-edgar-fts",
+  "fetched_at": "2026-12-21T20:07:51.018Z",
+  "items": [
+    {
+      "headline": "8-K — Indaptus Therapeutics, Inc. (INDP)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1857044/000149315226057279/0001493152-26-057279-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "EX-10.4; items 1.01, 9.01; filed by Indaptus Therapeutics, Inc. (INDP)",
+      "source_ids": {
+        "edgar_accession": "0001493152-26-057279",
+        "edgar_cik": "0001857044",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1/A — Talyxor Corp",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2150122/000215012226000006/0002150122-26-000006-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "FORM S-1 AMENDMENT 1; filed by Talyxor Corp",
+      "source_ids": {
+        "edgar_accession": "0002150122-26-000006",
+        "edgar_cik": "0002150122",
+        "edgar_form": "S-1/A"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1/A — Londonla Inc.",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007620/0001477932-26-007620-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "FORM S-1/A; filed by Londonla Inc.",
+      "source_ids": {
+        "edgar_accession": "0001477932-26-007620",
+        "edgar_cik": "0002146369",
+        "edgar_form": "S-1/A"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Goodvision AI Holding Ltd (ALIS, GVAI, ALISR, ALISU)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226057073/0001493152-26-057073-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "EX-99.1; items 1.01, 1.02, 2.01, 2.03, 3.02, 3.03, 4.01, 5.01, 5.02, 5.03, 5.06, 7.01, 9.01; filed by Goodvision AI Holding Ltd (ALIS, GVAI, ALISR, ALISU)",
+      "source_ids": {
+        "edgar_accession": "0001493152-26-057073",
+        "edgar_cik": "0002026767",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,1.02,2.01,2.03,3.02,3.03,4.01,5.01,5.02,5.03,5.06,7.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1 — ConsumerDirect, Inc",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/0001493152-26-057132-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "S-1; filed by ConsumerDirect, Inc",
+      "source_ids": {
+        "edgar_accession": "0001493152-26-057132",
+        "edgar_cik": "0001569744",
+        "edgar_form": "S-1"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — CHAMPIONS ONCOLOGY, INC. (CSBR)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/771856/000162828026080560/0001628280-26-080560-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "EX-99.1; items 1.01, 8.01, 9.01; filed by CHAMPIONS ONCOLOGY, INC. (CSBR)",
+      "source_ids": {
+        "edgar_accession": "0001628280-26-080560",
+        "edgar_cik": "0000771856",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,8.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1 — Neksai Inc.",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2116411/000182912626013617/0001829126-26-013617-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "S-1; filed by Neksai Inc.",
+      "source_ids": {
+        "edgar_accession": "0001829126-26-013617",
+        "edgar_cik": "0002116411",
+        "edgar_form": "S-1"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Axiom Intelligence Acquisition Corp 1 (AXIN, AXINR, AXINU)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2057030/000121390026129877/0001213900-26-129877-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "FIRST AMENDMENT TO BUSINESS COMBINATION AGREEMENT, DATED AS OF DECEMBER 14, 2026, BY AND AMONG AXIOM INTELLIGENCE ACQUISITION CORP 1, TERRA QUANTUM AG AND MARKUS PFLITSCH, AS SHAREHOLDER REPRESENTATIVE; items 1.01, 7.01, 9.01; filed by Axiom Intelligence Acquisition Corp 1 (AXIN, AXINR, AXINU)",
+      "source_ids": {
+        "edgar_accession": "0001213900-26-129877",
+        "edgar_cik": "0002057030",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,7.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — StoneBridge Acquisition II Corp (APAC, APACR, APACU)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2043630/000143774926040058/0001437749-26-040058-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "EXHIBIT 99.1; items 1.01, 7.01, 9.01; filed by StoneBridge Acquisition II Corp (APAC, APACR, APACU)",
+      "source_ids": {
+        "edgar_accession": "0001437749-26-040058",
+        "edgar_cik": "0002043630",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,7.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Guidewire Software, Inc. (GWRE)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000086/0001528396-26-000086-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "EX-99.1; items 1.01, 2.03, 7.01, 8.01, 9.01; filed by Guidewire Software, Inc. (GWRE)",
+      "source_ids": {
+        "edgar_accession": "0001528396-26-000086",
+        "edgar_cik": "0001528396",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,2.03,7.01,8.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Jet.AI Inc. (JTAI)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1861622/000149315226056968/0001493152-26-056968-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "EX-99.1; items 1.01, 8.01, 9.01; filed by Jet.AI Inc. (JTAI)",
+      "source_ids": {
+        "edgar_accession": "0001493152-26-056968",
+        "edgar_cik": "0001861622",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,8.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — CLOUDASTRUCTURE, INC. (CSAI)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826009567/0001683168-26-009567-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "PRESS RELEASE; items 1.01, 3.02, 8.01, 9.01; filed by CLOUDASTRUCTURE, INC. (CSAI)",
+      "source_ids": {
+        "edgar_accession": "0001683168-26-009567",
+        "edgar_cik": "0001709628",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,3.02,8.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Glow Holdings, Inc. (GLOH)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826009584/0001683168-26-009584-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "PRESS RELEASE; items 1.01, 2.01, 3.02, 7.01, 9.01; filed by Glow Holdings, Inc. (GLOH)",
+      "source_ids": {
+        "edgar_accession": "0001683168-26-009584",
+        "edgar_cik": "0001114859",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,2.01,3.02,7.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1/A — Aura Consolidated Group, Inc.",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2055301/000162828026080508/0001628280-26-080508-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "S-1/A; filed by Aura Consolidated Group, Inc.",
+      "source_ids": {
+        "edgar_accession": "0001628280-26-080508",
+        "edgar_cik": "0002055301",
+        "edgar_form": "S-1/A"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — AppLovin Corp (APP)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "EX-2.1; items 1.01, 7.01, 9.01; filed by AppLovin Corp (APP)",
+      "source_ids": {
+        "edgar_accession": "0001193125-26-498548",
+        "edgar_cik": "0001751008",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,7.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Criteo S.A. (CRTO)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "EX-2.1; items 1.01, 8.01, 9.01; filed by Criteo S.A. (CRTO)",
+      "source_ids": {
+        "edgar_accession": "0001193125-26-498526",
+        "edgar_cik": "0001576427",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,8.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — WOLFSPEED, INC. (WOLF)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/895419/000119312526500457/0001193125-26-500457-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "8-K; items 1.01, 3.02, 8.01, 9.01; filed by WOLFSPEED, INC. (WOLF)",
+      "source_ids": {
+        "edgar_accession": "0001193125-26-500457",
+        "edgar_cik": "0000895419",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,3.02,8.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — RHYTHM PHARMACEUTICALS, INC. (RYTM)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1649904/000110465926137100/0001104659-26-137100-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "EXHIBIT 2.1; items 1.01, 8.01, 9.01; filed by RHYTHM PHARMACEUTICALS, INC. (RYTM)",
+      "source_ids": {
+        "edgar_accession": "0001104659-26-137100",
+        "edgar_cik": "0001649904",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,8.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "D — SmarterX, Inc.",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2168843/000216884326000001/0002168843-26-000001-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "FORM D; items 06B; filed by SmarterX, Inc.",
+      "source_ids": {
+        "edgar_accession": "0002168843-26-000001",
+        "edgar_cik": "0002168843",
+        "edgar_form": "D",
+        "edgar_items": "06B"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1 — Remix Therapeutics, Inc. (RMTX)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526501706/0001193125-26-501706-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "S-1; filed by Remix Therapeutics, Inc. (RMTX)",
+      "source_ids": {
+        "edgar_accession": "0001193125-26-501706",
+        "edgar_cik": "0001787297",
+        "edgar_form": "S-1"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1/A — Earlens Corp (EARS)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1490171/000119312526496491/0001193125-26-496491-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "S-1/A; filed by Earlens Corp (EARS)",
+      "source_ids": {
+        "edgar_accession": "0001193125-26-496491",
+        "edgar_cik": "0001490171",
+        "edgar_form": "S-1/A"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1/A — CoVolt Power, Inc.",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2131613/000119312526503441/0001193125-26-503441-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "S-1/A; filed by CoVolt Power, Inc.",
+      "source_ids": {
+        "edgar_accession": "0001193125-26-503441",
+        "edgar_cik": "0002131613",
+        "edgar_form": "S-1/A"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — McKinley Acquisition Corp (MKLY, MKLYR, MKLYU)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130284/0001213900-26-130284-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "SECURITIES PURCHASE AGREEMENT, DATED AS OF DECEMBER 14, 2026, BY AND AMONG SPACE-EYES, INC. KMS SOLUTIONS, LLC AND NOVATIONAL HOLDINGS, LLC; items 1.01, 1.02, 2.03, 3.02, 7.01, 8.01, 9.01; filed by McKinley Acquisition Corp (MKLY, MKLYR, MKLYU)",
+      "source_ids": {
+        "edgar_accession": "0001213900-26-130284",
+        "edgar_cik": "0002067592",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,1.02,2.03,3.02,7.01,8.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1 — Quantum Space, Inc. (QSPC, QSPC-WT)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026131070/0001213900-26-131070-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "REGISTRATION STATEMENT; filed by Quantum Space, Inc. (QSPC, QSPC-WT)",
+      "source_ids": {
+        "edgar_accession": "0001213900-26-131070",
+        "edgar_cik": "0002145371",
+        "edgar_form": "S-1"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Madison Air Solutions Corp (MAIR)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2098430/000162828026080237/0001628280-26-080237-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "EX-99.1; items 1.01, 2.01, 2.03, 7.01, 9.01; filed by Madison Air Solutions Corp (MAIR)",
+      "source_ids": {
+        "edgar_accession": "0001628280-26-080237",
+        "edgar_cik": "0002098430",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,2.01,2.03,7.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1 — Our Bond, Inc. (OBAI)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226056865/0001493152-26-056865-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "S-1; filed by Our Bond, Inc. (OBAI)",
+      "source_ids": {
+        "edgar_accession": "0001493152-26-056865",
+        "edgar_cik": "0001756064",
+        "edgar_form": "S-1"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1/A — Our Bond, Inc. (OBAI)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226057180/0001493152-26-057180-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "S-1/A; filed by Our Bond, Inc. (OBAI)",
+      "source_ids": {
+        "edgar_accession": "0001493152-26-057180",
+        "edgar_cik": "0001756064",
+        "edgar_form": "S-1/A"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Cornerstone Building Brands, Inc.",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/883902/000110465926139282/0001104659-26-139282-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "EXHIBIT 99.2; items 1.01, 2.03, 5.02, 8.01, 9.01; filed by Cornerstone Building Brands, Inc.",
+      "source_ids": {
+        "edgar_accession": "0001104659-26-139282",
+        "edgar_cik": "0000883902",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,2.03,5.02,8.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1/A — ELT Design Holdings Ltd",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2088223/000208822326000006/0002088223-26-000006-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "S-1/A; filed by ELT Design Holdings Ltd",
+      "source_ids": {
+        "edgar_accession": "0002088223-26-000006",
+        "edgar_cik": "0002088223",
+        "edgar_form": "S-1/A"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Soluna Holdings, Inc (SLNH, SLNHP)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226057244/0001493152-26-057244-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "8-K; items 1.01, 3.02, 8.01, 9.01; filed by Soluna Holdings, Inc (SLNH, SLNHP)",
+      "source_ids": {
+        "edgar_accession": "0001493152-26-057244",
+        "edgar_cik": "0000064463",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,3.02,8.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1 — Diagonal Therapeutics, Inc.",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2153984/000119312526503343/0001193125-26-503343-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "S-1; filed by Diagonal Therapeutics, Inc.",
+      "source_ids": {
+        "edgar_accession": "0001193125-26-503343",
+        "edgar_cik": "0002153984",
+        "edgar_form": "S-1"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Cars.com Inc. (CARS)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/0001193125-26-504359-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "EX-2.1; items 1.01, 7.01, 9.01; filed by Cars.com Inc. (CARS)",
+      "source_ids": {
+        "edgar_accession": "0001193125-26-504359",
+        "edgar_cik": "0001683606",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,7.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Navitas Semiconductor Corp (NVTS)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1821769/000110465926137088/0001104659-26-137088-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "EXHIBIT 99.2; items 1.01, 7.01, 9.01; filed by Navitas Semiconductor Corp (NVTS)",
+      "source_ids": {
+        "edgar_accession": "0001104659-26-137088",
+        "edgar_cik": "0001821769",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,7.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K/A — FORUM MARKETS Inc (FRMM)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1690080/000121390026129686/0001213900-26-129686-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "AMENDMENT NO. 1 TO FORM 8-K; items 1.01, 1.02, 9.01; filed by FORUM MARKETS Inc (FRMM)",
+      "source_ids": {
+        "edgar_accession": "0001213900-26-129686",
+        "edgar_cik": "0001690080",
+        "edgar_form": "8-K/A",
+        "edgar_items": "1.01,1.02,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Data Storage Corp (DTST)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1419951/000173112226001536/0001731122-26-001536-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "EXHIBIT 99.1; items 1.01, 3.02, 7.01, 9.01; filed by Data Storage Corp (DTST)",
+      "source_ids": {
+        "edgar_accession": "0001731122-26-001536",
+        "edgar_cik": "0001419951",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,3.02,7.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "D — OVERLAND AI INC.",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2001954/000200195426000005/0002001954-26-000005-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "FORM D; items 06B; filed by OVERLAND AI INC.",
+      "source_ids": {
+        "edgar_accession": "0002001954-26-000005",
+        "edgar_cik": "0002001954",
+        "edgar_form": "D",
+        "edgar_items": "06B"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "D — OVERLAND AI INC.",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2001954/000200195426000006/0002001954-26-000006-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "FORM D; items 06B; filed by OVERLAND AI INC.",
+      "source_ids": {
+        "edgar_accession": "0002001954-26-000006",
+        "edgar_cik": "0002001954",
+        "edgar_form": "D",
+        "edgar_items": "06B"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "D/A — Situational Awareness Partners LP",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2038540/000093583626000677/0000935836-26-000677-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "FORM D/A; items 06C, 3C, 3C.7; filed by Situational Awareness Partners LP",
+      "source_ids": {
+        "edgar_accession": "0000935836-26-000677",
+        "edgar_cik": "0002038540",
+        "edgar_form": "D/A",
+        "edgar_items": "06C,3C,3C.7"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — FARADAY FUTURE INTELLIGENT ELECTRIC INC. (FFAI)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1805521/000121390026129742/0001213900-26-129742-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "PRESS RELEASE DATED DECEMBER 15, 2026; items 1.01, 3.02, 8.01, 9.01; filed by FARADAY FUTURE INTELLIGENT ELECTRIC INC. (FFAI)",
+      "source_ids": {
+        "edgar_accession": "0001213900-26-129742",
+        "edgar_cik": "0001805521",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,3.02,8.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — TRIMBLE INC. (TRMB)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/864749/000086474926000125/0000864749-26-000125-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "EX-10.2; items 1.01, 7.01, 9.01; filed by TRIMBLE INC. (TRMB)",
+      "source_ids": {
+        "edgar_accession": "0000864749-26-000125",
+        "edgar_cik": "0000864749",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,7.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "D/A — Situational Awareness Offshore LP",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2048430/000093583626000676/0000935836-26-000676-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "fetched_at": "2026-12-21T20:07:56.562Z",
+      "excerpt": "FORM D/A; items 06C, 3C, 3C.7; filed by Situational Awareness Offshore LP",
+      "source_ids": {
+        "edgar_accession": "0000935836-26-000676",
+        "edgar_cik": "0002048430",
+        "edgar_form": "D/A",
+        "edgar_items": "06C,3C,3C.7"
+      },
+      "adapter": "sec-edgar"
+    }
+  ]
+}
