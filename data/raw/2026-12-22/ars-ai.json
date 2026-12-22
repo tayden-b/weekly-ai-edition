@@ -1,0 +1,49 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "ars-ai",
+  "fetched_at": "2026-12-22T17:53:59.397Z",
+  "items": [
+    {
+      "headline": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "canonical_url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "publisher": "Ars Technica",
+      "published_at": "2026-12-18T16:33:45.000Z",
+      "fetched_at": "2026-12-22T17:54:00.353Z",
+      "excerpt": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "source_ids": {
+        "rss_guid": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+        "newsroom_feed": "ars-ai"
+      },
+      "categories": [
+        "AI",
+        "Google",
+        "Artificial Intelligence",
+        "gemini",
+        "google"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "canonical_url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "publisher": "Ars Technica",
+      "published_at": "2026-12-16T17:49:10.000Z",
+      "fetched_at": "2026-12-22T17:54:00.353Z",
+      "excerpt": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+      "source_ids": {
+        "rss_guid": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+        "newsroom_feed": "ars-ai"
+      },
+      "categories": [
+        "AI",
+        "Google",
+        "Policy",
+        "ai in schools",
+        "ai search",
+        "Artificial Intelligence",
+        "google"
+      ],
+      "adapter": "newsroom-rss"
+    }
+  ]
+}

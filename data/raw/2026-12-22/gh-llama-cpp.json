@@ -1,0 +1,1905 @@
+{
+  "adapter": "github-releases",
+  "source": "gh-llama-cpp",
+  "fetched_at": "2026-12-22T17:53:59.397Z",
+  "items": [
+    {
+      "headline": "b13623",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13623",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-22T17:35:53Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vulkan: optimize FA for Linux Intel B70 (#35083) * vulkan: optimize Flash Attention for Intel B70 on linux * fix spill from small matmul tile * fix further spills, cleanup debug flags * fix xe condition * fix shmem checks * fix small tile condition * unify shader paths * remove",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13623"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13614",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13614",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-22T17:12:58Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: look for the Adreno kernel library next to the backend first (#35471) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/85314400> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13614"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13611",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13611",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-22T16:59:33Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> CUDA: allow non contiguous src0 in IM2COL (#35469) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/85307317> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13611"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13608",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13608",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-22T16:40:26Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> fit : measure DFlash draft contexts, keep the draft ubatch in --moe-cache-fit (#35189) * fit : measure a paired draft context with the context of its target --fit and --moe-cache-fit measure the draft context by creating it alone, without allocating. The context of a draft model that",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13608"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13605",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13605",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-22T15:58:37Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> CUDA: use mma data layout for dp4a MMQ (#35431) * CUDA: use mma data layout for dp4a MMQ * unify mma + dp4a functions * refactor * remove D2S6 MMQ src1 layout * Use GCN on CDNA if GGML_HIP_NO_MMQ_MFMA * Remove GGML_HIP_NO_MFMA </details> **Website:** - <https://llama.app>",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13605"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13604",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13604",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-22T11:45:41Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vulkan : enable multi_add fusion without RTE fp16 support (#34494) Assisted-by: Claude </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/85150501> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13604"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13603",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13603",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-22T11:08:59Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> models: minimax-01: reject full_attention_interval=0 (divide-by-zero on GGUF load) (#35489) Assisted-by: Muse Code Co-authored-by: richwomanbtc <richwomanbtc@users.noreply.github.com> </details> **Website:** - <https://llama.app> **Attestations:** -",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13603"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13602",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13602",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-22T10:06:46Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> llama : accept ACCEL devices for CPU layers in the fused op probe (#35519) Signed-off-by: Aaron Teo <aaron.teo1@ibm.com> </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/85102531> **macOS/iOS:** - [macOS Apple",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13602"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13599",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13599",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-22T08:47:19Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vulkan: enable the Xe flash attention prefill path on Alchemist dGPUs (#34423) * vulkan: enable the Xe flash attention prefill path on Alchemist dGPUs * clean up code and comments, add mask flag to xe fa key --------- Co-authored-by: Ruben Ortlam <rortlam@redhat.com> </details>",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13599"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13598",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13598",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-22T05:59:07Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> metal : remove MetalKit framework from ggml-metal (#34287) This commit removes the MetalKit framework from the ggml-metal backend. The motivation for this is that nothing from MetalKit is used in the backend as far as I can tell. </details> **Website:** - <https://llama.app>",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13598"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13597",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13597",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-22T04:25:03Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> cuda : tile ssm_conv_state fusion along tokens for prompt batches (#34386) Assisted-by: YouCoded Assistant </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/84975031> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13597"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13595",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13595",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-22T02:38:13Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl : route Q4_0 and Q8_0 views through dequant-to-f16 in MUL_MAT (#35441) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/84938442> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13595"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13594",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13594",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-22T02:25:24Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl : follow view_src in Q4_0 and Q8_0 get_tensor (#35439) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/84932885> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13594"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13593",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13593",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-22T02:10:22Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: add MoE q4_1/q5_0/q5_1/q5_k dp4a bin kernels' host side changes (#33640) The bin kernels will be added in the coming QPM releases. </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/84926668> **macOS/iOS:** -",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13593"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13591",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13591",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-22T01:53:47Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl : cache flash-attention programs on disk (#31484) * opencl : cache flash-attention programs on disk * opencl : remember flash-attention work-group rejections A kernel that compiles and then fails its work-group check (\"will fall back\") was rebuilt on every launch. Record that",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13591"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13590",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13590",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-22T01:28:26Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: support contiguous f32 leaky relu (#34465) Refs #14909 Assisted-by: ChatGPT Co-authored-by: huadeng408 <172122604+huadeng408@users.noreply.github.com> </details> **Website:** - <https://llama.app> **Attestations:** -",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13590"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13589",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13589",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-22T01:07:36Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> webgpu : expose all compatible adapters as separate devices (#34298) Assisted-by: Antigravity </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/84903041> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13589"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13588",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13588",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-22T00:42:07Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> common : keep user config in ~/.config/llama and llama's own files in ~/.llama (#35229) * common : keep user config in ~/.config/llama and llama's own files in ~/.llama config.ini moves out of ~/.config/llama.cpp the first time a tool starts. The service writes its files to ~/.llama",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13588"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13586",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13586",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-22T00:05:45Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> chat : refactor chat parsers into `common_chat_dialect` with reasoning effort caps (#35332) * chat : allow dialects to define supported reasoning effort levels * chat : hoist static dialect structs and clean up caps ordering * chat : convert common_chat_dialect to OOP base class *",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13586"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13584",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13584",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-21T21:23:16Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> ggml: name split host weight copies <backend>#<weight>#s<split> (#34482) Since #33256 the per-split copies of host weights are named s<split>#<backend>#<weight>. Eval callbacks that read the weight name between the first two '#' get the backend name instead: llama-imatrix with",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13584"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13583",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13583",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-21T20:42:59Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> moe-cache : avoid double-counting speculative pages on Apple (#34961) * llama : avoid double-counting speculative pages in Apple MoE cache memory check On macOS and iOS, vm_statistics64.free_count already includes vm_statistics64.speculative_count (see <mach/vm_statistics.h>).",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13583"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13581",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13581",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-21T17:59:56Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> server : use the language of /v1/audio/transcriptions for Qwen3-ASR (#34309) * server : use the language of /v1/audio/transcriptions for Qwen3-ASR Assisted-by: Claude * server : always continue the Qwen3-ASR language prefix Assisted-by: Claude * server : do not force the Qwen3-ASR",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13581"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13580",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13580",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-21T17:23:50Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> chat : token aware muse glimmer/spark parser (#35283) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/84716644> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13580"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13579",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13579",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-21T17:09:49Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vulkan: fix BF16 matmul CI regressions (#35244) * vulkan: fix BF16 matmul CI regressions Restrict fused MoE chains to F32 intermediates and output. Brace the matmul push-constant union initializers for Clang. Assisted-by: Codex * vulkan: check batch alignment for F16 and BF16 matmul",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13579"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13578",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13578",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-21T16:12:26Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> llama : remove redundant DFlash2 copies and repeats (#35371) Replace temporary contiguous copies with strided tensor views in DFlash2 convolution. Use GGML broadcasting for selector operations instead of explicitly repeating tensors, reducing temporary allocations, memory traffic,",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13578"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13576",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13576",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-21T15:47:44Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> llama : keep the K/V of sparse attention layers in a mapped file (--kv-offload-dir) (#34174) * llama : generalize --kv-offload-dir to sparse attention via kv_rows Rebase onto master and move the CPU raw-byte row gather out of qwen4exp into the common kv_rows path in build_attn_mha: -",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13576"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13574",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13574",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-21T15:24:57Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vocab : split digits individually for DeepSeek LLM (#35304) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/84660035> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13574"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13572",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13572",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-21T14:14:47Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vocab : fix AFMOE, SUPERBPE, TINY_AYA and LAGUNA pre-tokenization (Laguna based on #30996 by @tkran2) (#35303) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/84626881> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13572"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13571",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13571",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-21T14:01:37Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> server : guard router requests against eviction and separate child cleanup from model status (#35268) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/84620212> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13571"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13569",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13569",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-21T13:10:16Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> cuda : fix nvcc build with GCC AMX intrinsics (#34991) Assisted-by: Codex Co-authored-by: Christoph Schmidt-Hieber <1213633+neurodroid@users.noreply.github.com> </details> **Website:** - <https://llama.app> **Attestations:** -",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13569"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13568",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13568",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-21T12:54:48Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> ggml : forward graph_optimize through meta backend (#35367) * ggml : forward graph_optimize through meta backend Forward graph_optimize from ggml_backend_meta to the underlying simple backend when all wrapped simple backends share the same implementation. Two supporting changes in",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13568"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13566",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13566",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-21T12:42:00Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> CUDA : fix internal ops crash on older drivers, unify runtime and version handling (#35378) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/84586435> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13566"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13565",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13565",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-21T09:43:39Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> CUDA: add a mul_mat path for very small K (#35314) * CUDA: add a mul_mat path for very small K Assisted-by: Claude Opus 5.5 * CUDA: small-K mul_mat review nits test-backend-ops ran n = 100003 for every weight type, K and M. These 45 cases took most of the time of the new cases. One",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13565"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13563",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13563",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-21T08:15:59Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> Add MoE Cache Warmup (#35301) Adds a warmup to populate the MoE cache during model load. Enabled by default, disabled with `env LLAMA_MOE_CACHE_WARMUP=0` Prevents first requests from prompt processing with empty cache, improving E2E TTFT significantly with longer prompts.",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13563"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13562",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13562",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-21T06:56:56Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: spread the decode GEMV workgroups over the resident slots (#35326) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/84439575> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13562"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13561",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13561",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-21T06:40:53Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: add MUL_MAT_ID support for IQ experts, with an int8 dot prefill GEMM for iq4_xs (#34622) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/84434418> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13561"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13560",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13560",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-21T06:18:50Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl : use output offset for Q5 noshuffle GEMM for Adreno (#35278) Pass the destination buffer and byte offset to the Q5_0 and Q5_1 GEMMs. This lets each broadcast batch write to its own view, even when the view starts between valid OpenCL sub-buffer origins. Assisted-by: Codex",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13560"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13559",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13559",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T22:18:50Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> model : add Quark (QuarkForCausalLM) (#34041) * model : add Quark (QuarkForCausalLM) Quark is a 16-layer hybrid: 12 local layers that blend sliding-window attention (window 256, per-head sinks) with a gated short convolution, and 4 global GQA layers. Values of every layer get a gated",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13559"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13558",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13558",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T21:47:30Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: perf optimization, int8 attention scores for head 512, shared score work at head 256 on Adreno 850 (#35324) * opencl: int8 attention scores for head 512 in the coopmat flash-attention prefill Head 512 with f16 K/V (the global layers of gemma-4 E4B) stayed on the generic",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13558"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13557",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13557",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T21:32:07Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: gated delta net chunked prefill and recurrent-cache fusions, mamba2 ssm_scan row fold (#30183) * opencl: chunkwise gated delta net prefill and mamba2 ssm_scan row fold * opencl: write the gated_delta_net state snapshots straight into the recurrent cache * opencl: read the",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13557"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13556",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13556",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T21:11:42Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl : use 32-bit transpose when restoring Q4_0 bin-kernel weights (#35298) Assisted-by: Antigravity </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/84291863> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13556"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13555",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13555",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T20:51:28Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: treat Adreno 850 with an unparsed compiler version as E17 (#30555) Newer Adreno 850 drivers report the compiler as a changelist (\"OpenCL 3.0 QUALCOMM build: 900.0 Compiler 7327125/3\") instead of \"E17.51.xx\". get_adreno_cl_compiler_version() cannot parse that, so the device",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13555"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13554",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13554",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T20:33:01Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: fuse the residual add into the following rms_norm * w (#30184) Every pre-norm in a transformer block is add(residual) -> rms_norm -> mul(w), and the add ran as its own dispatch. Fold it into the norm: one kernel writes s = a + b (still the residual stream) and y = rmsnorm(s)",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13554"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13552",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13552",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T20:14:44Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> hexagon: utilize a ggml toolchain manifest (#34965) * feat(hexagon): consume the ggml toolchain manifest Keep Hexagon SDK and Android container selection with the integrated ggml backend. Share metadata discovery and actual compiler validation between setup tooling, build scripts,",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13552"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13551",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13551",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T19:56:37Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> CUDA: MMQ re-quant iq2_s to q8_0 on load (#35307) * cuda: re-quantize IQ2_S to Q8_0 on load for MMQ MMA path * cuda: use c=2 (exact max sub-block) for IQ2_S Q8_0 repacking </details> **Website:** - <https://llama.app> **Attestations:** -",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13551"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13550",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13550",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T18:16:26Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> ggml-cuda : simplify MMVQ kernel launches (#35142) Compute the grid and block dimensions once and pass the kernel arguments through a single launch site. Share the fusion check with the multi-token MoE path and keep the existing small-K and GB10 specializations. Assisted-by: Codex",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13550"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13549",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13549",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T17:21:14Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> model : default GPT-NeoX to GELU_ERF and save/load hidden activation metadata (#33441) * default gpt-neox to gelu_erf and save/load hidden activation metadata * add warning </details> **Website:** - <https://llama.app> **Attestations:** -",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13549"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13548",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13548",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T14:22:49Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> CUDA: MMQ re-quant iq2_xs to q8_0 on load (#35243) * cuda: re-quantize IQ2_XS to Q8_0 on load for MMQ MMA path * cuda: document IQ2_XS byte permutation data layout in MMQ * cuda: use c=2 (exact max sub-block) for IQ2_XS Q8_0 repacking </details> **Website:** - <https://llama.app>",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13548"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13547",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13547",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T12:57:58Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> CUDA: add __launch_bounds__ to rms_norm_f32 (#34667) * CUDA: add __launch_bounds__ to rms_norm_f32 rms_norm_f32 is launched with up to 1024 threads per block, but without __launch_bounds__ the compiler does not limit register usage. On sm_50 some 1024-thread instantiations use 72",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13547"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13546",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13546",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T12:40:49Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: flash attention using on-chip global mem for Adreno (#34784) * opencl: add flash attention prefill in on-chip global memory One kernel runs the whole prefill and keeps its state in on-chip global memory. It takes large F16 KV batches on Adreno A8X and X2E, other calls use the",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13546"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13545",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13545",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T12:23:50Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: flash-attention optimization, using co-operative matrix engine with int8 for attention score for Adreno 850 (#35277) * opencl: keep Q4_K in the plain layout when the coopmat GEMM is loaded Loading the Adreno 850 coopmat GEMM moved Q4_K weights to the binary layout, so decode",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13545"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13544",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13544",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T12:10:15Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl : fix unused ids_aligned warning when Adreno kernels are disabled (#35269) Assisted-by: Codex </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/84176801> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13544"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13543",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13543",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T11:47:00Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: fix the IM2COL BF16 issue and a few others in the current test-backend-ops for OpenCL (#35265) * opencl: decline IM2COL with a result type other than F16/F32 test-backend-ops now asks for a BF16 IM2COL result. supports_op took every IM2COL and the kernel asserted on the",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13543"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13542",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13542",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T11:29:55Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> metal: add TQ1_0 ternary matmul support (#35093) Co-authored-by: staccDOTsol <22843601+staccDOTsol@users.noreply.github.com> </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/84168728> **macOS/iOS:** - [macOS Apple",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13542"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13541",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13541",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T11:13:41Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> metal : copy transposed sources in tiles (#34426) * metal : copy transposed sources in tiles A source that is contiguous along dim 1, as in ggml_cont(ggml_transpose(x)), goes through the regular copy kernel with strided reads. For f32/f16 sources and destinations, copy it through a",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13541"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13540",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13540",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T11:00:45Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> metal: require contiguous inputs for CONV_TRANSPOSE_1D in supports_op (#35121) * metal: require contiguous inputs for CONV_TRANSPOSE_1D in supports_op The Metal CONV_TRANSPOSE_1D kernel asserts that both inputs are contiguous, but supports_op returned true for non-contiguous tensors,",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13540"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13539",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13539",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T10:44:28Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: speculative decoding verify path on X2 Elite and Adreno A8X (#35161) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/84159943> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13539"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13538",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13538",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T10:24:56Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> llama : check draft devices for DFlash feature buffer access (#35226) Exclude backends added only for ctx_other from the row access check. Otherwise the scheduler can copy the full target feature buffer to the draft device before gathering the requested rows. Assisted-by: OpenAI",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13538"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13537",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13537",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T10:09:20Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> sycl: add pragma to suppress compiler warning (#35186) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/84151322> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13537"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13536",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13536",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T09:51:56Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: perf optimization for the decode GEMVs (q4_0 / q4_K split-K, tiled q4_K / q6_K heads, f16 GEMV for f32 weights) (#35166) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/84147865> **macOS/iOS:** - [macOS",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13536"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13535",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13535",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T09:38:26Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> mtmd : transfer embeddings directly to llama_batch_ext (#35055) * llama : allow adding embedding rows from a tensor to llama_batch_ext * mtmd : transfer encoded embeddings directly to llama_batch_ext * mtmd : avoid graph reallocations with device embeddings and pass decoded ranges to",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13535"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13534",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13534",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T09:22:09Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: perf optimization for the multi-query flash-attention decode: GQA ratio 3 at head size 128, K through an image on the X2E (#34503) * opencl: take the multi-query flash-attention decode for GQA ratio 3 at head size 128 Llama-3.2-3B (24 Q heads over 8 KV heads) fell through to",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13534"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13533",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13533",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T09:06:10Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: coopmat based flash attention on Adreno 850 (#35149) * opencl: keep Q4_K in the plain layout when the coopmat GEMM is loaded Loading the Adreno 850 coopmat GEMM moved Q4_K weights to the binary layout, so decode ran the binary GEMV and lost the fused gate/up/GLU GEMV:",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13533"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13532",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13532",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T08:50:40Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: improve coopmat GEMMs for Adreno 850 (Q4_K plain layout, attention KQ/KQV, faster MoE) (#35146) * opencl: keep Q4_K in the plain layout when the coopmat GEMM is loaded Loading the Adreno 850 coopmat GEMM moved Q4_K weights to the binary layout, so decode ran the binary GEMV",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13532"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13531",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13531",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T08:38:13Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vocab : fix Unicode case splitting for GPT4O and TEKKEN (#35163) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/84132290> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13531"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13530",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13530",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T08:19:03Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> metal : add BF16 operator support (#33989) * metal : add BF16 support to the unary ops (UNARY, SQR, SQRT, SIN, COS, LOG) The unary kernels are already templated on the element type and compute in F32, with bf16 instantiations in place since the SCALE BF16 work. Accept BF16 in",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13530"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13529",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13529",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T08:03:38Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> cuda: upcast Q3_K to Q8_0 on load for MMQ MMA path (#35144) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/84126088> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13529"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13528",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13528",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T07:02:44Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> llama : validate pooling_type read from GGUF (#35171) * llama : validate pooling_type read from GGUF Assisted-by: Claude * llama : do not save an unspecified pooling type Assisted-by: Claude </details> **Website:** - <https://llama.app> **Attestations:** -",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13528"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13527",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13527",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-20T06:37:34Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vulkan: avoid 8-bit vector pack/unpack, which miscompiles on multiple Qualcomm Adreno GPUs (#30821) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/84112035> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13527"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13526",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13526",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T22:41:55Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> CUDA: group the Q heads for the indexed bias in the mma FA kernel on Turing and newer (#33995) * CUDA: group the Q heads for the indexed bias in the mma FA kernel on Turing and newer * CUDA: wrap padded Q heads with fastmodulo instead of copying the bias and sinks * CUDA: pass ne12",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13526"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13525",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13525",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T19:33:49Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> ggml : fix 1 + erf cancellation in the exact GELU (#35117) * ggml : fix 1 + erf cancellation in the exact GELU Assisted-by: Claude Opus 5 * ggml : take erfcf only in the cancelling tail erfcf costs 1.27x erff in this loop, which makes a FFN layer 10-13% slower on CPU. The",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13525"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13524",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13524",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T19:14:16Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> CUDA: MMQ re-quant of q2_k to q8_0 on load (#35103) * cuda: convert Q2_K to Q8_0 on load for MMQ MMA path * hip: use ggml_hip_perm for Q2_K MMQ tile load to avoid scratch spills * hip: always prefer MMQ for Q2_K on MFMA and WMMA * cuda: optimize Q2_K to Q8_0 tile load with Q8.8",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13524"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13523",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13523",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T17:43:34Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vulkan: support MUL_MAT/MUL_MAT_ID with bfloat16 activations/dst and bfloat16 SET_ROWS (#34878) * vulkan: add mat-vec bfloat16 activation + output support * support bfloat16 output for MUL_MAT and MUL_MAT_ID * support bfloat16 activations in mmq * support scaled matmul with bfloat16",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13523"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13522",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13522",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T17:18:45Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vulkan: fused MoE expert kernels (gate+up, down + expert sum) (#33745) * vulkan: fused MoE expert kernels (gate+up, down + expert sum) New shader mul_mat_vec_moe.comp for MoE decode, for any weight type with dequantize4, with its own block layouts for q4_K, q5_K and q6_K: -",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13522"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13521",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13521",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T16:58:09Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vulkan: capture and reuse command buffers (#34011) * vulkan: reuse recorded command buffers for repeated graphs Port of PR 24720 (command buffer reuse) onto current master. The second graph_compute of a graph is captured into reusable command buffers, and later calls with the same",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13521"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13520",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13520",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T16:43:39Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> Vulkan : Fails the graph when device is lost instead of aborting (#27183) * Vulkan : Fails the graph when device is lost instead of aborting Assisted-by: Fable 5.2 on OpenCode * vulkan : log the device loss only once Assisted-by: Fable 5.2 on OpenCode * vulkan : handle device loss in",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13520"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13519",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13519",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T16:27:45Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> model: avoid redundant SWA ggml_cont copies in inkling2 (#35177) Signed-off-by: (っ◔◡◔)っ ♥ VARIEN ♥ <webmaster@antimeme.io> </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/83942362> **macOS/iOS:** - [macOS Apple",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13519"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13518",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13518",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T16:01:37Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> models : enable NemoChonk recurrent rollback (#35206) * models : enable NemoChonk recurrent rollback Assisted-by: dsh:llama.cpp/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF (RTX 5090 32GB, DDR5 128GB) * models : add rs_replay follow-up TODO Assisted-by:",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13518"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13517",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13517",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T14:58:26Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> server: drop u8path() (#35218) The app manifest selects UTF-8 as the process code page on Windows, so a std::string converts to a path directly, as in the rest of the server. </details> **Website:** - <https://llama.app> **Attestations:** -",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13517"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13516",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13516",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T14:41:46Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> llama: re-create the KV cache when flash attention resolves to disabled (performance and layout bug) (#26460) * context : recreate the memory with transposed V when auto flash attention resolves to disabled * context : tie the memory recreate to the flash attention resolve",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13516"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13515",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13515",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T14:25:25Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> server : report allocated n_ctx as context_length in router /v1/models (#34276) * server : report allocated n_ctx as context_length in router /v1/models In router mode, the top-level context_length of a loaded model was set to n_ctx_train (the trained maximum) instead of the",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13515"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13514",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13514",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T13:54:20Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> mtmd : use BF16 accumulation in the muse-glimmer graph (#35195) Assisted-by: Claude Co-authored-by: WitcherWanderer <335518446+WitcherWanderer@users.noreply.github.com> </details> **Website:** - <https://llama.app> **Attestations:** -",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13514"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13513",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13513",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T13:33:28Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vulkan: optimize scalar flash_attn for AMD RDNA (#34153) * vulkan: optimize scalar flash_attn for discrete AMD RDNA Assisted-by: Gemini * vulkan: drop !uma guard on RDNA scalar flash_attn tuning * vulkan: run shmem check on RDNA scalar FA tuning and deduplicate V load Assisted-by:",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13513"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13512",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13512",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T13:16:32Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vulkan: keep Q2_K mul_mat_vecq on the per-column path (#34335) Assisted-by: Claude </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/83903057> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13512"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13511",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13511",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T13:03:18Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vulkan: optimize small im2col rows (#34171) * vulkan: faster im2col for small IC*KH*KW When IC*KH*KW < 512, an im2col workgroup covers 512 consecutive values of an output row instead of the values of one output position. Before, the qwen4exp PLE conv (IC*KH*KW = 4) used one workgroup",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13511"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13510",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13510",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T12:51:23Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vulkan: check batch offset alignment in the cm2 matmul fast path (#34424) The cm2 fast path uses 16-byte aligned loads for f16/f32 A and for B. It checks that the row strides are multiples of 8 elements, but not the batch offsets. A batched A view with an odd batch stride then loses",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13510"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13509",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13509",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T12:38:19Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> mtmd : fix Muse Glimmer video frame sampling to match Transformers (#35170) Sample each half from its nearest endpoint in float32 and keep the last index exact. Clamp single-frame inputs after temporal rounding. Leave Qwen3VL and LFM3 rounding unchanged. Assisted-by: OpenAI Codex",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13509"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13508",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13508",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T12:23:45Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vulkan : add narrow-N tile configs (#34507) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/83892665> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13508"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13507",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13507",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T12:03:49Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vulkan: separate the codegen branch labels with semicolons (#35034) The label of a generated epilogue with branches listed the branches with commas, like MUL_MAT+RESHAPE+[CONT+ADD,CONT,x]. test-fusion writes these labels into its CSV baseline, and its reader splits each line at every",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13507"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13506",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13506",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T11:47:44Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vulkan: grow FA scratch buffer in larger steps (#34871) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/83886528> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13506"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13505",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13505",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T11:24:42Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> tests: use the MUL_MAT low-precision tolerances for MUL_MAT_EPILOGUE (#34955) The f8_e4m3 MUL_MAT_EPILOGUE cases with n=5 failed in 19 of 20 runs on Vulkan (RTX 5090 and RTX 4070), with NMSE 5.2e-4 to 7e-4 against the 5e-4 limit. With fp8 cooperative matrix support and a weight",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13505"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13504",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13504",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T10:06:15Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl : fix group norm fusion and partial groups (#35169) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/83867658> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13504"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13502",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13502",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T09:28:32Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> CUDA: few-row MMQ for MXFP4 (#34768) Assisted-by: Gemini 4 Neon </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/83860281> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13502"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13501",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13501",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T08:50:19Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vocab : initialize regex match outputs (#35193) Assisted-by: dsh:llama.cpp/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF (RTX 5090 32GB, DDR5 128GB) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/83852602>",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13501"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13494",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13494",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T02:29:50Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> webgpu : enable tuning wg_size for MMVQ path (#33423) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/83779821> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13494"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13492",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13492",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T01:50:11Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> sycl : add to support bf16 in GEMV and support permuted tensors of fp16 and bf16 (#34671) Co-authored-by: Neo <na@example.com> </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/83771194> **macOS/iOS:** - [macOS Apple",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13492"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13491",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13491",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T01:35:21Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> add debug var GGML_SYCL_ENABLE_COMMU_FAST to disable commu_fast method in -sm tensor case (#33609) Co-authored-by: Neo <na@example.com> </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/83768044> **macOS/iOS:** -",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13491"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13489",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13489",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-19T01:04:03Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> model : support Glimmer 1.5 vision and video (mtmd + converter) (#35153) Adds the muse-glimmer-1.5 projector type: row-major ij position encoding for images, and video support with exact pt=2 temporal patch embedding (v.patch_embd.weight and v.patch_embd.weight.1) plus pre-shuffle",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13489"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13468",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13468",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-18T22:00:33Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> jinja : fix dictsort to return list of tuples (#35099) * dictsort sanity test * dictsort returns a list of tuples </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/83701362> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13468"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13467",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13467",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-18T18:56:35Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> tests : split test-backend-ops into one file per op group (#35075) * tests : split test-backend-ops into one file per op group tests/test-backend-ops.cpp is split into tests/test-backend-ops/: common.h (helpers and test_case), gemm.cpp, conv.cpp, attention.cpp, recurrent.cpp,",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13467"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13465",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13465",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-18T16:37:13Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> ggml-hip : compress the embedded device code by default (#35094) The release build for 23 GPU targets embeds ~2.1 GB of uncompressed device code in .hip_fatbin, which lld places between .rodata and .text. Since #33180 added the bias_indexed FA MMA f16 variants this grew past the +-2",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13465"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13435",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T19:03:14Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> common : add --moe-cache-fit to pick the MoE cache arguments (#34318) * common : add --moe-cache-fit to pick the MoE cache arguments - common_moe_cache_fit sets the arguments that are not given, before the params become model and context params and before --fit: the experts kept in",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13435"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13433",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13433",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T18:46:39Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> models: add Aion Instruct support (#34205) * Aion Instruct model conversion. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f * Aion Instruct model runtime. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f * Aion Instruct",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13433"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13432",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13432",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T18:27:43Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> cuda, ggml : fix compiler warnings (#34896) * cuda : fix unused variable warnings - fattn-mma-f16.cuh: KV_indirection is only used by the multi-stage loading path, so declare it there instead of at function scope - mmvf.cu: mark the FP8 path tmpx_gate as maybe_unused, matching the",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13432"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13418",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13418",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T14:19:32Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> CUDA: avoid J=32 MMQ register spills on RDNA3 (#31751) * hip : avoid RDNA3 MMQ spills in the J=32 kernel * hip : use a constexpr unroll count for the J=32 MMQ loop </details> **Website:** - <https://llama.app> **Attestations:** -",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13418"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13417",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13417",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T12:52:12Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> cuda : support noncontiguous inputs for argmax and cross entropy loss (#34591) * cuda : support noncontiguous inputs for argmax and cross entropy loss Assisted-by: Gemini 4 Hydrogen * support non-contiguous inputs for CPU backend * fix webgpu _supports_op </details> **Website:** -",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13417"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13415",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13415",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T12:11:59Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> quantize : improve the automatic type allocation with degrade-one delta-KL (#33794) * Automatically determine if bias error is significant * Reduce compute time by parallelising tensor processing - courtesy of https://github.com/ddh0 * Add quant types * Add --keep-bpw-state option *",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13415"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13414",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13414",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T11:39:07Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vulkan: compile shaderc with optimizations even in a debug build to avoid CI slowdown (#34988) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/82814114> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13414"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13413",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13413",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T09:27:26Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> metal : touching memory ranges do not intersect (#34985) The concurrency check compares half-open [p0, p1) ranges but used mr.p1 >= cmp.p0, so a range that ends exactly where another begins counted as overlapping and the node got a barrier it does not need. Assisted-by: Claude Opus",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13413"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13412",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13412",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T08:26:09Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> Enable Gate/Up/Swiglu fusion (#34973) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/82725634> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13412"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13411",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13411",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T08:04:13Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> ggml-alloc : don't insert zero-size blocks into the free list (#34898) Co-authored-by: praneshgo <227579474+praneshgo@users.noreply.github.com> </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/82717124>",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13411"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13410",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13410",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T07:43:54Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> ggml-cpu : ignore skipped nodes in ggml_graph_plan (#34957) Nodes without GGML_TENSOR_FLAG_COMPUTE are not computed, so they should not raise the thread count or the work size. Since #34579 the unselected mixed-embedding branch (DUP, SET_ROWS) stays in the CPU split with the token",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13410"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13409",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13409",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T05:23:33Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> sycl: bring scalar transpose to SYCL (#34236) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/82663457> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13409"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13408",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13408",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T04:47:58Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> sycl: support ggml_internal_top_k_rows (#34569) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/82653791> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13408"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13407",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13407",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T03:55:05Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: turn on the X2E-only defaults that also help Adreno A8X (#34528) * opencl: allow the cooperative-k dp4a GEMM on the Adreno 850 The cooperative-k dp4a small-batch GEMM was disabled for the E17 compiler (Adreno 850) with no override. With the current 850 driver (0891.17.1,",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13407"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13406",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13406",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T03:37:04Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> server : prefer localhost in the printed URL for 127.0.0.1 (#34847) * server : prefer localhost in the printed URL for 127.0.0.1 * server : prefer localhost for ::1, log each URL once </details> **Website:** - <https://llama.app> **Attestations:** -",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13406"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "v1.2.0",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-16T10:52:54Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "## Overview llama.cpp v1.2.0 adds clef-2, Cohere Transcribe 2.0, NVIDIA Nemotron 3.5 Decision 8B BF16 and DSpark drafts for Spark 2.5, renames Kolibri to Bienenelfe, and extends the MoE cache with in-graph expert lookup, pipelined direct I/O and reuse of the prefill scratch space during decode. It",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "v1.2.0"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13405",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13405",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T03:17:55Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl : fix divergent barriers in MoE GEMV kernels (#34773) - keep work-items for padded rows in the reduction so the entire work-group reaches the barrier - skip their input reads and output stores. Assisted-by: Codex </details> **Website:** - <https://llama.app> **Attestations:**",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13405"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13404",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13404",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T03:00:21Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> mtmd : fix reallocs on very thin images (minicpm-v, nemotron omni, lfm2) (#34952) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/82622333> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13404"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13403",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13403",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T02:45:46Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: release events (#34781) - these events are created but never released </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/82617733> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13403"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13401",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13401",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T02:25:03Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> mtmd : fix remaining reallocs (kimi k2.5/k3.1, granite4 vision, deepseek-ocr) (#34947) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/82610533> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13401"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13400",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13400",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T02:05:11Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: fetch the Adreno binary kernel library for Android on ARM64 (#34530) * opencl: fetch the Adreno binary kernel library for Android on ARM64 too The configure-time fetch of the Adreno binary kernel library only covered Windows on ARM64. Qualcomm now publishes an Android ARM64",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13400"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13399",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13399",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T01:49:20Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: fix the q8_0 `signed_values` flash-attention test (partial set_tensor + FA V tail) (#34559) * opencl: handle partial set_tensor writes of q8_0 weights A partial write is merged into the whole tensor and converted again, reusing the existing SoA subbuffers, instead of",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13399"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13398",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13398",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T01:33:19Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> CUDA: fix one-column MUL_MAT_ID mat-vec store past the expert rows (#32159) With ids and one token the expert slots are channels and stride_col_dst is nrows * n_used, so with small-K blocks the last block of a slot also wrote into the next slot. The kernel now gets the real row count",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13398"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13397",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13397",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T01:13:04Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: fix fused group_norm_mul_add and test batched group_norm (#32029) * tests: add batch 2 cases for group_norm and group_norm_mul_add Assisted-by: Claude Opus 5.5 Assisted-by: Claude Fable 5.2 * opencl: fix fused group_norm_mul_add and test it Assisted-by: Claude Fable 5.2 *",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13397"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13396",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13396",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T00:41:17Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> opencl: fix flash attention on Adreno A7x (#34836) Assisted-by: Claude Code </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/82572071> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13396"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13394",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13394",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-17T00:02:02Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> tests: Make test-backend-tensor non-system-ggml-dependent (#32432) Because of ../ggml/src/ggml-backend-impl.h </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/82557663> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13394"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13393",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13393",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-16T23:43:57Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vulkan: generated epilogue fusion (#33412) * vulkan: generated epilogue fusion (codegen) Elementwise ops that follow a big op (the anchor) are fused into it as an epilogue compiled at runtime with the Vulkan backend's built-in Shaderc. GGML_VULKAN_CODEGEN enables it at build time",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13393"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13392",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13392",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-16T23:22:43Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vulkan: use the Intel xe_fa prefill kernel for quantized K/V (#34246) * vulkan: use the Intel xe_fa prefill kernel for dequantized K/V Quantized K/V prefill already dequantizes K/V into an f16 scratch when neq1 >= 64. Feed that scratch to the xe_fa prefill kernel instead of the",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13392"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13391",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13391",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-16T23:05:14Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vulkan: run IQ1/IQ2 quants through the integer-dot matmul (#34096) * vulkan: run IQ1/IQ2 quants through the integer-dot matmul The Vulkan backend builds mul_mmq only for the legacy and K quants plus iq3_s, iq4_nl and iq4_xs, so the IQ1/IQ2 types fall back to the LUT decode with fp16",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13391"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13385",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13385",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-16T18:50:05Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> server : skip the enc-dec GGUF probe when the model path is empty (#34879) The enc-dec check added in #34034 calls common_get_gguf_info() on params.model.path whenever n_parallel != 1 (the server default is auto). With -hf the model path is still empty at that point, so the probe",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13385"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13382",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13382",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-16T18:01:09Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> qwen4 : Qwen4-35B-A3B - fix Dflash2 support (#33695) * qwen4 : convert the RadixArk DFlash2 source checkpoint Use the Qwen4 tokenizer during draft export and capture the mixed attention inputs expected by the Qwen4-35B-A3B drafter. Document conversion from the published Safetensors",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13382"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13378",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13378",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-16T16:34:33Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> tests: read the disk cache log as UTF-8 and order the files (#34907) open() uses cp1252 on the Windows runner, so test_cache_disk_ram_first fails with a UnicodeDecodeError on the server log. In test-server-component, two files written in a row can have the same mtime, so the oldest",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13378"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13377",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13377",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-16T16:19:27Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> server : fix stringop-overflow warning in d1_number_groups (#34908) toks holds exactly one token at this point, so build the group from it instead of copying the vector. GCC 13 and 14 also analyze the multi-element copy path and report a false overflow. </details> **Website:** -",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13377"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13375",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13375",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-16T15:30:15Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vulkan : keep copy sources valid across device transfers (#34489) Lock both devices across cross-device staging allocation, copy and readback. Fall back to a synchronous copy when a queued read could outlive the temporary compute buffer of a synchronous producer. Assisted-by: OpenAI",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13375"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13373",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13373",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-16T13:15:57Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> tests: skip the non-host MoE cache when the device cannot run it (#34829) Experts outside host memory have no fallback without the MoE cache, so the context creation throws when the device rejects MUL_MAT_ID on a view of the cache bank, as Hexagon does. Report the config as SKIP",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13373"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13372",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13372",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-16T12:39:39Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> server: implement disk cache (#32303) * server: implement disk cache * server : skip short prompts and limit checkpoints in the disk cache Assisted-by: GPT-6.3 Astra * server : validate disk cache files and count skipped saves * server : separate disk cache entries by draft context *",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13372"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13370",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13370",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-16T12:08:39Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> moe-cache : deduplicate physical expert banks across looped MoE layers (#33130) * moe-cache : deduplicate physical expert banks across looped MoE layers Rebase of #33130 onto master after #33256 and #33963. The ggml-backend.cpp split-copy work and the test-backend-sched cases are",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13370"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13369",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13369",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-16T11:31:48Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vulkan: dispatch the fused snake over an element grid (#34678) * vulkan: dispatch the fused snake over an element grid The fused snake kernel dispatched {ne0, ne1, 1} with a local size of 256 along x, which binds the channel count to maxComputeWorkGroupCount[1] and the row length to",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13369"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13368",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13368",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-16T10:53:23Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> llama.cpp : bump version to 1.2.0 (#34894) * llama.cpp : bump version to 1.2.0 * authors : update </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/82175942> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13368"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13364",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13364",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-16T10:19:24Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> vulkan : stage K/V in shared memory for scalar flash attention on Honeykrisp (#34428) Apple GPUs on Asahi Linux (Honeykrisp) only offer 8x8x8 cooperative matrices, so flash attention takes the scalar path. With row_split 4 (head size above 64, at least 4 rows) that path is limited by",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13364"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13363",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13363",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-16T09:58:25Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> metal : support BF16 dst_type for im2col (#34283) Instantiate kernel_im2col/kernel_im2col_ext with bfloat (guarded by GGML_METAL_HAS_BF16) and accept GGML_TYPE_BF16 in supports_op and the pipeline assert. Add a CPU BF16 reference so test-backend-ops can compare, plus BF16 dst test",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13363"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13362",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13362",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-16T09:44:04Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> ggml : BF16 for SSM_CONV and the q, k, v of GATED_DELTA_NET (CPU, CUDA) (#34215) * ggml : BF16 for SSM_CONV and the q, k, v of GATED_DELTA_NET (CPU, CUDA) * ggml : SSM_CONV result type follows the input (F16 keeps F32), OpenVINO rejects BF16 GDN through the native-state check,",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13362"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13361",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13361",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-16T06:00:33Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> cuda : fuse a BF16 residual into MMVQ/MMVF (#33381) * cuda : fuse a BF16 residual into MMVQ/MMVF * cuda : read a BF16 bias through x_bias with a runtime type check, drop x_res </details> **Website:** - <https://llama.app> **Attestations:** -",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13361"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13360",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13360",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-16T04:34:03Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> sycl : share the ESIMD dequant GEMM k loop as grouped_gemm_core (#32733) Co-authored-by: cwriter <cwriter@localhost> </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/82031543> **macOS/iOS:** - [macOS Apple Silicon",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13360"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "b13359",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13359",
+      "publisher": "GitHub: ggml-org/llama.cpp",
+      "published_at": "2026-12-16T04:04:54Z",
+      "fetched_at": "2026-12-22T17:53:59.442Z",
+      "excerpt": "<details open> sycl: report per-tile memory on multi-tile PVC and refuse buffers that exceed VRAM. \\n\\nAssisted-by: Claude Fable 5.2 (#34435) </details> **Website:** - <https://llama.app> **Attestations:** - <https://github.com/ggml-org/llama.cpp/attestations/82022691> **macOS/iOS:** - [macOS Apple",
+      "source_ids": {
+        "github_repo": "ggml-org/llama.cpp",
+        "github_release_tag": "b13359"
+      },
+      "adapter": "github-releases"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "adapter": "github-releases",
+  "source": "gh-ollama",
+  "fetched_at": "2026-12-22T17:53:59.397Z",
+  "items": [
+    {
+      "headline": "v0.40.25",
+      "canonical_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+      "publisher": "GitHub: ollama/ollama",
+      "published_at": "2026-12-19T09:09:59Z",
+      "fetched_at": "2026-12-22T17:53:59.443Z",
+      "excerpt": "## What's Changed * mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590 * mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in https://github.com/ollama/ollama/pull/20649 * cmd: skip opening a browser",
+      "source_ids": {
+        "github_repo": "ollama/ollama",
+        "github_release_tag": "v0.40.25"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "v0.40.24",
+      "canonical_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+      "publisher": "GitHub: ollama/ollama",
+      "published_at": "2026-12-17T22:05:01Z",
+      "fetched_at": "2026-12-22T17:53:59.443Z",
+      "excerpt": "## MolmoWeb2 Ai2's [molmoweb2](https://ollama.com/library/molmoweb2) is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ``` ollama pull molmoweb2:9b ``` Note: MolmoWeb2 is a browser agent",
+      "source_ids": {
+        "github_repo": "ollama/ollama",
+        "github_release_tag": "v0.40.24"
+      },
+      "adapter": "github-releases"
+    }
+  ]
+}
