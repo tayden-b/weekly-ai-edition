@@ -1,0 +1,27 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "ars-ai",
+  "fetched_at": "2026-12-23T17:47:45.460Z",
+  "items": [
+    {
+      "headline": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "canonical_url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "publisher": "Ars Technica",
+      "published_at": "2026-12-18T16:33:45.000Z",
+      "fetched_at": "2026-12-23T17:47:46.739Z",
+      "excerpt": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "source_ids": {
+        "rss_guid": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+        "newsroom_feed": "ars-ai"
+      },
+      "categories": [
+        "AI",
+        "Google",
+        "Artificial Intelligence",
+        "gemini",
+        "google"
+      ],
+      "adapter": "newsroom-rss"
+    }
+  ]
+}

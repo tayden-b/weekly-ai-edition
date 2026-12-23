@@ -1,0 +1,43 @@
+{
+  "adapter": "lab-blogs",
+  "source": "amazon-science-blog",
+  "fetched_at": "2026-12-23T17:47:45.460Z",
+  "items": [
+    {
+      "headline": "Extremely sparse supervision in LLM post-training",
+      "canonical_url": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training",
+      "publisher": "Amazon Science",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-23T17:47:45.500Z",
+      "excerpt": "In on-policy distillation of reasoning models, keeping the teacher's feedback on just one or two tokens per trajectory can match or beat feedback on every token.",
+      "source_ids": {
+        "guid": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Amazon Research Awards recipients announced",
+      "canonical_url": "https://www.amazon.science/research-awards/latest-news/spring-2026-amazon-research-awards-recipients-announced",
+      "publisher": "Amazon Science",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-23T17:47:45.500Z",
+      "excerpt": "Awardees represent 33 universities in 5 countries. Recipients have access to Amazon public datasets, along with AWS AI/ML services and tools.",
+      "source_ids": {
+        "guid": "https://www.amazon.science/research-awards/latest-news/spring-2026-amazon-research-awards-recipients-announced"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Finding communities in a token graph speeds up long-context LLM inference",
+      "canonical_url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+      "publisher": "Amazon Science",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-23T17:47:45.500Z",
+      "excerpt": "Grouping tokens by how they attend to one another lets a model read only the relevant parts of its memory without retraining, speeding up long-context generation by as much as 71%.",
+      "source_ids": {
+        "guid": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference"
+      },
+      "adapter": "lab-blogs"
+    }
+  ]
+}
