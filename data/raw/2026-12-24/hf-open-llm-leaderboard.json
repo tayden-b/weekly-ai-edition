@@ -1,0 +1,19 @@
+{
+  "adapter": "benchmarks",
+  "source": "hf-open-llm-leaderboard",
+  "fetched_at": "2026-12-24T17:36:28.874Z",
+  "items": [
+    {
+      "headline": "Open LLM Leaderboard - a Hugging Face Space by open-llm-leaderboard",
+      "canonical_url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-24T17:36:28.921Z",
+      "fetched_at": "2026-12-24T17:36:28.921Z",
+      "excerpt": "This app lets you explore and rank open‑source language models by their scores on several tests such as IFEval, BBH, MATH, GPQA, MUSR, and MMLU‑PRO. You can filter models, sort by performance, and ...",
+      "source_ids": {
+        "benchmark_source": "hf-open-llm-leaderboard"
+      },
+      "adapter": "benchmarks"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "adapter": "github-releases",
+  "source": "gh-ollama",
+  "fetched_at": "2026-12-24T17:36:28.874Z",
+  "items": [
+    {
+      "headline": "v0.40.26",
+      "canonical_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
+      "publisher": "GitHub: ollama/ollama",
+      "published_at": "2026-12-24T04:43:37Z",
+      "fetched_at": "2026-12-24T17:36:28.918Z",
+      "excerpt": "## What's Changed * mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in https://github.com/ollama/ollama/pull/20734 * openai: buffer streamed Responses API text and reasoning by item by @jmorganca in https://github.com/ollama/ollama/pull/20733 * parsers:",
+      "source_ids": {
+        "github_repo": "ollama/ollama",
+        "github_release_tag": "v0.40.26-rc1"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "v0.40.25",
+      "canonical_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+      "publisher": "GitHub: ollama/ollama",
+      "published_at": "2026-12-19T09:09:59Z",
+      "fetched_at": "2026-12-24T17:36:28.918Z",
+      "excerpt": "## What's Changed * mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590 * mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in https://github.com/ollama/ollama/pull/20649 * cmd: skip opening a browser",
+      "source_ids": {
+        "github_repo": "ollama/ollama",
+        "github_release_tag": "v0.40.25"
+      },
+      "adapter": "github-releases"
+    }
+  ]
+}
