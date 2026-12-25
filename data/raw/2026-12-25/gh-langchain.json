@@ -1,0 +1,85 @@
+{
+  "adapter": "github-releases",
+  "source": "gh-langchain",
+  "fetched_at": "2026-12-25T17:32:45.639Z",
+  "items": [
+    {
+      "headline": "langchain-anthropic==1.9.3",
+      "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3",
+      "publisher": "GitHub: langchain-ai/langchain",
+      "published_at": "2026-12-22T16:07:02Z",
+      "fetched_at": "2026-12-25T17:32:45.670Z",
+      "excerpt": "Changes since langchain-anthropic==1.9.2 release(anthropic): 1.9.3 (#42594) fix(anthropic,langchain): parse structured output from the last text block (#42593) feat(anthropic): support Claude Opus 5.6 and Sonnet 5.6 (#42592)",
+      "source_ids": {
+        "github_repo": "langchain-ai/langchain",
+        "github_release_tag": "langchain-anthropic==1.9.3"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "langchain==1.7.1",
+      "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1",
+      "publisher": "GitHub: langchain-ai/langchain",
+      "published_at": "2026-12-21T06:50:01Z",
+      "fetched_at": "2026-12-25T17:32:45.670Z",
+      "excerpt": "Changes since langchain==1.7.0 release(langchain): 1.7.1 (#42573) fix(langchain): apply the default trace policy to the `model` node (#42569) fix(langchain): detect IPv6 in `PIIMiddleware` (#42521) fix(langchain): check new and edited user messages in `PIIMiddleware` (#42519) feat: support Python",
+      "source_ids": {
+        "github_repo": "langchain-ai/langchain",
+        "github_release_tag": "langchain==1.7.1"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "langchain-openrouter==0.3.1",
+      "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openrouter%3D%3D0.3.1",
+      "publisher": "GitHub: langchain-ai/langchain",
+      "published_at": "2026-12-21T06:57:56Z",
+      "fetched_at": "2026-12-25T17:32:45.670Z",
+      "excerpt": "Changes since langchain-openrouter==0.3.0 test(openrouter): replace retired audio test model (#42579) release(openrouter): 0.3.1 (#42576) chore(model-profiles): refresh model profile data (#42559) feat: support Python 3.15 in partner packages (#42531) chore(model-profiles): refresh model profile",
+      "source_ids": {
+        "github_repo": "langchain-ai/langchain",
+        "github_release_tag": "langchain-openrouter==0.3.1"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "langchain-fireworks==1.8.3",
+      "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.3",
+      "publisher": "GitHub: langchain-ai/langchain",
+      "published_at": "2026-12-21T06:56:23Z",
+      "fetched_at": "2026-12-25T17:32:45.670Z",
+      "excerpt": "Changes since langchain-fireworks==1.8.2 release(fireworks): 1.8.3 (#42577) chore(model-profiles): refresh model profile data (#42559) feat: support Python 3.15 in partner packages (#42531) chore(model-profiles): refresh model profile data (#42529)",
+      "source_ids": {
+        "github_repo": "langchain-ai/langchain",
+        "github_release_tag": "langchain-fireworks==1.8.3"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "langchain-core==1.9.6",
+      "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.6",
+      "publisher": "GitHub: langchain-ai/langchain",
+      "published_at": "2026-12-21T06:45:44Z",
+      "fetched_at": "2026-12-25T17:32:45.670Z",
+      "excerpt": "Changes since langchain-core==1.9.5 release(core): 1.9.6 (#42572) perf(core): stop re-sending run inputs when a traced run ends (#42570) perf(core): cache data content block types (#42568) feat(core): support Python 3.15 (#42344) perf(core): find `merge_lists` targets by index instead of scanning",
+      "source_ids": {
+        "github_repo": "langchain-ai/langchain",
+        "github_release_tag": "langchain-core==1.9.6"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "langchain-anthropic==1.9.2",
+      "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.2",
+      "publisher": "GitHub: langchain-ai/langchain",
+      "published_at": "2026-12-21T06:51:34Z",
+      "fetched_at": "2026-12-25T17:32:45.670Z",
+      "excerpt": "Changes since langchain-anthropic==1.9.1 release(anthropic): 1.9.2 (#42575) feat: support Python 3.15 in partner packages (#42531) chore(model-profiles): refresh model profile data (#42479) fix(model-profiles,openai,anthropic,fireworks): drop profiles for models removed from models.dev (#42467)",
+      "source_ids": {
+        "github_repo": "langchain-ai/langchain",
+        "github_release_tag": "langchain-anthropic==1.9.2"
+      },
+      "adapter": "github-releases"
+    }
+  ]
+}

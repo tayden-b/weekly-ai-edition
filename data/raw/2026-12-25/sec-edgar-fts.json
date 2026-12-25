@@ -1,0 +1,811 @@
+{
+  "adapter": "sec-edgar",
+  "source": "sec-edgar-fts",
+  "fetched_at": "2026-12-25T17:32:45.639Z",
+  "items": [
+    {
+      "headline": "8-K — Future Money Acquisition Corp (FMAC, FMACR, FMACU)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057781/0001493152-26-057781-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-22T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "EX-99.1; items 1.01, 2.03, 7.01, 9.01; filed by Future Money Acquisition Corp (FMAC, FMACR, FMACU)",
+      "source_ids": {
+        "edgar_accession": "0001493152-26-057781",
+        "edgar_cik": "0002099232",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,2.03,7.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1 — Lantern Pharma Inc. (LTRN)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1763950/000149315226058221/0001493152-26-058221-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "S-1; filed by Lantern Pharma Inc. (LTRN)",
+      "source_ids": {
+        "edgar_accession": "0001493152-26-058221",
+        "edgar_cik": "0001763950",
+        "edgar_form": "S-1"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1/A — Talyxor Corp",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2150122/000215012226000006/0002150122-26-000006-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "FORM S-1 AMENDMENT 1; filed by Talyxor Corp",
+      "source_ids": {
+        "edgar_accession": "0002150122-26-000006",
+        "edgar_cik": "0002150122",
+        "edgar_form": "S-1/A"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1/A — YOUNEEQAI TECHNICAL SERVICES, INC. (YQAI)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1976923/000106594926000053/0001065949-26-000053-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "FORM S-1/A; filed by YOUNEEQAI TECHNICAL SERVICES, INC. (YQAI)",
+      "source_ids": {
+        "edgar_accession": "0001065949-26-000053",
+        "edgar_cik": "0001976923",
+        "edgar_form": "S-1/A"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — CHAMPIONS ONCOLOGY, INC. (CSBR)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/771856/000162828026080560/0001628280-26-080560-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "EX-99.1; items 1.01, 8.01, 9.01; filed by CHAMPIONS ONCOLOGY, INC. (CSBR)",
+      "source_ids": {
+        "edgar_accession": "0001628280-26-080560",
+        "edgar_cik": "0000771856",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,8.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1/A — AZIO AI HOLDINGS, INC. (AZIO)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1563568/000143774926040591/0001437749-26-040591-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-22T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "FORM S-1/A; filed by AZIO AI HOLDINGS, INC. (AZIO)",
+      "source_ids": {
+        "edgar_accession": "0001437749-26-040591",
+        "edgar_cik": "0001563568",
+        "edgar_form": "S-1/A"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1 — Beauty Star Inc.",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2165147/000121390026131505/0001213900-26-131505-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-22T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "REGISTRATION STATEMENT; filed by Beauty Star Inc.",
+      "source_ids": {
+        "edgar_accession": "0001213900-26-131505",
+        "edgar_cik": "0002165147",
+        "edgar_form": "S-1"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Caring Brands, Inc. (CABR)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2020737/000149315226057889/0001493152-26-057889-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-22T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "8-K; items 1.01, 9.01; filed by Caring Brands, Inc. (CABR)",
+      "source_ids": {
+        "edgar_accession": "0001493152-26-057889",
+        "edgar_cik": "0002020737",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — East West Ave Acquisition Corp. (EWAV, EWAVR, EWAVU)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2100704/000149315226057792/0001493152-26-057792-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-22T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "EX-99.1; items 1.01, 3.02, 7.01, 9.01; filed by East West Ave Acquisition Corp. (EWAV, EWAVR, EWAVU)",
+      "source_ids": {
+        "edgar_accession": "0001493152-26-057792",
+        "edgar_cik": "0002100704",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,3.02,7.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — XWELL, Inc. (XWEL)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1410428/000110465926139730/0001104659-26-139730-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "EXHIBIT 10.2; items 2.01, 5.02, 9.01; filed by XWELL, Inc. (XWEL)",
+      "source_ids": {
+        "edgar_accession": "0001104659-26-139730",
+        "edgar_cik": "0001410428",
+        "edgar_form": "8-K",
+        "edgar_items": "2.01,5.02,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1/A — Aura Consolidated Group, Inc.",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2055301/000162828026080508/0001628280-26-080508-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "S-1/A; filed by Aura Consolidated Group, Inc.",
+      "source_ids": {
+        "edgar_accession": "0001628280-26-080508",
+        "edgar_cik": "0002055301",
+        "edgar_form": "S-1/A"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1/A — CloudDepots Holdings Inc.",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2108686/000121390026131996/0001213900-26-131996-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-22T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "REGISTRATION STATEMENT; filed by CloudDepots Holdings Inc.",
+      "source_ids": {
+        "edgar_accession": "0001213900-26-131996",
+        "edgar_cik": "0002108686",
+        "edgar_form": "S-1/A"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — RESOURCES CONNECTION, INC. (RGP)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1084765/000108476526000087/0001084765-26-000087-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "EX-10.1; items 1.01, 9.01; filed by RESOURCES CONNECTION, INC. (RGP)",
+      "source_ids": {
+        "edgar_accession": "0001084765-26-000087",
+        "edgar_cik": "0001084765",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Linkhome Holdings Inc. (LHAI)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2017758/000121390026132470/0001213900-26-132470-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "PRESS RELEASE DATED DECEMBER 23, 2026; items 1.01, 3.02, 7.01, 9.01; filed by Linkhome Holdings Inc. (LHAI)",
+      "source_ids": {
+        "edgar_accession": "0001213900-26-132470",
+        "edgar_cik": "0002017758",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,3.02,7.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Oak Hill Bio Inc. (RACC)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526508575/0001193125-26-508575-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "EX-14.1; items 1.01, 2.01, 3.02, 3.03, 4.01, 5.01, 5.02, 5.03, 5.05, 5.06, 7.01, 8.01, 9.01; filed by Oak Hill Bio Inc. (RACC)",
+      "source_ids": {
+        "edgar_accession": "0001193125-26-508575",
+        "edgar_cik": "0002118032",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,2.01,3.02,3.03,4.01,5.01,5.02,5.03,5.05,5.06,7.01,8.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1 — SOAR AI, Inc. (SOAR, SOARW)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226058184/0001493152-26-058184-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "S-1; filed by SOAR AI, Inc. (SOAR, SOARW)",
+      "source_ids": {
+        "edgar_accession": "0001493152-26-058184",
+        "edgar_cik": "0001853070",
+        "edgar_form": "S-1"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Definitive Healthcare Corp. (DH)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1861795/000119312526505713/0001193125-26-505713-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "EX-2.1; items 1.01, 9.01; filed by Definitive Healthcare Corp. (DH)",
+      "source_ids": {
+        "edgar_accession": "0001193125-26-505713",
+        "edgar_cik": "0001861795",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — New ERA Energy & Digital, Inc. (NUAI, NUAIW)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/0001193125-26-507404-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "8-K; items 1.01, 7.01, 8.01, 9.01; filed by New ERA Energy & Digital, Inc. (NUAI, NUAIW)",
+      "source_ids": {
+        "edgar_accession": "0001193125-26-507404",
+        "edgar_cik": "0002028336",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,7.01,8.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1 — Oak Hill Bio Inc. (RACC)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526508731/0001193125-26-508731-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "S-1; filed by Oak Hill Bio Inc. (RACC)",
+      "source_ids": {
+        "edgar_accession": "0001193125-26-508731",
+        "edgar_cik": "0002118032",
+        "edgar_form": "S-1"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1 — Quantum Space, Inc. (QSPC, QSPC-WT)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026131070/0001213900-26-131070-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "REGISTRATION STATEMENT; filed by Quantum Space, Inc. (QSPC, QSPC-WT)",
+      "source_ids": {
+        "edgar_accession": "0001213900-26-131070",
+        "edgar_cik": "0002145371",
+        "edgar_form": "S-1"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1/A — Host Digital Inc. (HOST)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1948864/000121390026132641/0001213900-26-132641-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "PRE-EFFECTIVE AMENDMENT NO. 1 TO FORM S-3 ON FORM S-1; filed by Host Digital Inc. (HOST)",
+      "source_ids": {
+        "edgar_accession": "0001213900-26-132641",
+        "edgar_cik": "0001948864",
+        "edgar_form": "S-1/A"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Cornerstone Building Brands, Inc.",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/883902/000110465926139282/0001104659-26-139282-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "EXHIBIT 99.2; items 1.01, 2.03, 5.02, 8.01, 9.01; filed by Cornerstone Building Brands, Inc.",
+      "source_ids": {
+        "edgar_accession": "0001104659-26-139282",
+        "edgar_cik": "0000883902",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,2.03,5.02,8.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Commerce.com, Inc. (CMRC)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/0001193125-26-508832-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "EX-2.1; items 1.01, 3.03, 8.01, 9.01; filed by Commerce.com, Inc. (CMRC)",
+      "source_ids": {
+        "edgar_accession": "0001193125-26-508832",
+        "edgar_cik": "0001626450",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,3.03,8.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K/A — Trane Technologies plc (TT)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080656/0001628280-26-080656-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "EX-2.1; items 1.01, 7.01, 9.01; filed by Trane Technologies plc (TT)",
+      "source_ids": {
+        "edgar_accession": "0001628280-26-080656",
+        "edgar_cik": "0001466258",
+        "edgar_form": "8-K/A",
+        "edgar_items": "1.01,7.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Cars.com Inc. (CARS)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/0001193125-26-504359-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "EX-2.1; items 1.01, 7.01, 9.01; filed by Cars.com Inc. (CARS)",
+      "source_ids": {
+        "edgar_accession": "0001193125-26-504359",
+        "edgar_cik": "0001683606",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,7.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Digi Power X Inc. (DGXX)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026132452/0001213900-26-132452-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "MATERIAL CHANGE REPORT, DATED DECEMBER 18, 2026; items 1.01, 5.02, 5.03, 5.07, 7.01, 9.01; filed by Digi Power X Inc. (DGXX)",
+      "source_ids": {
+        "edgar_accession": "0001213900-26-132452",
+        "edgar_cik": "0001854368",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,5.02,5.03,5.07,7.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1 — Talawar Tx Inc. (TLWR)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2140859/000119312526506235/0001193125-26-506235-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-22T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "S-1; filed by Talawar Tx Inc. (TLWR)",
+      "source_ids": {
+        "edgar_accession": "0001193125-26-506235",
+        "edgar_cik": "0002140859",
+        "edgar_form": "S-1"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — LEE ENTERPRISES, Inc (LEE)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/58361/000005836126000089/0000058361-26-000089-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-22T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "EX-10.1; items 1.01, 9.01; filed by LEE ENTERPRISES, Inc (LEE)",
+      "source_ids": {
+        "edgar_accession": "0000058361-26-000089",
+        "edgar_cik": "0000058361",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1 — Stewards, Inc. (SWRD)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000423/0001663577-26-000423-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "REGISTRATION STATEMENT; filed by Stewards, Inc. (SWRD)",
+      "source_ids": {
+        "edgar_accession": "0001663577-26-000423",
+        "edgar_cik": "0001795851",
+        "edgar_form": "S-1"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — LataMed AI Corp. (LMED)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1477960/000147793226007673/0001477932-26-007673-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-22T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "UNANIMOUS WRITTEN CONSENT; items 1.01, 3.02, 3.03, 5.01, 5.02, 5.03, 9.01; filed by LataMed AI Corp. (LMED)",
+      "source_ids": {
+        "edgar_accession": "0001477932-26-007673",
+        "edgar_cik": "0001477960",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,3.02,3.03,5.01,5.02,5.03,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "D — TeleSoft-7 AI, LP",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2156339/000123191926001752/0001231919-26-001752-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "FORM D; items 06B, 3C, 3C.7; filed by TeleSoft-7 AI, LP",
+      "source_ids": {
+        "edgar_accession": "0001231919-26-001752",
+        "edgar_cik": "0002156339",
+        "edgar_form": "D",
+        "edgar_items": "06B,3C,3C.7"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Phunware, Inc. (PHUN)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1665300/000119312526506097/0001193125-26-506097-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-22T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "EX-99.1; items 1.01, 5.07, 7.01, 9.01; filed by Phunware, Inc. (PHUN)",
+      "source_ids": {
+        "edgar_accession": "0001193125-26-506097",
+        "edgar_cik": "0001665300",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,5.07,7.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "D/A — Vela Partners AI Fund II, LP",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1994931/000199493126000003/0001994931-26-000003-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "FORM D/A; items 06B, 3C, 3C.1; filed by Vela Partners AI Fund II, LP",
+      "source_ids": {
+        "edgar_accession": "0001994931-26-000003",
+        "edgar_cik": "0001994931",
+        "edgar_form": "D/A",
+        "edgar_items": "06B,3C,3C.1"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "D — TrayVerify AI, Inc.",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2147318/000214731826000002/0002147318-26-000002-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-22T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "FORM D; items 06B; filed by TrayVerify AI, Inc.",
+      "source_ids": {
+        "edgar_accession": "0002147318-26-000002",
+        "edgar_cik": "0002147318",
+        "edgar_form": "D",
+        "edgar_items": "06B"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "D — 8VC AI Fund XIII-B, LLC",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2169085/000216908526000001/0002169085-26-000001-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "FORM D; items 06B, 3C, 3C.7; filed by 8VC AI Fund XIII-B, LLC",
+      "source_ids": {
+        "edgar_accession": "0002169085-26-000001",
+        "edgar_cik": "0002169085",
+        "edgar_form": "D",
+        "edgar_items": "06B,3C,3C.7"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "D — Cadenza AI, Inc.",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2171025/000217102526000001/0002171025-26-000001-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "FORM D; items 06B; filed by Cadenza AI, Inc.",
+      "source_ids": {
+        "edgar_accession": "0002171025-26-000001",
+        "edgar_cik": "0002171025",
+        "edgar_form": "D",
+        "edgar_items": "06B"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "D — Cuanto AI Inc",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2170451/000217045126000001/0002170451-26-000001-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "FORM D; items 06B; filed by Cuanto AI Inc",
+      "source_ids": {
+        "edgar_accession": "0002170451-26-000001",
+        "edgar_cik": "0002170451",
+        "edgar_form": "D",
+        "edgar_items": "06B"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "D — CI AI 41, a Series of CIM Funds, LLC",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2167897/000216789726000001/0002167897-26-000001-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "FORM D; items 06B, 3C, 3C.7; filed by CI AI 41, a Series of CIM Funds, LLC",
+      "source_ids": {
+        "edgar_accession": "0002167897-26-000001",
+        "edgar_cik": "0002167897",
+        "edgar_form": "D",
+        "edgar_items": "06B,3C,3C.7"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "D — BluePond Ai, Inc.",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2167580/000216758026000001/0002167580-26-000001-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "FORM D; items 06B; filed by BluePond Ai, Inc.",
+      "source_ids": {
+        "edgar_accession": "0002167580-26-000001",
+        "edgar_cik": "0002167580",
+        "edgar_form": "D",
+        "edgar_items": "06B"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "D — Springphy AI, Inc.",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2171700/000217170026000001/0002171700-26-000001-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "FORM D; items 06B; filed by Springphy AI, Inc.",
+      "source_ids": {
+        "edgar_accession": "0002171700-26-000001",
+        "edgar_cik": "0002171700",
+        "edgar_form": "D",
+        "edgar_items": "06B"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Trane Technologies plc (TT)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/0001628280-26-080525-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:47.540Z",
+      "excerpt": "EX-99.2; items 1.01, 7.01, 9.01; filed by Trane Technologies plc (TT)",
+      "source_ids": {
+        "edgar_accession": "0001628280-26-080525",
+        "edgar_cik": "0001466258",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,7.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — DUOS TECHNOLOGIES GROUP, INC. (DUOT)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001654/0001079973-26-001654-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:48.244Z",
+      "excerpt": "PRESS RELEASE; items 1.01, 7.01, 9.01; filed by DUOS TECHNOLOGIES GROUP, INC. (DUOT)",
+      "source_ids": {
+        "edgar_accession": "0001079973-26-001654",
+        "edgar_cik": "0001396536",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,7.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Big Digital Energy, Inc. (BGDE)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1218683/000121390026132529/0001213900-26-132529-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:48.244Z",
+      "excerpt": "CURRENT REPORT; items 1.01, 3.02, 9.01; filed by Big Digital Energy, Inc. (BGDE)",
+      "source_ids": {
+        "edgar_accession": "0001213900-26-132529",
+        "edgar_cik": "0001218683",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,3.02,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — MANGOCEUTICALS, INC. (MGRX)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1938046/000149315226057579/0001493152-26-057579-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:48.244Z",
+      "excerpt": "EX-99.1; items 1.01, 7.01, 9.01; filed by MANGOCEUTICALS, INC. (MGRX)",
+      "source_ids": {
+        "edgar_accession": "0001493152-26-057579",
+        "edgar_cik": "0001938046",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,7.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1/A — Rezera Inc. (RZRA)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926140673/0001104659-26-140673-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:48.244Z",
+      "excerpt": "S-1/A; filed by Rezera Inc. (RZRA)",
+      "source_ids": {
+        "edgar_accession": "0001104659-26-140673",
+        "edgar_cik": "0002141583",
+        "edgar_form": "S-1/A"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1/A — FuturePeak Acquisition Corp (FTPK)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2142699/000182912626013627/0001829126-26-013627-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:48.244Z",
+      "excerpt": "S-1/A; filed by FuturePeak Acquisition Corp (FTPK)",
+      "source_ids": {
+        "edgar_accession": "0001829126-26-013627",
+        "edgar_cik": "0002142699",
+        "edgar_form": "S-1/A"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — Irenic Acquisition Corp. (IACQ, IACQU, IACQW)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2122505/000110465926139299/0001104659-26-139299-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:48.244Z",
+      "excerpt": "EXHIBIT 2.1; items 1.01, 3.02, 9.01; filed by Irenic Acquisition Corp. (IACQ, IACQU, IACQW)",
+      "source_ids": {
+        "edgar_accession": "0001104659-26-139299",
+        "edgar_cik": "0002122505",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,3.02,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1/A — KiNRG, Inc. (BYOP)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/95572/000121390026132077/0001213900-26-132077-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:48.244Z",
+      "excerpt": "AMENDMENT NO. 4 TO FORM S-1; filed by KiNRG, Inc. (BYOP)",
+      "source_ids": {
+        "edgar_accession": "0001213900-26-132077",
+        "edgar_cik": "0000095572",
+        "edgar_form": "S-1/A"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1/A — Nauticus Robotics, Inc. (KITT, KITTW)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1849820/000121390026132622/0001213900-26-132622-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:48.244Z",
+      "excerpt": "AMENDMENT NO. 1 TO FORM S-1; filed by Nauticus Robotics, Inc. (KITT, KITTW)",
+      "source_ids": {
+        "edgar_accession": "0001213900-26-132622",
+        "edgar_cik": "0001849820",
+        "edgar_form": "S-1/A"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1/A — American Ventures Acquisition Corp. I (AVAC)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2111009/000121390026132051/0001213900-26-132051-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:48.244Z",
+      "excerpt": "AMENDMENT NO. 2 TO FORM S-1; filed by American Ventures Acquisition Corp. I (AVAC)",
+      "source_ids": {
+        "edgar_accession": "0001213900-26-132051",
+        "edgar_cik": "0002111009",
+        "edgar_form": "S-1/A"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1/A — Cashlin",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009746/0001683168-26-009746-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:48.244Z",
+      "excerpt": "AMENDMENT NO. 2 TO FORM S-1; filed by Cashlin",
+      "source_ids": {
+        "edgar_accession": "0001683168-26-009746",
+        "edgar_cik": "0002155673",
+        "edgar_form": "S-1/A"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1/A — BoluoC Acquisition Corp",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2078482/000149315226058074/0001493152-26-058074-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:48.244Z",
+      "excerpt": "S-1/A; filed by BoluoC Acquisition Corp",
+      "source_ids": {
+        "edgar_accession": "0001493152-26-058074",
+        "edgar_cik": "0002078482",
+        "edgar_form": "S-1/A"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — AleAnna, Inc. (ANNA, ANNAW)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1845123/000184512326000009/0001845123-26-000009-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:48.244Z",
+      "excerpt": "EX-10.1; items 1.01, 2.03, 7.01, 8.01, 9.01; filed by AleAnna, Inc. (ANNA, ANNAW)",
+      "source_ids": {
+        "edgar_accession": "0001845123-26-000009",
+        "edgar_cik": "0001845123",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,2.03,7.01,8.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "S-1/A — EvoAir Holdings Inc. (EVOH)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315226057960/0001493152-26-057960-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:48.244Z",
+      "excerpt": "S-1/A; filed by EvoAir Holdings Inc. (EVOH)",
+      "source_ids": {
+        "edgar_accession": "0001493152-26-057960",
+        "edgar_cik": "0001700844",
+        "edgar_form": "S-1/A"
+      },
+      "adapter": "sec-edgar"
+    },
+    {
+      "headline": "8-K — UFP TECHNOLOGIES INC (UFPT)",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/914156/000162828026080918/0001628280-26-080918-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-22T00:00:00.000Z",
+      "fetched_at": "2026-12-25T17:32:48.244Z",
+      "excerpt": "EX-10.1 CREDIT FACILITY; items 1.01, 2.03, 7.01, 9.01; filed by UFP TECHNOLOGIES INC (UFPT)",
+      "source_ids": {
+        "edgar_accession": "0001628280-26-080918",
+        "edgar_cik": "0000914156",
+        "edgar_form": "8-K",
+        "edgar_items": "1.01,2.03,7.01,9.01"
+      },
+      "adapter": "sec-edgar"
+    }
+  ]
+}

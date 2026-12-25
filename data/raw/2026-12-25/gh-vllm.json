@@ -1,0 +1,20 @@
+{
+  "adapter": "github-releases",
+  "source": "gh-vllm",
+  "fetched_at": "2026-12-25T17:32:45.639Z",
+  "items": [
+    {
+      "headline": "v0.36.0",
+      "canonical_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "publisher": "GitHub: vllm-project/vllm",
+      "published_at": "2026-12-25T10:21:27Z",
+      "fetched_at": "2026-12-25T17:32:45.669Z",
+      "excerpt": "# v0.36.0 ## Highlights This release features 1,055 commits from 427 contributors (107 new)! * **New models & multimodal support**: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes (#71659, #71866, #60650, #74366); Amazon-FMR Ergo on NVIDIA and AMD",
+      "source_ids": {
+        "github_repo": "vllm-project/vllm",
+        "github_release_tag": "v0.36.0"
+      },
+      "adapter": "github-releases"
+    }
+  ]
+}

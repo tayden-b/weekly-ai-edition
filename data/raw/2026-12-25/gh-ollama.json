@@ -1,0 +1,33 @@
+{
+  "adapter": "github-releases",
+  "source": "gh-ollama",
+  "fetched_at": "2026-12-25T17:32:45.639Z",
+  "items": [
+    {
+      "headline": "v0.40.26",
+      "canonical_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+      "publisher": "GitHub: ollama/ollama",
+      "published_at": "2026-12-24T04:43:37Z",
+      "fetched_at": "2026-12-25T17:32:45.669Z",
+      "excerpt": "## What's Changed * More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728, #20855) * Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back (#20855) * Faster streaming of long responses through the",
+      "source_ids": {
+        "github_repo": "ollama/ollama",
+        "github_release_tag": "v0.40.26"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "v0.40.25",
+      "canonical_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+      "publisher": "GitHub: ollama/ollama",
+      "published_at": "2026-12-19T09:09:59Z",
+      "fetched_at": "2026-12-25T17:32:45.669Z",
+      "excerpt": "## What's Changed * mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590 * mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in https://github.com/ollama/ollama/pull/20649 * cmd: skip opening a browser",
+      "source_ids": {
+        "github_repo": "ollama/ollama",
+        "github_release_tag": "v0.40.25"
+      },
+      "adapter": "github-releases"
+    }
+  ]
+}
