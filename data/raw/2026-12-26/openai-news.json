@@ -1,0 +1,127 @@
+{
+  "adapter": "lab-blogs",
+  "source": "openai-news",
+  "fetched_at": "2026-12-26T16:48:14.828Z",
+  "items": [
+    {
+      "headline": "Animating worlds",
+      "canonical_url": "https://openai.com/index/animating-worlds",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.829Z",
+      "excerpt": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "source_ids": {
+        "guid": "https://openai.com/index/animating-worlds"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "A Sonnet for Another Machine",
+      "canonical_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.829Z",
+      "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "source_ids": {
+        "guid": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "canonical_url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-22T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.829Z",
+      "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "source_ids": {
+        "guid": "https://openai.com/index/chatgpt-financial-services-updates"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "An update on OpenAI’s approach to safety cases",
+      "canonical_url": "https://openai.com/index/openai-safety-cases-update",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-22T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.829Z",
+      "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "source_ids": {
+        "guid": "https://openai.com/index/openai-safety-cases-update"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Opening an OpenAI Office in Canada",
+      "canonical_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-22T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.829Z",
+      "excerpt": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "source_ids": {
+        "guid": "https://openai.com/index/opening-an-openai-office-in-canada"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Introducing OpenAI Voyager",
+      "canonical_url": "https://openai.com/index/voyager",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.829Z",
+      "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "source_ids": {
+        "guid": "https://openai.com/index/voyager"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "GPT-Ada helps physicists make progress on decades-old problems",
+      "canonical_url": "https://openai.com/index/gpt-ada-physics",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.829Z",
+      "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "source_ids": {
+        "guid": "https://openai.com/index/gpt-ada-physics"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "The next generation of game development",
+      "canonical_url": "https://openai.com/index/next-generation-game-development",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.829Z",
+      "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "source_ids": {
+        "guid": "https://openai.com/index/next-generation-game-development"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "canonical_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.829Z",
+      "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "source_ids": {
+        "guid": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+      },
+      "adapter": "lab-blogs"
+    },
+    {
+      "headline": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "canonical_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "publisher": "OpenAI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.829Z",
+      "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "source_ids": {
+        "guid": "https://openai.com/index/introducing-gpt-6-2-cyber"
+      },
+      "adapter": "lab-blogs"
+    }
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "ai-lately",
+  "fetched_at": "2026-12-26T16:48:14.828Z",
+  "items": [
+    {
+      "headline": "Judges, Governors and Trump Set Limits on AI",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-26",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-26T11:35:08.000Z",
+      "fetched_at": "2026-12-26T16:48:15.981Z",
+      "excerpt": "A Dutch court bans Meta's glasses, New York pauses big data centers, and Trump will sign chip limits, while OpenAI's agents write poetry.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-26",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "ARTEX Trails the Models It Runs, 20 Percent to 37",
+      "canonical_url": "https://ailately.com/articles/artex-trails-the-models-it-runs-20-percent-to-37",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-26T11:35:08.000Z",
+      "fetched_at": "2026-12-26T16:48:15.981Z",
+      "excerpt": "In seven test networks, the AI hacking tool ARTEX reached 20 percent of its goals. The same AI models working alone reached 37.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/artex-trails-the-models-it-runs-20-percent-to-37",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Microsoft Prices One AI Attack Run at $30",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-25",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-25T11:35:08.000Z",
+      "fetched_at": "2026-12-26T16:48:15.981Z",
+      "excerpt": "Microsoft priced one AI attack on 25 financial sites at $30, and six more stories ask who checks AI work.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-25",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI Asks Washington to Cap How Smart AI Gets",
+      "canonical_url": "https://ailately.com/articles/openai-asks-washington-to-cap-how-smart-ai-gets",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-25T11:35:08.000Z",
+      "fetched_at": "2026-12-26T16:48:15.981Z",
+      "excerpt": "OpenAI's plan makes monitorability the first test, and METR's Dec. 22 audit at Anthropic found staged attacks reached a human 17 times in 861.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/openai-asks-washington-to-cap-how-smart-ai-gets",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Outlets Tie AI to 18 Percent of Job Cuts",
+      "canonical_url": "https://ailately.com/articles/layoffs-tracker-how-ai-lately-counts-job-cuts",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-25T16:50:00.000Z",
+      "fetched_at": "2026-12-26T16:48:15.981Z",
+      "excerpt": "Ai Lately counts job cuts covering 110,098 people in 90 days, and outlets tie AI to 19,354 of them.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/layoffs-tracker-how-ai-lately-counts-job-cuts",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Labor & Productivity"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Maintainers Fix 25 Percent of Anthropic's 85,077 Bug Reports",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-24",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-24T11:30:00.000Z",
+      "fetched_at": "2026-12-26T16:48:15.981Z",
+      "excerpt": "Maintainers patched 21,337 reports from Anthropic's scanner. Kaiser nurses, Epoch, SAP, Meta and China's rare-earth threat add five more stories.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-24",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "25,000 Kaiser Nurses Strike Over Written AI Rules",
+      "canonical_url": "https://ailately.com/articles/25000-kaiser-nurses-strike-over-written-ai-rules",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-24T12:30:00.000Z",
+      "fetched_at": "2026-12-26T16:48:15.981Z",
+      "excerpt": "California nurses walked out for 48 hours to get AI limits into their contract. Kaiser says its contract and offer already cover them.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/25000-kaiser-nurses-strike-over-written-ai-rules",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Labor & Productivity"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "House Votes 331-0 on Chips as METR Audits Anthropic",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-23",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-23T11:30:00.000Z",
+      "fetched_at": "2026-12-26T16:48:15.981Z",
+      "excerpt": "Congress sent chip curbs to Trump. METR slipped 861 staged attacks past Anthropic's monitors. OpenAI and Google described their own agent checks.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-23",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Anthropic's Blocking Monitors Missed 735 of 861 Attacks",
+      "canonical_url": "https://ailately.com/articles/anthropic-blocking-monitors-missed-735-of-861-attacks",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-23T12:30:00.000Z",
+      "fetched_at": "2026-12-26T16:48:15.981Z",
+      "excerpt": "METR's 861 staged attacks beat Anthropic's blocking monitors 85 percent of the time, while Google and OpenAI describe other designs.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/anthropic-blocking-monitors-missed-735-of-861-attacks",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "AI Agents Summit Picks Las Vegas for March 4-5",
+      "canonical_url": "https://ailately.com/articles/ai-agents-summit-las-vegas-march-2027",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-23T12:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:15.981Z",
+      "excerpt": "A two-day agents conference lists 29 speakers, three ticket prices and an unannounced venue. Here is what the organizer's pages say.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/ai-agents-summit-las-vegas-march-2027",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Agent Infrastructure"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Anthropic Tops $2 Trillion as the Senate Backs Chip Limits",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-22",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-22T11:30:00.000Z",
+      "fetched_at": "2026-12-26T16:48:15.981Z",
+      "excerpt": "Anthropic closed above $2 trillion, shipped a model that blocks pretraining research, and the Senate passed a chip export bill.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-22",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Capital & Markets"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Opus 5.6 Blocks Pretraining Research by Everyone but Anthropic",
+      "canonical_url": "https://ailately.com/articles/opus-5-6-blocks-pretraining-research-by-everyone-but-anthropic",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-22T12:30:00.000Z",
+      "fetched_at": "2026-12-26T16:48:15.981Z",
+      "excerpt": "Anthropic's new model refuses outside pretraining research, its internal models run free of the block, and critics and the company disagree on why.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/opus-5-6-blocks-pretraining-research-by-everyone-but-anthropic",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI's Search Bot Enters 13 News Sites; Claude's Enters 5",
+      "canonical_url": "https://ailately.com/articles/ai-crawler-check-news-sites-block-ai-answer-bots",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-22T18:10:00.000Z",
+      "fetched_at": "2026-12-26T16:48:15.981Z",
+      "excerpt": "Ai Lately's free AI Crawler Check read 17 large news sites on Dec. 22, 2026, and shows you how to run it on yours.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/ai-crawler-check-news-sites-block-ai-answer-bots",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Agent Infrastructure"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI and Anthropic Pages Land Mid-Pack in AI Audit",
+      "canonical_url": "https://ailately.com/articles/search-checklist-citation-audit-guide",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-23T04:57:00.000Z",
+      "fetched_at": "2026-12-26T16:48:15.981Z",
+      "excerpt": "Ai Lately's Search Checklist read ten well-known pages, and the labs behind answer engines scored 5 of 10 on the basics a computer can see.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/search-checklist-citation-audit-guide",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Applied AI"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Claim Check Asks Who Controls an AI Startup's Proof",
+      "canonical_url": "https://ailately.com/articles/claim-check-who-controls-the-evidence",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-23T04:57:00.000Z",
+      "fetched_at": "2026-12-26T16:48:15.981Z",
+      "excerpt": "Customers confirmed 67 of 574 AI customer claims, and Claim Check sorts any claim by who holds the evidence.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/claim-check-who-controls-the-evidence",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Enterprise Adoption"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Your AI Assistant Can Now Cite Ai Lately",
+      "canonical_url": "https://ailately.com/articles/ai-assistants-can-now-cite-ai-lately",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-23T04:57:00.000Z",
+      "fetched_at": "2026-12-26T16:48:15.981Z",
+      "excerpt": "Ai Lately's free connector lets Claude, ChatGPT and Cursor answer with dated records and source links from 162 developments in 14 days.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/ai-assistants-can-now-cite-ai-lately",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Agent Infrastructure"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Skills, Lately Matches Your Job to 280 Checked Skills",
+      "canonical_url": "https://ailately.com/articles/skills-lately-matches-your-job-to-280-checked-skills",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-23T04:57:00.000Z",
+      "fetched_at": "2026-12-26T16:48:15.981Z",
+      "excerpt": "Ai Lately's free tool turns a job in plain words into three skills from a shelf it scanned one by one.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/skills-lately-matches-your-job-to-280-checked-skills",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Agent Infrastructure"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Nanda Quits DeepMind as an FAA Insider Flags AI Risk",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-21",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-21T11:30:00.000Z",
+      "fetched_at": "2026-12-26T16:48:15.981Z",
+      "excerpt": "A DeepMind researcher says AI is going too fast, while the maker of the FAA's routing tool says controllers keep the final call.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-21",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "FTC and DOJ Make AI Talent Deals Reportable",
+      "canonical_url": "https://ailately.com/articles/ftc-doj-make-ai-talent-deals-reportable",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-21T11:45:00.000Z",
+      "fetched_at": "2026-12-26T16:48:15.981Z",
+      "excerpt": "Hire a startup's founders and license its code, and the agencies now expect a filing, which ITIF says costs more than it delivers.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/ftc-doj-make-ai-talent-deals-reportable",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Lutnick Defends Chip Enforcement as Cable Counts $1.2 Billion",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-20",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-20T11:50:00.000Z",
+      "fetched_at": "2026-12-26T16:48:15.981Z",
+      "excerpt": "Elizabeth Warren says China's military got billions in advanced chips, while OpenAI has filled $11 billion of its $20 billion round.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-20",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Geopolitics"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Four States Ask a Judge to Pause Nine AI Labs",
+      "canonical_url": "https://ailately.com/articles/four-states-ask-a-judge-to-pause-nine-ai-labs",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-20T12:05:00.000Z",
+      "fetched_at": "2026-12-26T16:48:15.981Z",
+      "excerpt": "Four attorneys general cite the labs' own warnings to seek a pause, while a Chicago lawyer says Congress should write the rules.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/four-states-ask-a-judge-to-pause-nine-ai-labs",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Signal 2026-W51: State AGs Sue AI Labs, Google Pays $1 Billion, Nanda Quits Google",
+      "canonical_url": "https://ailately.com/signal/2026-W51",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-20T12:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:15.981Z",
+      "excerpt": "Four state attorneys general sue AI labs, Google pays $1 billion over children's Gemini, Neel Nanda leaves DeepMind, and Anthropic limits pretraining research.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/signal/2026-W51",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "The Signal"
+      ],
+      "adapter": "newsroom-rss"
+    }
+  ]
+}

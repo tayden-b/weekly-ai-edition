@@ -1,0 +1,33 @@
+{
+  "adapter": "press-wire-rss",
+  "source": "crunchbase-news",
+  "fetched_at": "2026-12-26T16:48:14.828Z",
+  "items": [
+    {
+      "headline": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
+      "canonical_url": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
+      "publisher": "Crunchbase News",
+      "published_at": "2026-12-23T12:00:37.000Z",
+      "fetched_at": "2026-12-26T16:48:14.895Z",
+      "excerpt": "Last year, there were four months in which AI startups raised more money than all other startups combined. In 2026, we’re still waiting for a month in which they didn’t.",
+      "source_ids": {
+        "feed": "crunchbase-news",
+        "guid": "https://news.crunchbase.com/?p=94537"
+      },
+      "adapter": "press-wire-rss"
+    },
+    {
+      "headline": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
+      "canonical_url": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/",
+      "publisher": "Crunchbase News",
+      "published_at": "2026-12-21T12:00:37.000Z",
+      "fetched_at": "2026-12-26T16:48:14.895Z",
+      "excerpt": "Startup buyers seem to be increasingly willing to write big checks for sought-after companies.",
+      "source_ids": {
+        "feed": "crunchbase-news",
+        "guid": "https://news.crunchbase.com/?p=94543"
+      },
+      "adapter": "press-wire-rss"
+    }
+  ]
+}

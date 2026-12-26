@@ -1,0 +1,85 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "ai-atlas",
+  "fetched_at": "2026-12-26T16:48:14.828Z",
+  "items": [
+    {
+      "headline": "Ant Group released Ling-3.3-flash with MIT weights, reporting 41 on Artificial Analysis index",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-25",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-25T21:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:16.801Z",
+      "excerpt": "Ant Group released Ling-3.3-flash on 25 December, an open-weights model under the MIT license that Ant reports at 41 on the Artificial Analysis Intelligence Index, up from 30 for Ling-3.2-flash.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-25",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google released Gemini Helium for cyber, scoring 70.5% on CWE-Bench v2 patch generation",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-24",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-24T21:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:16.801Z",
+      "excerpt": "Google released Gemini Helium for cyber on 24 December, a security model it says scores 70.5% on CWE-Bench v2 patch generation, against 70.7% for Gemini Neon for cyber, at half the cost.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-24",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "SenseTime released SenseNova-Decision-4B, an open model that picks among 255 options in one pass",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-23",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-23T21:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:16.801Z",
+      "excerpt": "SenseTime released SenseNova-Decision-4B on 23 December, an open-weights 4B model that chooses among up to 255 options in a single forward pass.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-23",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at unchanged prices",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-22",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-22T21:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:16.801Z",
+      "excerpt": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on 21 December, priced the same as Opus 5.5 and Sonnet 5.5.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-22",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI opened GPT-Ada to select partners, reporting 37.1 on GDPx chip design",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-21",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-21T21:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:16.801Z",
+      "excerpt": "OpenAI launched Voyager on 21 December, giving select companies and research organisations early access to GPT-Ada, which OpenAI says scores 37.1 on GDPx chip design.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-21",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI says its model proved the rank part of the Birch and Swinnerton-Dyer conjecture",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-20",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-20T21:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:16.801Z",
+      "excerpt": "OpenAI says an internal model proved the rank part of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize problem, with a 900-page manuscript and a Lean proof.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-20",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "bloomberg-tech",
+  "fetched_at": "2026-12-26T16:48:14.828Z",
+  "items": [
+    {
+      "headline": "Konecta, Lenders Find Deal to Cut €1.1 Billion Debt, Raise Money",
+      "canonical_url": "https://www.bloomberg.com/news/articles/2026-12-26/konecta-lenders-find-deal-to-cut-1-1-billion-debt-raise-money",
+      "publisher": "Bloomberg",
+      "published_at": "2026-12-26T12:17:06.000Z",
+      "fetched_at": "2026-12-26T16:48:16.225Z",
+      "excerpt": "Private equity firm ICG has agreed to hand control of outsourcing firm Konecta to its founders and its lenders, in a deal that will cut all of the company’s senior loans and inject money, according to a statement on Saturday.",
+      "source_ids": {
+        "rss_guid": "TQ8V5WKK3NY800",
+        "newsroom_feed": "bloomberg-tech"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
+      "canonical_url": "https://www.bloomberg.com/news/articles/2026-12-26/nexi-says-cyber-incident-affected-about-42-000-transactions",
+      "publisher": "Bloomberg",
+      "published_at": "2026-12-26T09:10:18.000Z",
+      "fetched_at": "2026-12-26T16:48:16.225Z",
+      "excerpt": "Nexi SpA said a cyber incident it disclosed earlier this week affected a limited number of transactions and customers, as the Italian payments group sought to reassure clients over the data breach.",
+      "source_ids": {
+        "rss_guid": "TQNA58KJH6V700",
+        "newsroom_feed": "bloomberg-tech"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
+      "canonical_url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+      "publisher": "Bloomberg",
+      "published_at": "2026-12-26T03:58:43.000Z",
+      "fetched_at": "2026-12-26T16:48:16.225Z",
+      "excerpt": "China plans to accelerate the introduction of rules to support the use of legally obtained data for artificial intelligence training and inference, state broadcaster China Central Television reported on Saturday.",
+      "source_ids": {
+        "rss_guid": "TQMTHHKGZAIS00",
+        "newsroom_feed": "bloomberg-tech"
+      },
+      "adapter": "newsroom-rss"
+    }
+  ]
+}

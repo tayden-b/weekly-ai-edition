@@ -1,0 +1,995 @@
+{
+  "adapter": "benchmarks",
+  "source": "epoch-ai-data",
+  "fetched_at": "2026-12-26T16:48:14.828Z",
+  "items": [
+    {
+      "headline": "GPQA Diamond: gemini-helium_xhigh",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=gpqa_diamond&model=gemini-helium_xhigh",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T14:01:12.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.9362373737373737 · Best score (across scorers): 0.9362373737373737 · Organization: Google DeepMind · Release date: 2026-12-18",
+      "source_ids": {
+        "epoch_eval_id": "2xXWrBVNs7hQ9AHubDvMSt",
+        "epoch_benchmark": "gpqa_diamond"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "OTIS Mock AIME 2024/2025: claude-sonnet-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=otis_mock_aime_2024_2025&model=claude-sonnet-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T23:14:52.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 1.0 · Best score (across scorers): 1.0 · Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "Uoa4tdieE5yabYxHo7DXGC",
+        "epoch_benchmark": "otis_mock_aime_2024_2025"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "OTIS Mock AIME 2024/2025: claude-opus-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=otis_mock_aime_2024_2025&model=claude-opus-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T23:14:49.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 1.0 · Best score (across scorers): 1.0 · Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "KZUmSJGtPtQWU7RQykF6at",
+        "epoch_benchmark": "otis_mock_aime_2024_2025"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "OTIS Mock AIME 2024/2025: gemini-helium_xhigh",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=otis_mock_aime_2024_2025&model=gemini-helium_xhigh",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T14:01:07.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 1.0 · Best score (across scorers): 1.0 · Organization: Google DeepMind · Release date: 2026-12-18",
+      "source_ids": {
+        "epoch_eval_id": "KFUNtyN4JM4xSTYkgsgzVt",
+        "epoch_benchmark": "otis_mock_aime_2024_2025"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "FrontierMath Tiers 1–3 v2: gemini-helium_xhigh",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=frontiermath_tiers_1_3_v2&model=gemini-helium_xhigh",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T14:01:34.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.887719298245614 · Best score (across scorers): 0.887719298245614 · Organization: Google DeepMind · Release date: 2026-12-18",
+      "source_ids": {
+        "epoch_eval_id": "KV7uL4J6xCtWdSt5gs9MpN",
+        "epoch_benchmark": "frontiermath_tiers_1_3_v2"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "FrontierMath Tiers 1–3 v2: mistral-5-0-nano_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=frontiermath_tiers_1_3_v2&model=mistral-5-0-nano_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-20T01:09:53.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.775438596491228 · Best score (across scorers): 0.775438596491228 · Organization: Mistral AI,Nvidia · Release date: 2026-12-17",
+      "source_ids": {
+        "epoch_eval_id": "ahPqWtxN78gHZzxDT78Uhg",
+        "epoch_benchmark": "frontiermath_tiers_1_3_v2"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "FrontierMath Tier 4 v2: mistral-5-0-nano_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=frontiermath_tier_4_v2&model=mistral-5-0-nano_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-22T16:57:15.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.4634146341463415 · Best score (across scorers): 0.4634146341463415 · Organization: Mistral AI,Nvidia · Release date: 2026-12-17",
+      "source_ids": {
+        "epoch_eval_id": "KLR68Xc9jVg6taXBQVx4qP",
+        "epoch_benchmark": "frontiermath_tier_4_v2"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "FrontierMath Tier 4 v2: gemini-helium_xhigh",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=frontiermath_tier_4_v2&model=gemini-helium_xhigh",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T14:01:06.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.8780487804878049 · Best score (across scorers): 0.8780487804878049 · Organization: Google DeepMind · Release date: 2026-12-18",
+      "source_ids": {
+        "epoch_eval_id": "HLRhMCYMkNcR7uhet4imxV",
+        "epoch_benchmark": "frontiermath_tier_4_v2"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "EBR-Bench: claude-opus-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=ebr_bench&model=claude-opus-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-22T05:04:54.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 1.0 · Best score (across scorers): 1.0 · Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "jM6eXPZtEE7WqFeCjiAkVW",
+        "epoch_benchmark": "ebr_bench"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "EBR-Bench: claude-sonnet-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=ebr_bench&model=claude-sonnet-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-22T05:04:37.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.8 · Best score (across scorers): 0.8 · Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "SV7i7tWUYMwJy8LpVL3MXV",
+        "epoch_benchmark": "ebr_bench"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "EBR-Bench: gemini-helium_xhigh",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=ebr_bench&model=gemini-helium_xhigh",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T14:01:05.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.6095238095238095 · Best score (across scorers): 0.6095238095238095 · Organization: Google DeepMind · Release date: 2026-12-18",
+      "source_ids": {
+        "epoch_eval_id": "FcH4uF2BrAaJ3KKnDeaSGN",
+        "epoch_benchmark": "ebr_bench"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "EBR-Bench: mistral-5-0-flash_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=ebr_bench&model=mistral-5-0-flash_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T12:45:07.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.32380952380952377 · Best score (across scorers): 0.32380952380952377 · Organization: Mistral AI,Nvidia · Release date: 2026-12-17",
+      "source_ids": {
+        "epoch_eval_id": "NLocMQspMfhMwcw7WCeVwB",
+        "epoch_benchmark": "ebr_bench"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "SimpleQA Verified: claude-opus-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=simpleqa_verified&model=claude-opus-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T23:14:58.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.891 · Best score (across scorers): 0.891 · Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "d5tsuHzE7Gu3UkKXDm6C5f",
+        "epoch_benchmark": "simpleqa_verified"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "SimpleQA Verified: claude-sonnet-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=simpleqa_verified&model=claude-sonnet-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T23:14:56.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.724 · Best score (across scorers): 0.724 · Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "PNnhoWpMf4AsU8n93S8T5X",
+        "epoch_benchmark": "simpleqa_verified"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "SimpleQA Verified: gemini-helium_xhigh",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=simpleqa_verified&model=gemini-helium_xhigh",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T14:01:41.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.727 · Best score (across scorers): 0.727 · Organization: Google DeepMind · Release date: 2026-12-18",
+      "source_ids": {
+        "epoch_eval_id": "kMhLupVGjSzXSGmQnomweN",
+        "epoch_benchmark": "simpleqa_verified"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "Chess Puzzles: claude-sonnet-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=chess_puzzles&model=claude-sonnet-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T23:14:56.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.57 · Best score (across scorers): 0.57 · Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "Cr6CZpMDryRjYo4ddozeac",
+        "epoch_benchmark": "chess_puzzles"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "Chess Puzzles: claude-opus-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=chess_puzzles&model=claude-opus-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T23:14:51.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.8 · Best score (across scorers): 0.8 · Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "WV5cVzREewcyMvrHWU8yix",
+        "epoch_benchmark": "chess_puzzles"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "Chess Puzzles: gemini-helium_xhigh",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=chess_puzzles&model=gemini-helium_xhigh",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T14:01:31.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.76 · Best score (across scorers): 0.76 · Organization: Google DeepMind · Release date: 2026-12-18",
+      "source_ids": {
+        "epoch_eval_id": "jd9D9VjCZBbxQKYFHvJmhG",
+        "epoch_benchmark": "chess_puzzles"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "Chess Puzzles: Muse-Glimmer-1.5-30B_xhigh",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=chess_puzzles&model=Muse-Glimmer-1.5-30B_xhigh",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-20T23:18:15.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.4 · Best score (across scorers): 0.4 · Organization: Meta AI · Release date: 2026-12-18",
+      "source_ids": {
+        "epoch_eval_id": "UcLuWoptTTqxSnU8DSuqoR",
+        "epoch_benchmark": "chess_puzzles"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "Chess Puzzles: Muse-Glimmer-1.5-30B-GGUF_high",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=chess_puzzles&model=Muse-Glimmer-1.5-30B-GGUF_high",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-20T23:18:04.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.36 · Best score (across scorers): 0.36 · Organization: Meta AI · Release date: 2026-12-18",
+      "source_ids": {
+        "epoch_eval_id": "Y5h4Xu5R2564JyKyaijESg",
+        "epoch_benchmark": "chess_puzzles"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "precision chess: claude-opus-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=precision_chess&model=claude-opus-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-22T09:15:47.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 67.3 · Best score (across scorers): 0.38825760968645107 · Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "89nQnC9mV4GXX8vqNnMSkX",
+        "epoch_benchmark": "precision_chess"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "mystery game puzzles: claude-sonnet-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=mystery_game_puzzles&model=claude-sonnet-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T23:14:47.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.86 · Best score (across scorers): 0.86 · Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "XRMgCBDsg8CQhg5mftiDWW",
+        "epoch_benchmark": "mystery_game_puzzles"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "mystery game puzzles: claude-opus-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=mystery_game_puzzles&model=claude-opus-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T23:14:46.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.98 · Best score (across scorers): 0.98 · Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "cUZbu6hbeZbvBFaEb2RHfZ",
+        "epoch_benchmark": "mystery_game_puzzles"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "mystery game puzzles: Muse-Glimmer-1.5-30B-GGUF_high",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=mystery_game_puzzles&model=Muse-Glimmer-1.5-30B-GGUF_high",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-20T23:18:04.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.16 · Best score (across scorers): 0.16 · Organization: Meta AI · Release date: 2026-12-18",
+      "source_ids": {
+        "epoch_eval_id": "hc6uTUV8Nw8moV8LGyVryD",
+        "epoch_benchmark": "mystery_game_puzzles"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "frontiermath erdos: gpt-ada_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=frontiermath_erdos&model=gpt-ada_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T17:02:29.188Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.368 · Best score (across scorers): 0.368 · Organization: OpenAI · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "hcPYPf7MxEajbsGKC8CZAJ",
+        "epoch_benchmark": "frontiermath_erdos"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "furniture assembly: claude-opus-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=furniture_assembly&model=claude-opus-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T23:14:51.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.9416666666666667 · Best score (across scorers): 0.9416666666666667 · Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "Dokz4nu3Zw7Bg8AHyiQPtQ",
+        "epoch_benchmark": "furniture_assembly"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "furniture assembly: claude-sonnet-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=furniture_assembly&model=claude-sonnet-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T23:14:45.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.875 · Best score (across scorers): 0.875 · Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "huCsZRVcHSA8bPTetqYTRY",
+        "epoch_benchmark": "furniture_assembly"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "furniture assembly: gemini-helium_xhigh",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=furniture_assembly&model=gemini-helium_xhigh",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T14:00:59.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.7666666666666667 · Best score (across scorers): 0.7666666666666667 · Organization: Google DeepMind · Release date: 2026-12-18",
+      "source_ids": {
+        "epoch_eval_id": "o7DfT4g4ETq4gACc6diHta",
+        "epoch_benchmark": "furniture_assembly"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "spireclimb: gpt-ada_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=spireclimb&model=gpt-ada_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T16:56:08.018Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.77 · Best score (across scorers): 0.77 · Organization: OpenAI · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "steambench-sts1-a20h-tudor-gpt-ada+steambench-sts2-a10-tudor-gpt-ada",
+        "epoch_benchmark": "spireclimb"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "spireclimb sts1 a20 heart: claude-sonnet-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=spireclimb_sts1_a20_heart&model=claude-sonnet-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-22T05:03:28.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.08333333333333333 · Best score (across scorers): 0.08333333333333333 · Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "steambench-sts1-a20h-d7f938bcaf8fdf6c",
+        "epoch_benchmark": "spireclimb_sts1_a20_heart"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "spireclimb sts1 a20 heart: claude-opus-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=spireclimb_sts1_a20_heart&model=claude-opus-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-22T05:03:26.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.2 · Best score (across scorers): 0.2 · Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "steambench-sts1-a20h-8fa906c2da56dac7",
+        "epoch_benchmark": "spireclimb_sts1_a20_heart"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "spireclimb sts1 a20 heart: gpt-ada_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=spireclimb_sts1_a20_heart&model=gpt-ada_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T16:40:34.657Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.7 · Best score (across scorers): 0.7 · Organization: OpenAI · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "steambench-sts1-a20h-tudor-gpt-ada",
+        "epoch_benchmark": "spireclimb_sts1_a20_heart"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "spireclimb sts2 a10: gpt-ada_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=spireclimb_sts2_a10&model=gpt-ada_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T16:56:08.018Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "mean_score: 0.84 · Best score (across scorers): 0.84 · Organization: OpenAI · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "steambench-sts2-a10-tudor-gpt-ada",
+        "epoch_benchmark": "spireclimb_sts2_a10"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "simplebench external: claude-opus-5-6_unknown",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=simplebench_external&model=claude-opus-5-6_unknown",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recX4SoDnzD2IFPrB",
+        "epoch_benchmark": "simplebench_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "simplebench external: claude-sonnet-5-6_unknown",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=simplebench_external&model=claude-sonnet-5-6_unknown",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recY8zXd8h4tQrp7a",
+        "epoch_benchmark": "simplebench_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "cursorbench external: claude-opus-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=cursorbench_external&model=claude-opus-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "cursorbench_external:claude-opus-5-6_max",
+        "epoch_benchmark": "cursorbench_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "cursorbench external: claude-opus-5-6_high",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=cursorbench_external&model=claude-opus-5-6_high",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "cursorbench_external:claude-opus-5-6_high",
+        "epoch_benchmark": "cursorbench_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "cursorbench external: claude-opus-5-6_xhigh",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=cursorbench_external&model=claude-opus-5-6_xhigh",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "cursorbench_external:claude-opus-5-6_xhigh",
+        "epoch_benchmark": "cursorbench_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "cursorbench external: claude-opus-5-6_low",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=cursorbench_external&model=claude-opus-5-6_low",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "cursorbench_external:claude-opus-5-6_low",
+        "epoch_benchmark": "cursorbench_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "cursorbench external: claude-sonnet-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=cursorbench_external&model=claude-sonnet-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "cursorbench_external:claude-sonnet-5-6_max",
+        "epoch_benchmark": "cursorbench_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "cursorbench external: claude-opus-5-6_medium",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=cursorbench_external&model=claude-opus-5-6_medium",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "cursorbench_external:claude-opus-5-6_medium",
+        "epoch_benchmark": "cursorbench_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "cursorbench external: claude-sonnet-5-6_xhigh",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=cursorbench_external&model=claude-sonnet-5-6_xhigh",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "cursorbench_external:claude-sonnet-5-6_xhigh",
+        "epoch_benchmark": "cursorbench_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "cursorbench external: claude-sonnet-5-6_high",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=cursorbench_external&model=claude-sonnet-5-6_high",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "cursorbench_external:claude-sonnet-5-6_high",
+        "epoch_benchmark": "cursorbench_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "cursorbench external: claude-sonnet-5-6_medium",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=cursorbench_external&model=claude-sonnet-5-6_medium",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "cursorbench_external:claude-sonnet-5-6_medium",
+        "epoch_benchmark": "cursorbench_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "cursorbench external: claude-sonnet-5-6_low",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=cursorbench_external&model=claude-sonnet-5-6_low",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "cursorbench_external:claude-sonnet-5-6_low",
+        "epoch_benchmark": "cursorbench_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "arc agi external: claude-opus-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=arc_agi_external&model=claude-opus-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recZYiL0Pi8lAQ2q5",
+        "epoch_benchmark": "arc_agi_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "arc agi external: claude-opus-5-6_xhigh",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=arc_agi_external&model=claude-opus-5-6_xhigh",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recxVl7wsUWObIQd9",
+        "epoch_benchmark": "arc_agi_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "arc agi external: claude-opus-5-6_low",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=arc_agi_external&model=claude-opus-5-6_low",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recWhEShjkjAvxFTl",
+        "epoch_benchmark": "arc_agi_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "arc agi external: claude-opus-5-6_high",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=arc_agi_external&model=claude-opus-5-6_high",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recFYGa2SKjLggsrA",
+        "epoch_benchmark": "arc_agi_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "arc agi external: claude-opus-5-6_medium",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=arc_agi_external&model=claude-opus-5-6_medium",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recPL2JsaRMmcoBrv",
+        "epoch_benchmark": "arc_agi_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "arc agi external: claude-sonnet-5-6_xhigh",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=arc_agi_external&model=claude-sonnet-5-6_xhigh",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recXl9mhZCnS7vOYN",
+        "epoch_benchmark": "arc_agi_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "arc agi external: claude-sonnet-5-6_high",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=arc_agi_external&model=claude-sonnet-5-6_high",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recYReC5VjY4BOIID",
+        "epoch_benchmark": "arc_agi_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "arc agi external: claude-sonnet-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=arc_agi_external&model=claude-sonnet-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recE0q8hhcis6dpnq",
+        "epoch_benchmark": "arc_agi_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "arc agi external: claude-sonnet-5-6_low",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=arc_agi_external&model=claude-sonnet-5-6_low",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recybCc8PRaXy1gVy",
+        "epoch_benchmark": "arc_agi_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "arc agi external: claude-sonnet-5-6_medium",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=arc_agi_external&model=claude-sonnet-5-6_medium",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "rec2MtCE3zX9a07lU",
+        "epoch_benchmark": "arc_agi_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "arc agi 2 external: claude-opus-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=arc_agi_2_external&model=claude-opus-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recpIpys0XpE1DVmM",
+        "epoch_benchmark": "arc_agi_2_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "arc agi 2 external: claude-opus-5-6_low",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=arc_agi_2_external&model=claude-opus-5-6_low",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recUZCdbKvSvu8iNa",
+        "epoch_benchmark": "arc_agi_2_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "arc agi 2 external: claude-opus-5-6_xhigh",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=arc_agi_2_external&model=claude-opus-5-6_xhigh",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "rec5DgH8a1vdd6aPr",
+        "epoch_benchmark": "arc_agi_2_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "arc agi 2 external: claude-opus-5-6_high",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=arc_agi_2_external&model=claude-opus-5-6_high",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recaO8OkmfVAE6iDA",
+        "epoch_benchmark": "arc_agi_2_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "arc agi 2 external: claude-opus-5-6_medium",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=arc_agi_2_external&model=claude-opus-5-6_medium",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recglJ4gpT8qhzaRu",
+        "epoch_benchmark": "arc_agi_2_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "arc agi 2 external: claude-sonnet-5-6_high",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=arc_agi_2_external&model=claude-sonnet-5-6_high",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "rec2vqFvKt2QgB1ob",
+        "epoch_benchmark": "arc_agi_2_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "arc agi 2 external: claude-sonnet-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=arc_agi_2_external&model=claude-sonnet-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recCHePBjLJMuZaZl",
+        "epoch_benchmark": "arc_agi_2_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "arc agi 2 external: claude-sonnet-5-6_xhigh",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=arc_agi_2_external&model=claude-sonnet-5-6_xhigh",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recxyAMOQfLVLIUWA",
+        "epoch_benchmark": "arc_agi_2_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "arc agi 2 external: claude-sonnet-5-6_medium",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=arc_agi_2_external&model=claude-sonnet-5-6_medium",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recgtixSEvwXjWSnv",
+        "epoch_benchmark": "arc_agi_2_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "arc agi 2 external: claude-sonnet-5-6_low",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=arc_agi_2_external&model=claude-sonnet-5-6_low",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recZNyG0w0xO6JPro",
+        "epoch_benchmark": "arc_agi_2_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "ale bench external: claude-sonnet-5-6_xhigh",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=ale_bench_external&model=claude-sonnet-5-6_xhigh",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recJtqHMeoCKjbXlt",
+        "epoch_benchmark": "ale_bench_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "critpt v2 external: claude-opus-5-6_xhigh",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=critpt_v2_external&model=claude-opus-5-6_xhigh",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recsMMGGa3GZDOafu",
+        "epoch_benchmark": "critpt_v2_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "critpt v2 external: claude-opus-5-6_medium",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=critpt_v2_external&model=claude-opus-5-6_medium",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recHlZvQqUidJsLWT",
+        "epoch_benchmark": "critpt_v2_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "critpt v2 external: claude-opus-5-6_low",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=critpt_v2_external&model=claude-opus-5-6_low",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recV9MPRtzcDBmBho",
+        "epoch_benchmark": "critpt_v2_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "critpt v2 external: claude-opus-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=critpt_v2_external&model=claude-opus-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recyMomHwrzxrVA8h",
+        "epoch_benchmark": "critpt_v2_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "critpt v2 external: claude-opus-5-6_high",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=critpt_v2_external&model=claude-opus-5-6_high",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recZc6Pao5YKRq1Ps",
+        "epoch_benchmark": "critpt_v2_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "critpt v2 external: claude-sonnet-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=critpt_v2_external&model=claude-sonnet-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "rec6fWunquCQfKzXX",
+        "epoch_benchmark": "critpt_v2_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "critpt v2 external: claude-sonnet-5-6_xhigh",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=critpt_v2_external&model=claude-sonnet-5-6_xhigh",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recG9SLxf9w6cxVxr",
+        "epoch_benchmark": "critpt_v2_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "critpt v2 external: claude-sonnet-5-6_high",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=critpt_v2_external&model=claude-sonnet-5-6_high",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "recIxaWYJtqM5cezK",
+        "epoch_benchmark": "critpt_v2_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "critpt v2 external: claude-sonnet-5-6_medium",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=critpt_v2_external&model=claude-sonnet-5-6_medium",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "rectcwBFl2PWQeeQd",
+        "epoch_benchmark": "critpt_v2_external"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "critpt v2 external: claude-sonnet-5-6_low",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=critpt_v2_external&model=claude-sonnet-5-6_low",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-26T16:48:14.883Z",
+      "excerpt": "Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "rect3jUMxtqqdgzJy",
+        "epoch_benchmark": "critpt_v2_external"
+      },
+      "adapter": "benchmarks"
+    }
+  ]
+}
