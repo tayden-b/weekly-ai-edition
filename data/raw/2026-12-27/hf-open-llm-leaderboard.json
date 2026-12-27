@@ -1,0 +1,19 @@
+{
+  "adapter": "benchmarks",
+  "source": "hf-open-llm-leaderboard",
+  "fetched_at": "2026-12-27T17:18:13.051Z",
+  "items": [
+    {
+      "headline": "Open LLM Leaderboard - a Hugging Face Space by open-llm-leaderboard",
+      "canonical_url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
+      "publisher": "Hugging Face",
+      "published_at": "2026-12-27T17:18:13.104Z",
+      "fetched_at": "2026-12-27T17:18:13.104Z",
+      "excerpt": "This app lets you explore and compare the performance of open‑source large language models on a range of tests such as IFEval, BBH, MATH, GPQA, MUSR, and MMLU‑PRO. Simply choose the models, benchma...",
+      "source_ids": {
+        "benchmark_source": "hf-open-llm-leaderboard"
+      },
+      "adapter": "benchmarks"
+    }
+  ]
+}
