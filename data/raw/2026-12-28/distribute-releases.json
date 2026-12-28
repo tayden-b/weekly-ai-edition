@@ -1,0 +1,116 @@
+{
+  "adapter": "distribute-software",
+  "source": "distribute-releases",
+  "fetched_at": "2026-12-28T21:25:23.681Z",
+  "items": [
+    {
+      "headline": "Hy4.1 released on Hugging Face",
+      "canonical_url": "https://huggingface.co/models?author=tencent&search=Hy4.1",
+      "publisher": "Tencent HY",
+      "published_at": "2026-12-24T04:15:13.058Z",
+      "fetched_at": "2026-12-28T21:25:25.771Z",
+      "excerpt": "Hy4.1 released on Hugging Face",
+      "source_ids": {
+        "feed": "distribute-releases",
+        "distribute_id": "release-1557",
+        "distribute_url": "https://distribute.software/labs/tencent",
+        "distribute_source": "lab"
+      },
+      "adapter": "distribute-software"
+    },
+    {
+      "headline": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "canonical_url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "publisher": "Cloudflare",
+      "published_at": "2026-12-23T20:11:04.000Z",
+      "fetched_at": "2026-12-28T21:25:25.771Z",
+      "excerpt": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "source_ids": {
+        "feed": "distribute-releases",
+        "distribute_id": "release-1554",
+        "distribute_url": "https://distribute.software/companies/cloudflare",
+        "distribute_source": "lab",
+        "distribute_companies": "cloudflare"
+      },
+      "adapter": "distribute-software"
+    },
+    {
+      "headline": "GLM 5.4 released on Hugging Face",
+      "canonical_url": "https://huggingface.co/models?author=zai-org&search=GLM-5.4",
+      "publisher": "Z.ai",
+      "published_at": "2026-12-23T14:15:13.177Z",
+      "fetched_at": "2026-12-28T21:25:25.771Z",
+      "excerpt": "GLM 5.4 released on Hugging Face",
+      "source_ids": {
+        "feed": "distribute-releases",
+        "distribute_id": "release-1552",
+        "distribute_url": "https://distribute.software/labs/zhipu",
+        "distribute_source": "lab"
+      },
+      "adapter": "distribute-software"
+    },
+    {
+      "headline": "Nemotron Labs Dory2.0 released on Hugging Face",
+      "canonical_url": "https://huggingface.co/models?author=nvidia&search=Nemotron-Labs-Dory2.0",
+      "publisher": "NVIDIA",
+      "published_at": "2026-12-22T17:45:13.613Z",
+      "fetched_at": "2026-12-28T21:25:25.771Z",
+      "excerpt": "Nemotron Labs Dory2.0 released on Hugging Face",
+      "source_ids": {
+        "feed": "distribute-releases",
+        "distribute_id": "release-1549",
+        "distribute_url": "https://distribute.software/companies/nvidia",
+        "distribute_source": "lab",
+        "distribute_companies": "nvidia"
+      },
+      "adapter": "distribute-software"
+    },
+    {
+      "headline": "Bringing real-time security oversight to AI agents",
+      "canonical_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "publisher": "Google DeepMind",
+      "published_at": "2026-12-22T14:02:46.000Z",
+      "fetched_at": "2026-12-28T21:25:25.771Z",
+      "excerpt": "Bringing real-time security oversight to AI agents",
+      "source_ids": {
+        "feed": "distribute-releases",
+        "distribute_id": "release-1545",
+        "distribute_url": "https://distribute.software/companies/google",
+        "distribute_source": "lab",
+        "distribute_companies": "google"
+      },
+      "adapter": "distribute-software"
+    },
+    {
+      "headline": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "canonical_url": "https://mistral.ai/news/mistral-discovery/",
+      "publisher": "Mistral",
+      "published_at": "2026-12-22T12:00:42.000Z",
+      "fetched_at": "2026-12-28T21:25:25.771Z",
+      "excerpt": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "source_ids": {
+        "feed": "distribute-releases",
+        "distribute_id": "release-1547",
+        "distribute_url": "https://distribute.software/companies/mistral",
+        "distribute_source": "lab",
+        "distribute_companies": "mistral"
+      },
+      "adapter": "distribute-software"
+    },
+    {
+      "headline": "Kimi K3.2 Flash",
+      "canonical_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "publisher": "Moonshot",
+      "published_at": "2026-12-22T00:00:00.000Z",
+      "fetched_at": "2026-12-28T21:25:25.771Z",
+      "excerpt": "Kimi K3.2 Flash",
+      "source_ids": {
+        "feed": "distribute-releases",
+        "distribute_id": "release-1544",
+        "distribute_url": "https://distribute.software/labs/moonshot",
+        "distribute_source": "lab"
+      },
+      "adapter": "distribute-software"
+    }
+  ]
+}

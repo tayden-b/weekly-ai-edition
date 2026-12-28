@@ -1,0 +1,33 @@
+{
+  "adapter": "github-releases",
+  "source": "gh-langchain",
+  "fetched_at": "2026-12-28T21:25:23.681Z",
+  "items": [
+    {
+      "headline": "langchain-core==1.9.7",
+      "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7",
+      "publisher": "GitHub: langchain-ai/langchain",
+      "published_at": "2026-12-26T22:43:08Z",
+      "fetched_at": "2026-12-28T21:25:23.727Z",
+      "excerpt": "Changes since langchain-core==1.9.6 release(core): 1.9.7 (#42663) fix(core): default to empty properties in `BaseTool.args` (#39916) chore(core): add @override annotations (#42582) chore(core): bump mypy to 2.5 (#42538)",
+      "source_ids": {
+        "github_repo": "langchain-ai/langchain",
+        "github_release_tag": "langchain-core==1.9.7"
+      },
+      "adapter": "github-releases"
+    },
+    {
+      "headline": "langchain-anthropic==1.9.3",
+      "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3",
+      "publisher": "GitHub: langchain-ai/langchain",
+      "published_at": "2026-12-22T16:07:02Z",
+      "fetched_at": "2026-12-28T21:25:23.727Z",
+      "excerpt": "Changes since langchain-anthropic==1.9.2 release(anthropic): 1.9.3 (#42594) fix(anthropic,langchain): parse structured output from the last text block (#42593) feat(anthropic): support Claude Opus 5.6 and Sonnet 5.6 (#42592)",
+      "source_ids": {
+        "github_repo": "langchain-ai/langchain",
+        "github_release_tag": "langchain-anthropic==1.9.3"
+      },
+      "adapter": "github-releases"
+    }
+  ]
+}
