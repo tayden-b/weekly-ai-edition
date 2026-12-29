@@ -1,0 +1,124 @@
+{
+  "adapter": "benchmarks",
+  "source": "epoch-ai-data",
+  "fetched_at": "2026-12-29T18:39:58.137Z",
+  "items": [
+    {
+      "headline": "GPQA Diamond: kimi-k3.2-flash_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=gpqa_diamond&model=kimi-k3.2-flash_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-29T13:33:07.000Z",
+      "fetched_at": "2026-12-29T18:39:58.183Z",
+      "excerpt": "mean_score: 0.9210858585858586 · Best score (across scorers): 0.9210858585858586 · Organization: Moonshot · Release date: 2026-12-22",
+      "source_ids": {
+        "epoch_eval_id": "R3rEcLn2pbYJRDnRMwurGN",
+        "epoch_benchmark": "gpqa_diamond"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "SimpleQA Verified: kimi-k3.2-flash_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=simpleqa_verified&model=kimi-k3.2-flash_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-29T13:33:21.000Z",
+      "fetched_at": "2026-12-29T18:39:58.183Z",
+      "excerpt": "mean_score: 0.348 · Best score (across scorers): 0.348 · Organization: Moonshot · Release date: 2026-12-22",
+      "source_ids": {
+        "epoch_eval_id": "XppLwXeBYxFqEdAcPUcLFh",
+        "epoch_benchmark": "simpleqa_verified"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "Chess Puzzles: kimi-k3.2-flash_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=chess_puzzles&model=kimi-k3.2-flash_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-29T13:33:12.000Z",
+      "fetched_at": "2026-12-29T18:39:58.183Z",
+      "excerpt": "mean_score: 0.45 · Best score (across scorers): 0.45 · Organization: Moonshot · Release date: 2026-12-22",
+      "source_ids": {
+        "epoch_eval_id": "Tca8J4nZSLGBeCcbTeyYZN",
+        "epoch_benchmark": "chess_puzzles"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "spireclimb: claude-sonnet-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=spireclimb&model=claude-sonnet-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-28T16:27:46.000Z",
+      "fetched_at": "2026-12-29T18:39:58.183Z",
+      "excerpt": "mean_score: 0.13 · Best score (across scorers): 0.13 · Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "steambench-sts1-a20h-da868d51577b6daa+steambench-sts2-a10-783c0ebd5aa5036f",
+        "epoch_benchmark": "spireclimb"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "spireclimb: claude-fable-5-2_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=spireclimb&model=claude-fable-5-2_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-23T18:42:55.000Z",
+      "fetched_at": "2026-12-29T18:39:58.183Z",
+      "excerpt": "mean_score: 0.16166666666666668 · Best score (across scorers): 0.16166666666666668 · Organization: Anthropic · Release date: 2026-11-09",
+      "source_ids": {
+        "epoch_eval_id": "steambench-sts1-a20h-abdd1381bfa962d3+steambench-sts2-a10-24ea6d93d1eae707",
+        "epoch_benchmark": "spireclimb"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "spireclimb sts1 a20 heart: claude-opus-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=spireclimb_sts1_a20_heart&model=claude-opus-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-23T18:42:57.000Z",
+      "fetched_at": "2026-12-29T18:39:58.183Z",
+      "excerpt": "mean_score: 0.2833333333333333 · Best score (across scorers): 0.2833333333333333 · Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "steambench-sts1-a20h-adf647de8d66fc19",
+        "epoch_benchmark": "spireclimb_sts1_a20_heart"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "spireclimb sts1 a20 heart: claude-sonnet-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=spireclimb_sts1_a20_heart&model=claude-sonnet-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-23T18:42:56.000Z",
+      "fetched_at": "2026-12-29T18:39:58.183Z",
+      "excerpt": "mean_score: 0.1 · Best score (across scorers): 0.1 · Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "steambench-sts1-a20h-da868d51577b6daa",
+        "epoch_benchmark": "spireclimb_sts1_a20_heart"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "spireclimb sts1 a20 heart: claude-fable-5-2_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=spireclimb_sts1_a20_heart&model=claude-fable-5-2_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-23T18:42:55.000Z",
+      "fetched_at": "2026-12-29T18:39:58.183Z",
+      "excerpt": "mean_score: 0.15 · Best score (across scorers): 0.15 · Organization: Anthropic · Release date: 2026-11-09",
+      "source_ids": {
+        "epoch_eval_id": "steambench-sts1-a20h-abdd1381bfa962d3",
+        "epoch_benchmark": "spireclimb_sts1_a20_heart"
+      },
+      "adapter": "benchmarks"
+    },
+    {
+      "headline": "spireclimb sts2 a10: claude-sonnet-5-6_max",
+      "canonical_url": "https://epoch.ai/benchmarks?benchmark=spireclimb_sts2_a10&model=claude-sonnet-5-6_max",
+      "publisher": "Epoch AI",
+      "published_at": "2026-12-28T16:27:46.000Z",
+      "fetched_at": "2026-12-29T18:39:58.183Z",
+      "excerpt": "mean_score: 0.16 · Best score (across scorers): 0.16 · Organization: Anthropic · Release date: 2026-12-21",
+      "source_ids": {
+        "epoch_eval_id": "steambench-sts2-a10-783c0ebd5aa5036f",
+        "epoch_benchmark": "spireclimb_sts2_a10"
+      },
+      "adapter": "benchmarks"
+    }
+  ]
+}

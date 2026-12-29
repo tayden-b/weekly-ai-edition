@@ -1,0 +1,71 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "funding-index",
+  "fetched_at": "2026-12-29T18:39:58.137Z",
+  "items": [
+    {
+      "headline": "Aniai raised $15M (Series A) [unverified]",
+      "canonical_url": "https://funding.fru.dev/rounds/aniai-series-a-2026-12",
+      "publisher": "Funding Index",
+      "published_at": "2026-12-28T12:00:00.000Z",
+      "fetched_at": "2026-12-29T18:39:58.957Z",
+      "excerpt": "Foodservice robotics manufacturer enters mass production; stackable Alpha Grill brings automation to mid- and high-volume kitchens without a remodel.",
+      "source_ids": {
+        "rss_guid": "https://funding.fru.dev/rounds/aniai-series-a-2026-12",
+        "newsroom_feed": "funding-index"
+      },
+      "categories": [
+        "Robotics"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Kintai raised $293M (Undisclosed) [unverified]",
+      "canonical_url": "https://funding.fru.dev/rounds/kintai-undisclosed-2026-12",
+      "publisher": "Funding Index",
+      "published_at": "2026-12-23T12:00:00.000Z",
+      "fetched_at": "2026-12-29T18:39:58.957Z",
+      "excerpt": "This week, we tracked more than 20 tech funding deals worth over €348 million and over 5 exits, M&A transactions, rumours, and related news stories across Europe.",
+      "source_ids": {
+        "rss_guid": "https://funding.fru.dev/rounds/kintai-undisclosed-2026-12",
+        "newsroom_feed": "funding-index"
+      },
+      "categories": [
+        "AI apps"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Einride raised $20M (Debt) [unverified]",
+      "canonical_url": "https://funding.fru.dev/rounds/einride-debt-2026-12",
+      "publisher": "Funding Index",
+      "published_at": "2026-12-23T12:00:00.000Z",
+      "fetched_at": "2026-12-29T18:39:58.957Z",
+      "excerpt": "Einride develops electric and autonomous freight technology.",
+      "source_ids": {
+        "rss_guid": "https://funding.fru.dev/rounds/einride-debt-2026-12",
+        "newsroom_feed": "funding-index"
+      },
+      "categories": [
+        "Robotics"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "BionIT Labs raised $7.2M (Series A) [unverified]",
+      "canonical_url": "https://funding.fru.dev/rounds/bionit-labs-series-a-2026-12",
+      "publisher": "Funding Index",
+      "published_at": "2026-12-23T12:00:00.000Z",
+      "fetched_at": "2026-12-29T18:39:58.957Z",
+      "excerpt": "BionIT Labs develops bionic hands and robotic technology for humanoids and prosthetics.",
+      "source_ids": {
+        "rss_guid": "https://funding.fru.dev/rounds/bionit-labs-series-a-2026-12",
+        "newsroom_feed": "funding-index"
+      },
+      "categories": [
+        "Robotics"
+      ],
+      "adapter": "newsroom-rss"
+    }
+  ]
+}

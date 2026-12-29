@@ -1,0 +1,53 @@
+{
+  "adapter": "distribute-software",
+  "source": "distribute-releases",
+  "fetched_at": "2026-12-29T18:39:58.137Z",
+  "items": [
+    {
+      "headline": "Hy4.1 released on Hugging Face",
+      "canonical_url": "https://huggingface.co/models?author=tencent&search=Hy4.1",
+      "publisher": "Tencent HY",
+      "published_at": "2026-12-24T04:15:13.058Z",
+      "fetched_at": "2026-12-29T18:39:59.486Z",
+      "excerpt": "Hy4.1 released on Hugging Face",
+      "source_ids": {
+        "feed": "distribute-releases",
+        "distribute_id": "release-1557",
+        "distribute_url": "https://distribute.software/labs/tencent",
+        "distribute_source": "lab"
+      },
+      "adapter": "distribute-software"
+    },
+    {
+      "headline": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "canonical_url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "publisher": "Cloudflare",
+      "published_at": "2026-12-23T20:11:04.000Z",
+      "fetched_at": "2026-12-29T18:39:59.486Z",
+      "excerpt": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "source_ids": {
+        "feed": "distribute-releases",
+        "distribute_id": "release-1554",
+        "distribute_url": "https://distribute.software/companies/cloudflare",
+        "distribute_source": "lab",
+        "distribute_companies": "cloudflare"
+      },
+      "adapter": "distribute-software"
+    },
+    {
+      "headline": "GLM 5.4 released on Hugging Face",
+      "canonical_url": "https://huggingface.co/models?author=zai-org&search=GLM-5.4",
+      "publisher": "Z.ai",
+      "published_at": "2026-12-23T14:15:13.177Z",
+      "fetched_at": "2026-12-29T18:39:59.486Z",
+      "excerpt": "GLM 5.4 released on Hugging Face",
+      "source_ids": {
+        "feed": "distribute-releases",
+        "distribute_id": "release-1552",
+        "distribute_url": "https://distribute.software/labs/zhipu",
+        "distribute_source": "lab"
+      },
+      "adapter": "distribute-software"
+    }
+  ]
+}
