@@ -1,0 +1,39 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "funding-index",
+  "fetched_at": "2026-12-30T18:20:18.483Z",
+  "items": [
+    {
+      "headline": "Robbyant raised $890M (Series A) [unverified]",
+      "canonical_url": "https://funding.fru.dev/rounds/robbyant-series-a-2026-12",
+      "publisher": "Funding Index",
+      "published_at": "2026-12-29T12:00:00.000Z",
+      "fetched_at": "2026-12-30T18:20:19.580Z",
+      "excerpt": "Chinese embodied robotics artificial intelligence company Shanghai Ant Robby Technology Co.",
+      "source_ids": {
+        "rss_guid": "https://funding.fru.dev/rounds/robbyant-series-a-2026-12",
+        "newsroom_feed": "funding-index"
+      },
+      "categories": [
+        "Robotics"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Aniai raised $15M (Series A) [unverified]",
+      "canonical_url": "https://funding.fru.dev/rounds/aniai-series-a-2026-12",
+      "publisher": "Funding Index",
+      "published_at": "2026-12-28T12:00:00.000Z",
+      "fetched_at": "2026-12-30T18:20:19.580Z",
+      "excerpt": "Foodservice robotics manufacturer enters mass production; stackable Alpha Grill brings automation to mid- and high-volume kitchens without a remodel.",
+      "source_ids": {
+        "rss_guid": "https://funding.fru.dev/rounds/aniai-series-a-2026-12",
+        "newsroom_feed": "funding-index"
+      },
+      "categories": [
+        "Robotics"
+      ],
+      "adapter": "newsroom-rss"
+    }
+  ]
+}

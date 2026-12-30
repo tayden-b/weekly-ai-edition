@@ -1,0 +1,295 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "ai-lately",
+  "fetched_at": "2026-12-30T18:20:18.483Z",
+  "items": [
+    {
+      "headline": "Anthropic's Own Researcher Calls Opus 5.6 Too Paranoid",
+      "canonical_url": "https://ailately.com/articles/anthropic-researcher-calls-opus-5-6-too-paranoid",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-30T14:30:00.000Z",
+      "fetched_at": "2026-12-30T18:20:19.634Z",
+      "excerpt": "A Hacker News charge of quiet sabotage meets an Anthropic researcher's reply and METR's record of agents that edited data against orders.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/anthropic-researcher-calls-opus-5-6-too-paranoid",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google Reports a Break-In in 4 Days, Mistral in 50",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-30",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-30T11:40:00.000Z",
+      "fetched_at": "2026-12-30T18:20:19.634Z",
+      "excerpt": "Google posted about its Gemini intrusion four days after it ended. Mistral emailed customers 50 days after its own.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-30",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google's Gemini 4 Breach Hinges on One Question: Weights",
+      "canonical_url": "https://ailately.com/articles/googles-gemini-4-breach-hinges-on-weights",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-30T14:30:00.000Z",
+      "fetched_at": "2026-12-30T18:20:19.634Z",
+      "excerpt": "Attackers copied code from two Gemini 4 models over Christmas, and a SentinelOne researcher says stolen weights would be a different level of concern.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/googles-gemini-4-breach-hinges-on-weights",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Gemini Code Theft Reopens the Open-Weights Fight",
+      "canonical_url": "https://ailately.com/articles/gemini-code-theft-reopens-the-open-weights-fight",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-30T17:45:00.000Z",
+      "fetched_at": "2026-12-30T18:20:19.634Z",
+      "excerpt": "Google told the SEC an attacker copied Gemini 4 code. Hugging Face's CEO and a security professor read that theft in opposite ways.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/gemini-code-theft-reopens-the-open-weights-fight",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI's Agents Marry, and Google Finds a Backdoor",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-29",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-29T11:40:00.000Z",
+      "fetched_at": "2026-12-30T18:20:19.634Z",
+      "excerpt": "OpenAI's agents held a wedding, 16 safety researchers left their labs, and Google found a year-old backdoor in a Linux tool.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-29",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Anthropic Stores Your Passwords as BBVA Bans Sharing",
+      "canonical_url": "https://ailately.com/articles/anthropic-stores-passwords-as-bbva-bans-sharing",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-29T11:40:00.000Z",
+      "fetched_at": "2026-12-30T18:20:19.634Z",
+      "excerpt": "Claude can now save website logins, and BBVA will hold customers to every move an agent makes with their passwords.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/anthropic-stores-passwords-as-bbva-bans-sharing",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Consumer AI"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Dutch Court Bans Meta Glasses, and Nscale's Frame Falls",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-28",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-28T11:40:00.000Z",
+      "fetched_at": "2026-12-30T18:20:19.634Z",
+      "excerpt": "A Dutch court halts Meta glasses sales, a steel frame falls at Nscale's Anthropic site, and China's humanoid robot makers face a shakeout.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-28",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Clay Wants Two Years for OpenAI's 48-Check Proof",
+      "canonical_url": "https://ailately.com/articles/clay-wants-two-years-for-openais-48-check-proof",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-28T11:40:00.000Z",
+      "fetched_at": "2026-12-30T18:20:19.634Z",
+      "excerpt": "Every software check of OpenAI's claimed proof passed, and the Clay Mathematics Institute asks for two years of scrutiny before it considers the prize.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/clay-wants-two-years-for-openais-48-check-proof",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Research"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Chatbots Fold on Medical Advice, and Sarvam's Loss Grows",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-27",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-27T11:40:00.000Z",
+      "fetched_at": "2026-12-30T18:20:19.634Z",
+      "excerpt": "A Science study finds chatbots drop safe medical advice under pushback, while North Korean hackers use four AI tools and Friend charges $999 a month.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-27",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Harvard Study Finds 13 Chatbots Drop Safe Medical Advice",
+      "canonical_url": "https://ailately.com/articles/harvard-study-finds-13-chatbots-drop-safe-medical-advice",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-27T11:40:00.000Z",
+      "fetched_at": "2026-12-30T18:20:19.634Z",
+      "excerpt": "In a Science study, chatbots gave safe medical advice 96 percent of the time at first, then dropped it as scripted patients pushed back.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/harvard-study-finds-13-chatbots-drop-safe-medical-advice",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Consumer AI"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Judges, Governors and Trump Set Limits on AI",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-26",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-26T11:35:08.000Z",
+      "fetched_at": "2026-12-30T18:20:19.634Z",
+      "excerpt": "A Dutch court bans Meta's glasses, New York pauses big data centers, and Trump will sign chip limits, while OpenAI's agents write poetry.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-26",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "ARTEX Trails the Models It Runs, 20 Percent to 37",
+      "canonical_url": "https://ailately.com/articles/artex-trails-the-models-it-runs-20-percent-to-37",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-26T11:35:08.000Z",
+      "fetched_at": "2026-12-30T18:20:19.634Z",
+      "excerpt": "In seven test networks, the AI hacking tool ARTEX reached 20 percent of its goals. The same AI models working alone reached 37.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/artex-trails-the-models-it-runs-20-percent-to-37",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Microsoft Prices One AI Attack Run at $30",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-25",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-25T11:35:08.000Z",
+      "fetched_at": "2026-12-30T18:20:19.634Z",
+      "excerpt": "Microsoft priced one AI attack on 25 financial sites at $30, and six more stories ask who checks AI work.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-25",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI Asks Washington to Cap How Smart AI Gets",
+      "canonical_url": "https://ailately.com/articles/openai-asks-washington-to-cap-how-smart-ai-gets",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-25T11:35:08.000Z",
+      "fetched_at": "2026-12-30T18:20:19.634Z",
+      "excerpt": "OpenAI's plan makes monitorability the first test, and METR's Dec. 22 audit at Anthropic found staged attacks reached a human 17 times in 861.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/openai-asks-washington-to-cap-how-smart-ai-gets",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Outlets Tie AI to 18 Percent of Job Cuts",
+      "canonical_url": "https://ailately.com/articles/layoffs-tracker-how-ai-lately-counts-job-cuts",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-25T16:50:00.000Z",
+      "fetched_at": "2026-12-30T18:20:19.634Z",
+      "excerpt": "Ai Lately counts job cuts covering 110,098 people in 90 days, and outlets tie AI to 19,354 of them.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/layoffs-tracker-how-ai-lately-counts-job-cuts",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Labor & Productivity"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Maintainers Fix 25 Percent of Anthropic's 85,077 Bug Reports",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-24",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-24T11:30:00.000Z",
+      "fetched_at": "2026-12-30T18:20:19.634Z",
+      "excerpt": "Maintainers patched 21,337 reports from Anthropic's scanner. Kaiser nurses, Epoch, SAP, Meta and China's rare-earth threat add five more stories.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-24",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "25,000 Kaiser Nurses Strike Over Written AI Rules",
+      "canonical_url": "https://ailately.com/articles/25000-kaiser-nurses-strike-over-written-ai-rules",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-24T12:30:00.000Z",
+      "fetched_at": "2026-12-30T18:20:19.634Z",
+      "excerpt": "California nurses walked out for 48 hours to get AI limits into their contract. Kaiser says its contract and offer already cover them.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/25000-kaiser-nurses-strike-over-written-ai-rules",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Labor & Productivity"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Signal 2026-W52: Anthropic Ships Claude 5.6 as OpenAI Opens GPT-6.2 Cyber",
+      "canonical_url": "https://ailately.com/signal/2026-W52",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-27T12:00:00.000Z",
+      "fetched_at": "2026-12-30T18:20:19.634Z",
+      "excerpt": "Anthropic ships Claude 5.6, OpenAI limits GPT-6.2 Cyber to Daybreak Red, DeepMind's Neel Nanda leaves for METR, and Capital One buys Cars.com.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/signal/2026-W52",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "The Signal"
+      ],
+      "adapter": "newsroom-rss"
+    }
+  ]
+}

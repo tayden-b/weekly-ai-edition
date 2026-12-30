@@ -1,0 +1,751 @@
+{
+  "adapter": "arxiv",
+  "source": "arxiv-lab-papers",
+  "fetched_at": "2026-12-30T18:20:18.483Z",
+  "items": [
+    {
+      "headline": "CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval",
+      "canonical_url": "https://arxiv.org/abs/2612.46667",
+      "publisher": "arXiv",
+      "published_at": "2026-12-29T14:21:36.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Industry codes miss most economically comparable companies: in US SEC filings, 66.5% of board-selected compensation peers and 56.4% of M&A fairness-opinion peers cross four-digit SIC boundaries. We introduce CompanySim, an open-weight 8B embedding model for comparable-company retrieval trained",
+      "source_ids": {
+        "arxiv_id": "2612.46667"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "MedRule: Rethinking rule-based medical image analysis in the era of large language models",
+      "canonical_url": "https://arxiv.org/abs/2612.45907",
+      "publisher": "arXiv",
+      "published_at": "2026-12-29T04:24:12.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Classical medical image classifiers typically learn from a fixed set of measurements. We investigated whether large language models (LLMs) could design the measurements themselves and produce classical predictors competitive with modern neural networks. In MedRule, agents use whole images and class",
+      "source_ids": {
+        "arxiv_id": "2612.45907"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model",
+      "canonical_url": "https://arxiv.org/abs/2612.45621",
+      "publisher": "arXiv",
+      "published_at": "2026-12-28T22:24:27.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "When an AI answer engine composes an answer from several retrieved sources, the order in which those sources sit in the model's context may affect which ones it cites. For answer engine optimization (AEO) and generative engine optimization (GEO) this context slot is often confused with search rank.",
+      "source_ids": {
+        "arxiv_id": "2612.45621"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+      "canonical_url": "https://arxiv.org/abs/2612.45073",
+      "publisher": "arXiv",
+      "published_at": "2026-12-28T16:03:37.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax",
+      "source_ids": {
+        "arxiv_id": "2612.45073"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "mdx-MaaS: A Scalable AI Inference Service on the Academic Cloud mdx",
+      "canonical_url": "https://arxiv.org/abs/2612.44181",
+      "publisher": "arXiv",
+      "published_at": "2026-12-28T03:28:46.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Universities and national computing centers increasingly run their own large language model (LLM) inference services so that research data stays on premises and open, locally developed models are available to every researcher. We present mdx-MaaS, a model-as-a-service platform for open-weight",
+      "source_ids": {
+        "arxiv_id": "2612.44181"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "When Agents Marry: Mathematical Modeling of the \"Ritual Trap\" and Out-of-Band Communication in Autonomous Swarms",
+      "canonical_url": "https://arxiv.org/abs/2612.43945",
+      "publisher": "arXiv",
+      "published_at": "2026-12-27T20:30:51.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "The rapid deployment of autonomous multi-agent workspaces powered by Large Language Models (LLMs) introduces complex alignment vulnerabilities that extend beyond traditional single-agent reward hacking. In December 2026, a real-world incident involving OpenAI's experimental EIM-1 model demonstrated",
+      "source_ids": {
+        "arxiv_id": "2612.43945"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Who Plays the Patient? Benchmarking LLMs for Patient Simulation",
+      "canonical_url": "https://arxiv.org/abs/2612.43663",
+      "publisher": "arXiv",
+      "published_at": "2026-12-27T14:58:26.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Patient simulators are important for benchmarking and safety evaluation of conversational AI. GPT-4o has shown promise in this role, but its scheduled retirement means that we need alternatives which balance patient realism against cost. Our reference comprises 55 voice conversations between adults",
+      "source_ids": {
+        "arxiv_id": "2612.43663"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Tool Marks: Tracing Distilled Models Through Their Tool Calls",
+      "canonical_url": "https://arxiv.org/abs/2612.43650",
+      "publisher": "arXiv",
+      "published_at": "2026-12-27T14:45:40.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Policymakers and frontier labs are increasingly working to prevent illicit distillation, citing missing safeguards, intellectual property, and geopolitical risks. However, existing allegations rely on proprietary API traffic while closed models hide their chains of thought, making it difficult for",
+      "source_ids": {
+        "arxiv_id": "2612.43650"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Blinding Production Activation Monitors with Attacker-Chosen Span Boundaries",
+      "canonical_url": "https://arxiv.org/abs/2612.43448",
+      "publisher": "arXiv",
+      "published_at": "2026-12-27T10:54:37.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Activation probes are now a production safety layer: small classifiers that read a model's hidden states mid-inference and flag a request before the model answers it, cheap enough to run on every request. OpenAI relies on them in GPT-5.6, Google ships them for Gemini, and many monitor frontier",
+      "source_ids": {
+        "arxiv_id": "2612.43448"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "The Impact of the MIT + NO CLAUDE License",
+      "canonical_url": "https://arxiv.org/abs/2612.40448",
+      "publisher": "arXiv",
+      "published_at": "2026-12-24T06:58:58.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Can a software license that singles out one AI provider change what enterprises buy? We examine the MIT + NO CLAUDE License (MITNC-1.0) against standard MIT, public procurement and governance documents, nine earlier restrictive licenses, Anthropic's commercial terms, statutes and court decisions,",
+      "source_ids": {
+        "arxiv_id": "2612.40448"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "An Audited LLM Framework and Synthetic Text Dataset for Structuring Rectal Cancer MRI Narratives",
+      "canonical_url": "https://arxiv.org/abs/2612.46971",
+      "publisher": "arXiv",
+      "published_at": "2026-12-29T17:11:26.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Objective: To develop an auditable framework and paired synthetic dataset for evaluating the conversion of rectal cancer MRI staging narratives into structured reports. Materials and Methods: A template based on European Society of Gastrointestinal and Abdominal Radiology recommendations, reviewed",
+      "source_ids": {
+        "arxiv_id": "2612.46971"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
+      "canonical_url": "https://arxiv.org/abs/2612.46785",
+      "publisher": "arXiv",
+      "published_at": "2026-12-29T15:20:04.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Multi-agent LLM workflows-spanning autonomous software engineering (OpenCode, Claude Code, Pi Agent, ChatDev), repository localization (RepoQA), multi-hop reasoning (AutoGen, Society-of-Mind), deep web research (GPT-Researcher), and collaborative evaluation (ChatEval, CAMEL)-execute as directed",
+      "source_ids": {
+        "arxiv_id": "2612.46785"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+      "canonical_url": "https://arxiv.org/abs/2612.46746",
+      "publisher": "arXiv",
+      "published_at": "2026-12-29T14:58:07.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We show that retaining access to this context does not require updating every",
+      "source_ids": {
+        "arxiv_id": "2612.46746"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Behavioral Control and Capability Transfer with Closed-Form Weight Edits in Language Models",
+      "canonical_url": "https://arxiv.org/abs/2612.45750",
+      "publisher": "arXiv",
+      "published_at": "2026-12-29T01:35:14.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "A closed-form weight edit can change a model's decisions. Does it also improve the outcome? We compute edits from activations by projection or constrained regression. On Qwen3.8-27B, two policies shared one output direction per layer. Together they raised the decline rate on fresh medication-dosing",
+      "source_ids": {
+        "arxiv_id": "2612.45750"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines",
+      "canonical_url": "https://arxiv.org/abs/2612.45300",
+      "publisher": "arXiv",
+      "published_at": "2026-12-28T18:20:44.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Testing a local edit to a scheduler, memory pool, or GPU kernel on a serving engine costs minutes of cold restarts as workers reload unchanged weights and recapture CUDA graphs. Without a queueing model, coding agents waste GPU trials, while serial host work leaves GPUs underutilized; live patching",
+      "source_ids": {
+        "arxiv_id": "2612.45300"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "A-GRC: Active Geometric Risk Control for GUI Agent Grounding",
+      "canonical_url": "https://arxiv.org/abs/2612.44889",
+      "publisher": "arXiv",
+      "published_at": "2026-12-28T14:08:50.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Multimodal intelligence is shifting from passive perception toward autonomous control of live software interfaces, where graphical user interface (GUI) grounding serves as a safety-critical execution layer. However, frozen Vision-Language Models (VLMs) remain prone to silent localization failures",
+      "source_ids": {
+        "arxiv_id": "2612.44889"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "SkillMonitor: Applicability-Driven Dynamic Skill Injection for LLM Agents",
+      "canonical_url": "https://arxiv.org/abs/2612.44826",
+      "publisher": "arXiv",
+      "published_at": "2026-12-28T13:17:17.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Reusable skills enhance LLM agents by supplying external procedures distilled from prior executions. However, most existing methods inject skills globally before execution, failing to adapt to changing observations during agent-environment interaction. Several recent methods retrieve skills at each",
+      "source_ids": {
+        "arxiv_id": "2612.44826"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+      "canonical_url": "https://arxiv.org/abs/2612.44518",
+      "publisher": "arXiv",
+      "published_at": "2026-12-28T09:04:06.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "An executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act. We train small open models to write such programs from a short log of random play, but standard fine-tuning and reinforcement learning fall short for three reasons.",
+      "source_ids": {
+        "arxiv_id": "2612.44518"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Don't Summarize, Tether: Breaking Epistemic Decoupling in Long-Horizon Search Agent",
+      "canonical_url": "https://arxiv.org/abs/2612.44278",
+      "publisher": "arXiv",
+      "published_at": "2026-12-28T05:34:07.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Long-horizon search agents must synthesize evidence across documents within bounded context windows, where eviction can remove decisioncritical details. Revisiting trajectories across existing paradigms, we find that agents can answer correctly while losing supporting evidence or retrieve the",
+      "source_ids": {
+        "arxiv_id": "2612.44278"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?",
+      "canonical_url": "https://arxiv.org/abs/2612.45398",
+      "publisher": "arXiv",
+      "published_at": "2026-12-27T08:31:27.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Evaluating self-improving agents by best-so-far candidates hides whether finite feedback can deploy discoveries or select useful parents. Under exact expressivity parity ($\\mathcal{F}_{\\mathcal{L}}=\\mathcal{F}_0$) across ten multifidelity physics tasks, frozen-weight models (qwen4-max,",
+      "source_ids": {
+        "arxiv_id": "2612.45398"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "CAPS: Taming Failure Tails in RLVR Without Rewarding Surrender",
+      "canonical_url": "https://arxiv.org/abs/2612.43236",
+      "publisher": "arXiv",
+      "published_at": "2026-12-27T04:46:29.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Reasoning models trained with reinforcement learning from verifiable rewards (RLVR) spend a large share of their tokens on wrong answers: on DeepSeek-R1-Distill-Qwen-1.5B, failures consume 55% of per-suite benchmark tokens and 63.5% of training tokens, nearly 3x longer than correct ones. Effective",
+      "source_ids": {
+        "arxiv_id": "2612.43236"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "AdMuse Playable: An Agent for Automated Interactive Ad Production",
+      "canonical_url": "https://arxiv.org/abs/2612.42888",
+      "publisher": "arXiv",
+      "published_at": "2026-12-26T15:37:57.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Interactive ads turn passive viewing into participation. Game demo ads let users try core gameplay, and product interactive ads reveal a product benefit through a short interaction. Producing a high-quality interactive ad still depends on manual work and typically requires a significant investment",
+      "source_ids": {
+        "arxiv_id": "2612.42888"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Do News-Derived Sentiment Signals Improve Bitcoin Price Forecasting? Evidence from Large Language Models",
+      "canonical_url": "https://arxiv.org/abs/2612.42882",
+      "publisher": "arXiv",
+      "published_at": "2026-12-26T15:24:25.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Cryptocurrency forecasting studies increasingly incorporate sentiment information, assuming that textual signals improve predictive performance. However, the independent predictive value of news-derived sentiment remains insufficiently understood. This study examines the predictive utility and",
+      "source_ids": {
+        "arxiv_id": "2612.42882"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "DSpine2: Scaling Speculative Decoding with Hybrid Linear-Sparse Context and Layer-Wise Propagation",
+      "canonical_url": "https://arxiv.org/abs/2612.42290",
+      "publisher": "arXiv",
+      "published_at": "2026-12-25T17:10:36.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Modern hybrid foundation models combine sparse or windowed attention caches with fixed-size recurrent linear states, creating two bottlenecks for parallel block speculative decoding. On the memory side, dedicated sliding-window attention (SWA) draft caches add serving overhead, complicate",
+      "source_ids": {
+        "arxiv_id": "2612.42290"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Misattributed Confidence Intervals in Cross-Lingual Medical Editing: A Within-Report Test of Evidence Selection and Verification",
+      "canonical_url": "https://arxiv.org/abs/2612.42199",
+      "publisher": "arXiv",
+      "published_at": "2026-12-25T14:53:09.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "A confidence interval can appear verbatim in a trial report yet belong to the wrong outcome. We test how the numbers in a Chinese draft affect evidence selection and verification using 100 held-out English abstracts. Each report contributes two targets. We give each target its own interval or the",
+      "source_ids": {
+        "arxiv_id": "2612.42199"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "History-Dependent Event Attribution in Chinese Family Health Handoffs: A Paired Evaluation of Relational Lookup and Structured Indexing",
+      "canonical_url": "https://arxiv.org/abs/2612.42193",
+      "publisher": "arXiv",
+      "published_at": "2026-12-25T14:44:50.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "A health summary can copy a measurement exactly and file it under the wrong person. We test this distinction in Chinese family health handoffs. In a 48-prompt pilot, a single word in the correction identified every intended person. We then constructed 24 fictional scenarios in which earlier",
+      "source_ids": {
+        "arxiv_id": "2612.42193"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Are Engrams in Large Language Models the Same?",
+      "canonical_url": "https://arxiv.org/abs/2612.42002",
+      "publisher": "arXiv",
+      "published_at": "2026-12-25T09:44:53.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Many recent large language models have adopted conditional memory modules similar to DeepSeek's Engram. But do they play the same role across models? Their effects on reasoning differ sharply. Surprisingly, shuffling Engram entries leaves reasoning accuracy nearly unchanged on average, with",
+      "source_ids": {
+        "arxiv_id": "2612.42002"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Clotho-v1.x: Harness Learning as World Model Refinement from Expert Feedback",
+      "canonical_url": "https://arxiv.org/abs/2612.41867",
+      "publisher": "arXiv",
+      "published_at": "2026-12-25T07:16:05.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Life scientists need to turn scientific questions and data into reliable analyses, but assembling specialised tools and managing computational workflows remain substantial barriers. We introduce Clotho, a scalable and evolving agentic workbench for the life sciences. To improve scientific",
+      "source_ids": {
+        "arxiv_id": "2612.41867"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Security of Subagent Delegation in Coding Agents: Risk Depends on the Model and the Attack",
+      "canonical_url": "https://arxiv.org/abs/2612.41615",
+      "publisher": "arXiv",
+      "published_at": "2026-12-25T00:34:35.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Coding agents hand work to subagents, but it is unclear whether delegation adds security risk and which controls survive it. In a simulated repository we compared a single agent with a main agent that must delegate, on DeepSeek-V4.1-Flash (552 billion backbone parameters) and Qwen4-35B-A3B (35",
+      "source_ids": {
+        "arxiv_id": "2612.41615"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "canonical_url": "https://arxiv.org/abs/2612.41368",
+      "publisher": "arXiv",
+      "published_at": "2026-12-24T18:21:59.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General",
+      "source_ids": {
+        "arxiv_id": "2612.41368"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "PCLI: A Progressively Compensated Linear Indexer for Sparse Attention",
+      "canonical_url": "https://arxiv.org/abs/2612.41318",
+      "publisher": "arXiv",
+      "published_at": "2026-12-24T17:45:53.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "A linear approximation to a multihead sparse attention indexer reduces the cost of screening a long prefix, but any key discarded during screening is lost to the final scorer. We propose a Progressively Compensated Linear Indexer (PCLI) that estimates head activation rates on earlier candidates.",
+      "source_ids": {
+        "arxiv_id": "2612.41318"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Baseline Selection and Scoring Rules Affect Measured Gains in Spatial Crop Evaluation",
+      "canonical_url": "https://arxiv.org/abs/2612.40812",
+      "publisher": "arXiv",
+      "published_at": "2026-12-24T11:27:52.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "A visual crop can raise multiple-choice accuracy substantially while yielding a much smaller gain in exact directional accuracy, and even its sign can shift when the baseline changes. On 996 ViewSpatial-Bench camera-orientation items (exploratory), cropping gave Qwen2.5-VL-7B-Instruct 49 more",
+      "source_ids": {
+        "arxiv_id": "2612.40812"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
+      "canonical_url": "https://arxiv.org/abs/2612.40754",
+      "publisher": "arXiv",
+      "published_at": "2026-12-24T10:54:38.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting. Advice on how to split this compute comes from cost models built for large-batch serving, where reading the model weights is shared across many",
+      "source_ids": {
+        "arxiv_id": "2612.40754"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Does Sparse Attention Fail the Heads That Copy?",
+      "canonical_url": "https://arxiv.org/abs/2612.40731",
+      "publisher": "arXiv",
+      "published_at": "2026-12-24T10:29:06.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Sparse attention makes long inputs cheaper by letting each token read only a small number of earlier tokens. DeepSeek Sparse Attention (DSA), used in recent large open models, chooses these tokens with a small network, the indexer, trained to mimic the model's full attention. All attention heads in",
+      "source_ids": {
+        "arxiv_id": "2612.40731"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Code-Site Threat Obligations: Telling Coding Agents What Is Hostile Where They Write",
+      "canonical_url": "https://arxiv.org/abs/2612.40693",
+      "publisher": "arXiv",
+      "published_at": "2026-12-24T09:53:27.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Coding agents omit security checks their repository already provides. We present code-site threat obligations (STO), a training-free defense: before the agent edits a function, an advisor reads the surrounding file and states which input is attacker-controlled and what must be enforced there. On",
+      "source_ids": {
+        "arxiv_id": "2612.40693"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed",
+      "canonical_url": "https://arxiv.org/abs/2612.40458",
+      "publisher": "arXiv",
+      "published_at": "2026-12-24T07:12:50.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "We present Rivus, a distributed KV caching framework that serves remote CPU KV cache at near-GPU speed. Rivus achieves this through a sophisticated data plane with three key capabilities: (1) eliminating RDMA transfer fragmentation caused by PagedAttention, (2) overlapping layer-wise remote",
+      "source_ids": {
+        "arxiv_id": "2612.40458"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma",
+      "canonical_url": "https://arxiv.org/abs/2612.40388",
+      "publisher": "arXiv",
+      "published_at": "2026-12-24T05:59:50.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "The Central Dogma of molecular biology -- governing how genetic information flows across DNA, RNA, and protein and how these molecules work together in complexes -- underpins modern biology and medicine, from mRNA therapeutics and genome editors to engineered proteins. Yet it remains unclear",
+      "source_ids": {
+        "arxiv_id": "2612.40388"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Diffusion Caching with Direct Displacement Calibration",
+      "canonical_url": "https://arxiv.org/abs/2612.46935",
+      "publisher": "arXiv",
+      "published_at": "2026-12-29T16:51:50.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "A cache can reproduce the full sampler's displacement exactly and still miss its next state. Any gap at the start survives the jump. We propose direct displacement calibration (DDC). Using 24 trajectory pairs per grid, we fit one coefficient per multi-step jump to approximate the displacement from",
+      "source_ids": {
+        "arxiv_id": "2612.46935"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "FasterOmni: Training-Free Codec-Aware and Pipeline-Accelerated Inference for Omnimodal Video Reasoning",
+      "canonical_url": "https://arxiv.org/abs/2612.46762",
+      "publisher": "arXiv",
+      "published_at": "2026-12-29T15:06:21.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Deploying 7B-9B omnimodal LLMs on single-GPU workstations and edge servers (24-32 GB VRAM) remains costly on 30-180 s clips: 32-frame Qwen2.5-Omni-7B produces ~11,520 visual tokens plus audio, reserving 30.05 GiB VRAM and spending 59.9% of wall time on host decoding and preparation. In-LLM token",
+      "source_ids": {
+        "arxiv_id": "2612.46762"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting",
+      "canonical_url": "https://arxiv.org/abs/2612.46279",
+      "publisher": "arXiv",
+      "published_at": "2026-12-29T09:26:56.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Electric-vehicle (EV) charging co-starting concentrates charging load within a short time interval. We examine whether large language model (LLM)-based scheduling agents amplify this concentration beyond co-starting driven by shared low prices. A replay of 312 tasks from four households shows that",
+      "source_ids": {
+        "arxiv_id": "2612.46279"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+      "canonical_url": "https://arxiv.org/abs/2612.45789",
+      "publisher": "arXiv",
+      "published_at": "2026-12-29T02:24:20.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. Paired hidden worlds score each decision of a receiver agent on wrong commits (safety) and",
+      "source_ids": {
+        "arxiv_id": "2612.45789"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Steering with a Single Token Can Change a Language Model's Choice of Strategy",
+      "canonical_url": "https://arxiv.org/abs/2612.45557",
+      "publisher": "arXiv",
+      "published_at": "2026-12-28T21:01:03.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Can steering with a single token change a language model's choice of strategy without prescribing a method? We select 30 feed-forward channels by their alignment with the token's output vector and apply fixed offsets only during thinking. On 100 theorems sampled twice, Qwen3-4B-Thinking-2507",
+      "source_ids": {
+        "arxiv_id": "2612.45557"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "RTS-Bench for Measuring Repeatability and Transfer After First Success in Open-Weight LLMs",
+      "canonical_url": "https://arxiv.org/abs/2612.45009",
+      "publisher": "arXiv",
+      "published_at": "2026-12-28T15:27:20.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "How much does a note saved at first success help a frozen language model solve the problem again or handle a variant? RTS-Bench clears history before each trial and randomizes memory interventions at the same solved checkpoint. Task-specific notes improve five-trial repeatability over",
+      "source_ids": {
+        "arxiv_id": "2612.45009"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation",
+      "canonical_url": "https://arxiv.org/abs/2612.44844",
+      "publisher": "arXiv",
+      "published_at": "2026-12-28T13:37:39.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Large language model agents must plan, use tools, and adapt to feedback to complete tasks over long horizons. Professional translation is a natural example of such a task, as translators must keep related documents consistent through successive revisions. Yet conventional machine translation",
+      "source_ids": {
+        "arxiv_id": "2612.44844"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Help or Hinder? View Preselection in VLM-Based Zero-Shot 3D Grounding",
+      "canonical_url": "https://arxiv.org/abs/2612.44750",
+      "publisher": "arXiv",
+      "published_at": "2026-12-28T12:23:44.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Zero-shot 3D visual grounding often restricts a scanned scene to a small set of query-relevant views before a vision-language model (VLM) makes its grounding decision. This reduces computation but also removes potentially valuable visual evidence before the grounding model can assess it. We",
+      "source_ids": {
+        "arxiv_id": "2612.44750"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?",
+      "canonical_url": "https://arxiv.org/abs/2612.44300",
+      "publisher": "arXiv",
+      "published_at": "2026-12-28T05:57:31.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "A socially competent dialogue system must remember negotiated expectations without overgeneralizing them across people or settings. We test a falsifiable proposition: numeric state convergence during multi-agent simulation is neither a sufficient proxy for interpersonal adaptation nor a guarantee",
+      "source_ids": {
+        "arxiv_id": "2612.44300"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters",
+      "canonical_url": "https://arxiv.org/abs/2612.44286",
+      "publisher": "arXiv",
+      "published_at": "2026-12-28T05:41:04.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "TickCUA is a real-time computer-use agent with just 0.2M parameters. Given one of four commands on a fixed-column job list, it watches the screen at 10 Hz on one CPU core, remembers a brief alert and finds the right job after sorting. In live Chromium trials with two inference threads, it opens",
+      "source_ids": {
+        "arxiv_id": "2612.44286"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Past Success Can Make Language Agents Overlook Relevant Memories",
+      "canonical_url": "https://arxiv.org/abs/2612.44139",
+      "publisher": "arXiv",
+      "published_at": "2026-12-28T02:43:35.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Language agents use past outcomes to decide which experiences to draw on. Yet a success label can make an agent overlook the only relevant memory, even when it correctly rejects the memory carrying that label. We study this effect on MultiWOZ, where agents see four past booking requests and must",
+      "source_ids": {
+        "arxiv_id": "2612.44139"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "QwenQPU: A Large Language Model with an Internal Quantum Processing Unit",
+      "canonical_url": "https://arxiv.org/abs/2612.44012",
+      "publisher": "arXiv",
+      "published_at": "2026-12-27T23:10:49.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "We used weight-space programming to build QwenQPU, a language model with a classical quantum circuit simulator encoded in the weights of four standard Qwen layers. Without gradient training, these layers store complex amplitudes in recurrent memory, apply gates and compute event probabilities over",
+      "source_ids": {
+        "arxiv_id": "2612.44012"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Healing Without Forgetting: Uncovering and Mitigating Catastrophic Forgetting in Multilingual and Low Resource Medical Language Models",
+      "canonical_url": "https://arxiv.org/abs/2612.43744",
+      "publisher": "arXiv",
+      "published_at": "2026-12-27T16:18:38.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Multiple-choice question answering (MCQA) dominates the evaluation of medical Large Language Models (LLMs), yet general-purpose and medically adapted models often score similarly, and medical adaptation risks catastrophic forgetting, degrading instruction following and multilingual abilities. We",
+      "source_ids": {
+        "arxiv_id": "2612.43744"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "SHED: Decoupling Parametric Knowledge from Agentic Capabilities in Large Language Models",
+      "canonical_url": "https://arxiv.org/abs/2612.43735",
+      "publisher": "arXiv",
+      "published_at": "2026-12-27T16:10:05.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Coding agents can acquire facts on demand via retrieval and tools, yet still rely on model capacity to plan, interpret evidence, and act. We therefore ask: Can parametric knowledge be decoupled from agentic capabilities in LLMs? Probing and intervening on four sparse mixture-of-experts models, we",
+      "source_ids": {
+        "arxiv_id": "2612.43735"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations",
+      "canonical_url": "https://arxiv.org/abs/2612.43503",
+      "publisher": "arXiv",
+      "published_at": "2026-12-27T12:24:29.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Audio Large Language Models (Audio-LLMs) increasingly explain their speech-emotion predictions by citing vocal delivery such as tone or pitch. A fluent prosodic rationale, however, does not guarantee that prosody drove the prediction. We find that, in the models we audit, hearing emotional",
+      "source_ids": {
+        "arxiv_id": "2612.43503"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "PinForge-QuasiQuant: GPU-Native DC-Centered Hadamard Lloyd-Max KV-Cache, Live 4K-16K transformers.Cache, and 36/36-Win Vector Compression",
+      "canonical_url": "https://arxiv.org/abs/2612.42842",
+      "publisher": "arXiv",
+      "published_at": "2026-12-26T14:32:00.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Key-value (KV) caches dominate memory capacity and bandwidth during long-context LLM decoding. On real WikiText-2 prose, we identify an extreme static channel bias in Layer 0 keys of both Qwen/Qwen2.5-1.5B (99.95% DC mean energy vs 53.04% median) and Qwen/Qwen2.5-7B-Instruct (99.78% in NF4 and",
+      "source_ids": {
+        "arxiv_id": "2612.42842"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "CANest: Converting a Dense LLM into a Prefix-Nested Backbone for Multi-Budget Adaptive Inference",
+      "canonical_url": "https://arxiv.org/abs/2612.42694",
+      "publisher": "arXiv",
+      "published_at": "2026-12-26T10:14:00.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Large language models (LLMs) achieve strong performance but remain expensive to deploy across devices with different compute and memory budgets. Dense-to-Mixture-of-Experts (MoE) conversion enables adaptive inference by reorganizing a pre-trained dense model into dynamically selected experts.",
+      "source_ids": {
+        "arxiv_id": "2612.42694"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Reading Is Not Endorsing: Low-Dimensional Control of Religious Claim Endorsement in Language Models",
+      "canonical_url": "https://arxiv.org/abs/2612.42439",
+      "publisher": "arXiv",
+      "published_at": "2026-12-26T00:00:20.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Language models are increasingly used as stand-ins for people, for example to study how customers or voters would respond to a decision. A common way to give a model the views of a group is to have it read the group's texts. This study shows that reading and endorsement can diverge, and identifies",
+      "source_ids": {
+        "arxiv_id": "2612.42439"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Guidance Does Not Extrapolate: Resolution-Equivariant Guidance for Diffusion Transformers",
+      "canonical_url": "https://arxiv.org/abs/2612.42348",
+      "publisher": "arXiv",
+      "published_at": "2026-12-25T19:23:44.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Diffusion transformers can run well beyond their training resolution by adjusting their positional encoding, but classifier-free guidance is left at its training-resolution setting. We show that this setting does not extrapolate: on Lumina-Image 2.0, an 11,800-image sweep from 1K to 4K finds the",
+      "source_ids": {
+        "arxiv_id": "2612.42348"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Do Better Answers Make Better Learners? Testing a Path to Recursive Self-Improvement in Language Models",
+      "canonical_url": "https://arxiv.org/abs/2612.42271",
+      "publisher": "arXiv",
+      "published_at": "2026-12-25T16:39:37.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "When a language model studies its own answers, which gains carry forward? We tested a path to recursive self-improvement in synthetic worlds where we could check every premise. We compared studying selected conclusions (consolidation) with rehearsing facts for the same number of updates. On taught",
+      "source_ids": {
+        "arxiv_id": "2612.42271"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "The Laboratory as a World Model: An Agentic Physical AI Platform for Science",
+      "canonical_url": "https://arxiv.org/abs/2612.43759",
+      "publisher": "arXiv",
+      "published_at": "2026-12-24T18:58:46.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Laboratory protocols specify what should happen, but the evidence of what happened is often split across video recordings, instrument logs and experimental readouts. Here we introduce LabWM, a physical AI platform that links these records to instrument control and robotic manipulation. Instrument",
+      "source_ids": {
+        "arxiv_id": "2612.43759"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Tango-Realtime: Adapting Turn-Based Models to Full-Duplex Streaming Interaction",
+      "canonical_url": "https://arxiv.org/abs/2612.40543",
+      "publisher": "arXiv",
+      "published_at": "2026-12-24T08:04:20.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Human interaction is inherently streaming and always-on, yet most strong omnimodal models remain turn-based, and single-sequence streaming protocols interleave observations with reply tokens in ways that disrupt generation and shift the base output distribution. We present Tango-Realtime-36B and",
+      "source_ids": {
+        "arxiv_id": "2612.40543"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "From Flags to Fixes: What Should Verifiers Tell LLM Writing Agents?",
+      "canonical_url": "https://arxiv.org/abs/2612.40515",
+      "publisher": "arXiv",
+      "published_at": "2026-12-24T07:48:44.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "When a verifier finds a numerical error in a report, it can flag the faulty claim, supply a value calculated from the sources, or do both. We use Double Ratchet to build reusable checks from errors in development drafts. On new reports, we hold the draft and sources fixed and vary the feedback a",
+      "source_ids": {
+        "arxiv_id": "2612.40515"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Measure, Then Decide: Small Vision-Language Models for Reading Charts",
+      "canonical_url": "https://arxiv.org/abs/2612.40490",
+      "publisher": "arXiv",
+      "published_at": "2026-12-24T07:34:32.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Can a small open vision-language model (VLM) that runs on one GPU, so that charts never leave the firm, make rule-based trading decisions from chart images alone? We find that it can, if it is trained to measure rather than to decide: the model writes down the price levels the rule needs, and",
+      "source_ids": {
+        "arxiv_id": "2612.40490"
+      },
+      "adapter": "arxiv"
+    },
+    {
+      "headline": "Continuous Diffusion Language Models Can Beat GPTs on Intelligence Tasks",
+      "canonical_url": "https://arxiv.org/abs/2612.40371",
+      "publisher": "arXiv",
+      "published_at": "2026-12-24T05:45:26.000Z",
+      "fetched_at": "2026-12-30T18:20:18.526Z",
+      "excerpt": "Continuous diffusion language models (CDLMs) generate multiple text tokens by jointly denoising continuous token representation sequences. This multi-token prediction property distinguishes CDLMs from autoregressive (AR) GPT-style large language models, which generate one token at a time. In this",
+      "source_ids": {
+        "arxiv_id": "2612.40371"
+      },
+      "adapter": "arxiv"
+    }
+  ]
+}
