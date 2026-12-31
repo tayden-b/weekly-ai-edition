@@ -1,0 +1,85 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "ai-atlas",
+  "fetched_at": "2026-12-31T18:31:34.931Z",
+  "items": [
+    {
+      "headline": "Alibaba released Qwen-Image-3.5 as a closed API at $0.012 per image",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-30",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-30T21:00:00.000Z",
+      "fetched_at": "2026-12-31T18:31:36.527Z",
+      "excerpt": "Alibaba's Qwen team released Qwen-Image-3.5 on 30 December, an image generation and editing model sold only through Alibaba Cloud at $0.012 per standard image.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-30",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Moore Threads unveiled MTT S6000 chip with three times the S5000's AI compute",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-29",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-29T21:00:00.000Z",
+      "fetched_at": "2026-12-31T18:31:36.527Z",
+      "excerpt": "Moore Threads unveiled its MTT S6000 AI training chip on 29 December, which CEO Zhang Jianzhong says has three times the AI computing power of the S5000.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-29",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "AWS launched Bedrock Managed Agents for OpenAI, running the Codex harness in four regions",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-28",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-28T21:00:00.000Z",
+      "fetched_at": "2026-12-31T18:31:36.527Z",
+      "excerpt": "AWS launched Amazon Bedrock Managed Agents for OpenAI in preview on 28 December, running OpenAI's Codex agent harness as a managed service in four AWS regions with no extra fee during the preview.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-28",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Japan's NII released open LLM-jp-4.2 8B Thinking, scoring above its own 33B model",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-27",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-27T21:00:00.000Z",
+      "fetched_at": "2026-12-31T18:31:36.527Z",
+      "excerpt": "Japan's National Institute of Informatics released LLM-jp-4.2 8B Thinking on 25 December, an open 8.59 billion parameter model that NII reports at 67.14 on its own benchmark average, above its 33B model's 65.16.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-27",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI opened GPT-Ada to select partners, reporting 37.1 on GDPx chip design",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-26",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-26T21:00:00.000Z",
+      "fetched_at": "2026-12-31T18:31:36.527Z",
+      "excerpt": "OpenAI launched its Voyager programme on 21 December, giving a small group of companies and research organisations early access to GPT-Ada, which OpenAI reports scores 37.1 on GDPx chip design against 15.6 for Claude Fable 5.2.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-26",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Ant Group released Ling-3.3-flash with MIT weights, reporting 41 on Artificial Analysis index",
+      "canonical_url": "https://atlas.prashish.com/daily/2026-12-25",
+      "publisher": "AI Atlas",
+      "published_at": "2026-12-25T21:00:00.000Z",
+      "fetched_at": "2026-12-31T18:31:36.527Z",
+      "excerpt": "Ant Group released Ling-3.3-flash on 25 December, an open-weights model under the MIT license that Ant reports at 41 on the Artificial Analysis Intelligence Index, up from 30 for Ling-3.2-flash.",
+      "source_ids": {
+        "rss_guid": "https://atlas.prashish.com/daily/2026-12-25",
+        "newsroom_feed": "ai-atlas"
+      },
+      "adapter": "newsroom-rss"
+    }
+  ]
+}
