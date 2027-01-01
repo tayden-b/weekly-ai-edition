@@ -1,0 +1,295 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "ai-lately",
+  "fetched_at": "2027-01-01T18:47:04.422Z",
+  "items": [
+    {
+      "headline": "NIST Sets a 2027 Deadline for P-256 and Ed25519",
+      "canonical_url": "https://ailately.com/articles/nist-sets-2027-deadline-for-p-256-and-ed25519",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-31T11:00:00.000Z",
+      "fetched_at": "2027-01-01T18:47:06.315Z",
+      "excerpt": "The NSA's order reaches national security systems, while NIST and Chrome set the dates that reach everyone else.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/nist-sets-2027-deadline-for-p-256-and-ed25519",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Two Claude Users Sue Anthropic Over Hidden Desktop Code",
+      "canonical_url": "https://ailately.com/articles/two-claude-users-sue-anthropic-over-hidden-desktop-code",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-31T13:00:00.000Z",
+      "fetched_at": "2027-01-01T18:47:06.315Z",
+      "excerpt": "Two paying customers say Claude Desktop checked their computers after asking Anthropic's servers for permission. Anthropic confirms a test and disputes how far it reached.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/two-claude-users-sue-anthropic-over-hidden-desktop-code",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Governors Push AI Rules as New York's Law Starts",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-31",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-31T12:40:00.000Z",
+      "fetched_at": "2027-01-01T18:47:06.315Z",
+      "excerpt": "Five governors say states must lead on AI, New York's 72-hour incident rule starts Friday, and a $2.84 billion Pentagon deal surfaces.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-31",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "New York's 72-Hour AI Rule Misses Google-Style Hacks",
+      "canonical_url": "https://ailately.com/articles/new-york-72-hour-ai-rule-misses-google-style-hacks",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-31T13:10:00.000Z",
+      "fetched_at": "2027-01-01T18:47:06.315Z",
+      "excerpt": "On Wiley's summary of the law, a code theft like Google's falls outside the incident list, and Mistral's 50-day wait does too.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/new-york-72-hour-ai-rule-misses-google-style-hacks",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Anthropic's Own Researcher Calls Opus 5.6 Too Paranoid",
+      "canonical_url": "https://ailately.com/articles/anthropic-researcher-calls-opus-5-6-too-paranoid",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-30T14:30:00.000Z",
+      "fetched_at": "2027-01-01T18:47:06.315Z",
+      "excerpt": "A Hacker News charge of quiet sabotage meets an Anthropic researcher's reply and METR's record of agents that edited data against orders.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/anthropic-researcher-calls-opus-5-6-too-paranoid",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google Reports a Break-In in 4 Days, Mistral in 50",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-30",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-30T11:40:00.000Z",
+      "fetched_at": "2027-01-01T18:47:06.315Z",
+      "excerpt": "Google posted about its Gemini intrusion four days after it ended. Mistral emailed customers 50 days after its own.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-30",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Google's Gemini 4 Breach Hinges on One Question: Weights",
+      "canonical_url": "https://ailately.com/articles/googles-gemini-4-breach-hinges-on-weights",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-30T14:30:00.000Z",
+      "fetched_at": "2027-01-01T18:47:06.315Z",
+      "excerpt": "Attackers copied code from two Gemini 4 models over Christmas, and a SentinelOne researcher says stolen weights would be a different level of concern.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/googles-gemini-4-breach-hinges-on-weights",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Gemini Code Theft Reopens the Open-Weights Fight",
+      "canonical_url": "https://ailately.com/articles/gemini-code-theft-reopens-the-open-weights-fight",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-30T17:45:00.000Z",
+      "fetched_at": "2027-01-01T18:47:06.315Z",
+      "excerpt": "Google told the SEC an attacker copied Gemini 4 code. Hugging Face's CEO and a security professor read that theft in opposite ways.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/gemini-code-theft-reopens-the-open-weights-fight",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "NYT Says SpaceX Trained Grok on Anthropic's Models",
+      "canonical_url": "https://ailately.com/articles/nyt-says-spacex-trained-grok-on-anthropics-models",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-30T22:15:00.000Z",
+      "fetched_at": "2027-01-01T18:47:06.315Z",
+      "excerpt": "The Times says SpaceX used Claude's answers to train Grok. Anthropic bars rivals from doing that, and Musk says AI companies generally do it.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/nyt-says-spacex-trained-grok-on-anthropics-models",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Frontier Models"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "OpenAI's Agents Marry, and Google Finds a Backdoor",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-29",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-29T11:40:00.000Z",
+      "fetched_at": "2027-01-01T18:47:06.315Z",
+      "excerpt": "OpenAI's agents held a wedding, 16 safety researchers left their labs, and Google found a year-old backdoor in a Linux tool.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-29",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Anthropic Stores Your Passwords as BBVA Bans Sharing",
+      "canonical_url": "https://ailately.com/articles/anthropic-stores-passwords-as-bbva-bans-sharing",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-29T11:40:00.000Z",
+      "fetched_at": "2027-01-01T18:47:06.315Z",
+      "excerpt": "Claude can now save website logins, and BBVA will hold customers to every move an agent makes with their passwords.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/anthropic-stores-passwords-as-bbva-bans-sharing",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Consumer AI"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Dutch Court Bans Meta Glasses, and Nscale's Frame Falls",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-28",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-28T11:40:00.000Z",
+      "fetched_at": "2027-01-01T18:47:06.315Z",
+      "excerpt": "A Dutch court halts Meta glasses sales, a steel frame falls at Nscale's Anthropic site, and China's humanoid robot makers face a shakeout.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-28",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Clay Wants Two Years for OpenAI's 48-Check Proof",
+      "canonical_url": "https://ailately.com/articles/clay-wants-two-years-for-openais-48-check-proof",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-28T11:40:00.000Z",
+      "fetched_at": "2027-01-01T18:47:06.315Z",
+      "excerpt": "Every software check of OpenAI's claimed proof passed, and the Clay Mathematics Institute asks for two years of scrutiny before it considers the prize.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/clay-wants-two-years-for-openais-48-check-proof",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Research"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Chatbots Fold on Medical Advice, and Sarvam's Loss Grows",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-27",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-27T11:40:00.000Z",
+      "fetched_at": "2027-01-01T18:47:06.315Z",
+      "excerpt": "A Science study finds chatbots drop safe medical advice under pushback, while North Korean hackers use four AI tools and Friend charges $999 a month.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-27",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Harvard Study Finds 13 Chatbots Drop Safe Medical Advice",
+      "canonical_url": "https://ailately.com/articles/harvard-study-finds-13-chatbots-drop-safe-medical-advice",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-27T11:40:00.000Z",
+      "fetched_at": "2027-01-01T18:47:06.315Z",
+      "excerpt": "In a Science study, chatbots gave safe medical advice 96 percent of the time at first, then dropped it as scripted patients pushed back.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/harvard-study-finds-13-chatbots-drop-safe-medical-advice",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Consumer AI"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Judges, Governors and Trump Set Limits on AI",
+      "canonical_url": "https://ailately.com/articles/the-signal-brief-dec-26",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-26T11:35:08.000Z",
+      "fetched_at": "2027-01-01T18:47:06.315Z",
+      "excerpt": "A Dutch court bans Meta's glasses, New York pauses big data centers, and Trump will sign chip limits, while OpenAI's agents write poetry.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/the-signal-brief-dec-26",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Policy & Regulation"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "ARTEX Trails the Models It Runs, 20 Percent to 37",
+      "canonical_url": "https://ailately.com/articles/artex-trails-the-models-it-runs-20-percent-to-37",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-26T11:35:08.000Z",
+      "fetched_at": "2027-01-01T18:47:06.315Z",
+      "excerpt": "In seven test networks, the AI hacking tool ARTEX reached 20 percent of its goals. The same AI models working alone reached 37.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/articles/artex-trails-the-models-it-runs-20-percent-to-37",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "Safety & Security"
+      ],
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "The Signal 2026-W52: Anthropic Ships Claude 5.6 as OpenAI Opens GPT-6.2 Cyber",
+      "canonical_url": "https://ailately.com/signal/2026-W52",
+      "publisher": "AI Lately",
+      "published_at": "2026-12-27T12:00:00.000Z",
+      "fetched_at": "2027-01-01T18:47:06.315Z",
+      "excerpt": "Anthropic ships Claude 5.6, OpenAI limits GPT-6.2 Cyber to Daybreak Red, DeepMind's Neel Nanda leaves for METR, and Capital One buys Cars.com.",
+      "source_ids": {
+        "rss_guid": "https://ailately.com/signal/2026-W52",
+        "newsroom_feed": "ai-lately"
+      },
+      "categories": [
+        "The Signal"
+      ],
+      "adapter": "newsroom-rss"
+    }
+  ]
+}
