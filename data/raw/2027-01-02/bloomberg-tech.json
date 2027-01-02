@@ -1,0 +1,59 @@
+{
+  "adapter": "newsroom-rss",
+  "source": "bloomberg-tech",
+  "fetched_at": "2027-01-02T17:18:40.359Z",
+  "items": [
+    {
+      "headline": "CES 2027 Preview: Humanoids Return With More Competition, Pressure to Grow Up",
+      "canonical_url": "https://www.bloomberg.com/news/articles/2027-01-02/ces-2027-preview-humanoids-return-with-more-competition-pressure-to-grow-up",
+      "publisher": "Bloomberg",
+      "published_at": "2027-01-02T15:00:17.000Z",
+      "fetched_at": "2027-01-02T17:18:41.048Z",
+      "excerpt": "Humanoids are once again going to be everywhere at CES, the major tech conference kicking off next week in Las Vegas. But this time, the field will be more crowded, with Samsung Electronics Co. entering the segment and LG Electronics Inc. promising to reveal its first bipedal robot.",
+      "source_ids": {
+        "rss_guid": "TR0POHR24U8I00",
+        "newsroom_feed": "bloomberg-tech"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "China Tightens Oversight of Mini-App Commerce Platforms",
+      "canonical_url": "https://www.bloomberg.com/news/articles/2027-01-02/china-tightens-oversight-of-mini-app-commerce-platforms",
+      "publisher": "Bloomberg",
+      "published_at": "2027-01-02T08:21:01.000Z",
+      "fetched_at": "2027-01-02T17:18:41.048Z",
+      "excerpt": "China has issued new compliance guidelines for mini-app commerce platforms, requiring operators to strengthen merchant verification, transaction monitoring and consumer protection.",
+      "source_ids": {
+        "rss_guid": "TR05Q7T96OSH00",
+        "newsroom_feed": "bloomberg-tech"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+      "canonical_url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "publisher": "Bloomberg",
+      "published_at": "2027-01-01T20:12:38.000Z",
+      "fetched_at": "2027-01-02T17:18:41.048Z",
+      "excerpt": "Anthropic PBC has apologized for sharing chat and location data with an outside vendor following two privacy incidents disclosed in recent days.",
+      "source_ids": {
+        "rss_guid": "TQZ6AJKJH6V400",
+        "newsroom_feed": "bloomberg-tech"
+      },
+      "adapter": "newsroom-rss"
+    },
+    {
+      "headline": "Top Democrat Jeffries Calls for AI Development Pause, FT Says",
+      "canonical_url": "https://www.bloomberg.com/news/articles/2027-01-01/top-democrat-jeffries-calls-for-ai-development-pause-ft-says",
+      "publisher": "Bloomberg",
+      "published_at": "2027-01-01T17:38:20.000Z",
+      "fetched_at": "2027-01-02T17:18:41.048Z",
+      "excerpt": "Democratic Representative Hakeem Jeffries, who’s poised to become speaker of the US House, called on artificial intelligence companies to pause the development of advanced models, the Financial Times reported.",
+      "source_ids": {
+        "rss_guid": "TQYZ4ST9NJLT00",
+        "newsroom_feed": "bloomberg-tech"
+      },
+      "adapter": "newsroom-rss"
+    }
+  ]
+}

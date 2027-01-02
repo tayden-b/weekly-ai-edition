@@ -1,0 +1,21 @@
+{
+  "adapter": "sec-edgar",
+  "source": "sec-edgar-current-feed",
+  "fetched_at": "2027-01-02T17:18:40.359Z",
+  "items": [
+    {
+      "headline": "D — Eagle AI Corp.",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2172715/000095015726001397/0000950157-26-001397-index.htm",
+      "publisher": "SEC EDGAR",
+      "published_at": "2026-12-31T22:17:15.000Z",
+      "fetched_at": "2027-01-02T17:18:41.426Z",
+      "excerpt": "Filed: 2026-12-31 AccNo: 0000950157-26-001397 Size: 6 KB",
+      "source_ids": {
+        "edgar_accession": "0000950157-26-001397",
+        "edgar_cik": "0002172715",
+        "edgar_form": "D"
+      },
+      "adapter": "sec-edgar"
+    }
+  ]
+}
